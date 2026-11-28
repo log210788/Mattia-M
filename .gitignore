@@ -1,0 +1,4 @@
+# Exclude large raw audio zip archives & teacher-only lesson plans
+transcripts/*.zip
+transcripts/*.webm
+Lesson_*_Plan*.md

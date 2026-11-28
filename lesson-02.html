@@ -1,0 +1,2201 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Mattia's Peaceful English Sanctuary | Lesson 02 Transcript, Class Notes & Present Continuous</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Literary Serif), Plus Jakarta Sans (Soft Modern UI), JetBrains Mono (Timestamps & IPA) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            parchment: {
+              50: '#fbf9f5',
+              100: '#f6f1e7',
+              200: '#ede3d1',
+              300: '#dfd0b5',
+              400: '#cbb38e',
+              500: '#b6966b',
+            },
+            autumn: {
+              50: '#fcf6f0',
+              100: '#f7e9db',
+              200: '#eed0b5',
+              300: '#e2b086',
+              400: '#d38c57',
+              500: '#be6f38',
+              600: '#a3582b',
+              700: '#854524',
+              800: '#6c3921',
+            },
+            sage: {
+              50: '#f4f7f5',
+              100: '#e4ece7',
+              200: '#cadad1',
+              300: '#a5bfb1',
+              400: '#7b9f8d',
+              500: '#5b826f',
+              600: '#476858',
+              700: '#3a5448',
+              800: '#30443b',
+            },
+            slatewarm: {
+              700: '#3d4441',
+              800: '#2b312e',
+              900: '#1e2321',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP for Gentle Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Popper & Tippy.js for Interactive Vocabulary Explanations -->
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+  <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/shift-away.css" />
+
+  <!-- Canvas Confetti for Gentle Practice Encouragement -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <style>
+    :root {
+      --bg-base: #f9f6f0;
+      --bg-card: rgba(255, 253, 249, 0.90);
+      --bg-subcard: rgba(255, 255, 255, 0.94);
+      --border-soft: #e6decb;
+      --border-accent: #d9c8b0;
+      --text-main: #2b312e;
+      --text-muted: #5c6660;
+      --grad-1: rgba(238, 208, 181, 0.42);
+      --grad-2: rgba(202, 218, 209, 0.48);
+      --grad-3: rgba(246, 241, 231, 0.70);
+    }
+
+    body[data-theme="winchester"] {
+      --bg-base: #f3f6f5;
+      --bg-card: rgba(252, 254, 253, 0.91);
+      --bg-subcard: rgba(255, 255, 255, 0.95);
+      --border-soft: #d7e2dc;
+      --border-accent: #b8ccc2;
+      --text-main: #26312d;
+      --text-muted: #52635c;
+      --grad-1: rgba(202, 218, 209, 0.50);
+      --grad-2: rgba(219, 228, 238, 0.48);
+      --grad-3: rgba(244, 240, 230, 0.55);
+    }
+
+    body[data-theme="twilight"] {
+      --bg-base: #f5efe6;
+      --bg-card: rgba(253, 249, 242, 0.92);
+      --bg-subcard: rgba(255, 252, 247, 0.96);
+      --border-soft: #e2d2be;
+      --border-accent: #cfaea0;
+      --text-main: #2d2622;
+      --text-muted: #665850;
+      --grad-1: rgba(226, 176, 134, 0.36);
+      --grad-2: rgba(214, 196, 176, 0.42);
+      --grad-3: rgba(235, 220, 202, 0.55);
+    }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(at 8% 5%, var(--grad-1) 0px, transparent 52%),
+        radial-gradient(at 92% 18%, var(--grad-2) 0px, transparent 52%),
+        radial-gradient(at 50% 88%, var(--grad-3) 0px, transparent 58%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      transition: background-color 0.5s ease, color 0.4s ease;
+      overflow-x: hidden;
+    }
+
+    .sanctuary-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 36px -10px rgba(91, 130, 111, 0.08), 0 4px 14px -3px rgba(43, 49, 46, 0.04);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sanctuary-subcard {
+      background: var(--bg-subcard);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 4px 14px -4px rgba(43, 49, 46, 0.04);
+      transition: all 0.25s ease;
+    }
+
+    /* Inline Vocabulary Highlight in Transcript */
+    .vocab-mark {
+      display: inline-block;
+      background: linear-gradient(120deg, rgba(226, 176, 134, 0.25) 0%, rgba(165, 191, 177, 0.28) 100%);
+      border-bottom: 2px dashed #a3582b;
+      color: #5b3216;
+      font-weight: 600;
+      padding: 0px 5px;
+      margin: 0 1px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .vocab-mark:hover, .vocab-mark.active-vocab {
+      background: linear-gradient(120deg, rgba(190, 111, 56, 0.25) 0%, rgba(91, 130, 111, 0.32) 100%);
+      border-bottom-style: solid;
+      border-bottom-color: #476858;
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(163, 88, 43, 0.14);
+    }
+
+    body.hide-vocab-highlights .vocab-mark {
+      background: transparent !important;
+      border-bottom: none !important;
+      color: inherit !important;
+      font-weight: inherit !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+    }
+
+    /* Note-taker fix badge */
+    .asr-fix-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7f5;
+      color: #476858;
+      border: 1px solid #cadad1;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    body.hide-asr-fixes .asr-fix-pill {
+      display: none !important;
+    }
+
+    /* Custom Tippy Tooltip Theme: Peaceful Autumn */
+    .tippy-box[data-theme~='autumn-sanctuary'] {
+      background-color: #fffdf9;
+      color: #2b312e;
+      border: 1px solid #dfd0b5;
+      border-radius: 1rem;
+      box-shadow: 0 20px 38px -8px rgba(61, 68, 65, 0.16), 0 6px 16px -4px rgba(163, 88, 43, 0.08);
+      padding: 0.35rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='top'] > .tippy-arrow::before {
+      border-top-color: #dfd0b5;
+    }
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='bottom'] > .tippy-arrow::before {
+      border-bottom-color: #dfd0b5;
+    }
+
+    /* Highlight pulse when jumping to a transcript line */
+    @keyframes gentleGlow {
+      0% { background-color: rgba(226, 176, 134, 0.45); transform: scale(1.005); }
+      50% { background-color: rgba(165, 191, 177, 0.38); }
+      100% { background-color: transparent; transform: scale(1); }
+    }
+    .turn-highlight-flash {
+      animation: gentleGlow 2.8s ease-out;
+    }
+
+    @media print {
+      .no-print, #autumn-breeze-canvas { display: none !important; }
+      body { background: #fff !important; }
+      .sanctuary-card, .sanctuary-subcard { box-shadow: none !important; border: 1px solid #ccc !important; }
+    }
+  </style>
+</head>
+<body data-theme="kensington" class="font-sans antialiased min-h-screen selection:bg-autumn-200 selection:text-slatewarm-900 relative">
+
+  <!-- CALMING AUTUMN BREEZE CANVAS OVERLAY -->
+  <canvas id="autumn-breeze-canvas" class="fixed inset-0 pointer-events-none z-20 opacity-80"></canvas>
+
+  <!-- STICKY PEACEFUL NAVIGATION & ATMOSPHERE BAR -->
+  <header class="sticky top-0 z-40 border-b border-[#e6decb]/90 bg-[#fbf9f5]/85 backdrop-blur-md no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div id="brand-initial" class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sage-600 via-sage-500 to-autumn-500 flex items-center justify-center text-white font-serif text-xl font-bold shadow-sm">
+          M
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="brand-title" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-slatewarm-900">Mattia's Peaceful English Sanctuary</span>
+            <span id="brand-badge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 text-[11px] font-medium rounded-full bg-sage-100 text-sage-800 border border-sage-200">
+              Lesson 02 • Present Continuous, Stative Verbs & Future Plans
+            </span>
+          </div>
+          <p id="brand-subtitle" class="text-[11px] text-stone-500 hidden md:block">A calm, tidy space with your corrected lesson transcript, timestamps, and flagged vocabulary</p>
+        </div>
+      </div>
+
+      <!-- Calming Atmosphere Controls -->
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="flex items-center gap-1.5 bg-white/90 border border-[#dfd0b5] rounded-xl px-2.5 py-1 shadow-sm">
+          <button id="soundscape-btn" onclick="toggleSoundscape()" class="flex items-center gap-1.5 text-xs font-semibold text-sage-700 hover:text-sage-900 transition px-1.5 py-0.5 rounded-lg">
+            <i data-lucide="wind" class="w-3.5 h-3.5 text-autumn-600"></i>
+            <span id="soundscape-label">London Breeze Audio: Off</span>
+          </button>
+          <select id="soundscape-preset" onchange="changeSoundscapePreset(this.value)" class="text-[11px] bg-parchment-50 border border-parchment-200 rounded-lg px-1.5 py-0.5 text-stone-700 focus:outline-none">
+            <option value="breeze">🍂 Kensington Breeze</option>
+            <option value="rain">🌧️ Soft London Rain</option>
+            <option value="study">🕯️ Warm Study Hearth</option>
+          </select>
+          <input id="soundscape-volume" type="range" min="0.05" max="0.6" step="0.05" value="0.22" oninput="updateSoundscapeVolume(this.value)" class="w-14 accent-sage-600 cursor-pointer hidden sm:block" />
+        </div>
+
+        <button id="leaves-toggle-btn" onclick="cycleLeafBreeze()" class="px-2.5 py-1.5 rounded-xl bg-white/90 hover:bg-autumn-50 border border-[#dfd0b5] text-xs font-medium text-stone-700 flex items-center gap-1.5 shadow-sm transition">
+          <i data-lucide="leaf" class="w-3.5 h-3.5 text-autumn-600"></i>
+          <span id="leaves-label" class="hidden sm:inline">Leaves: Gentle</span>
+        </button>
+
+        <div class="flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl px-2 py-1 shadow-sm text-xs">
+          <i data-lucide="volume-2" class="w-3.5 h-3.5 text-sage-600"></i>
+          <button onclick="setVoiceRate(0.85)" id="rate-slow" class="px-1.5 py-0.5 rounded-md text-[11px] text-stone-600 hover:bg-parchment-100 transition">0.85×</button>
+          <button onclick="setVoiceRate(1.0)" id="rate-normal" class="px-1.5 py-0.5 rounded-md text-[11px] bg-sage-600 text-white font-semibold transition">UK 1×</button>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl p-1 text-[11px] shadow-sm">
+          <button onclick="setThemeMood('kensington')" id="theme-kensington" class="px-2 py-0.5 rounded-lg bg-autumn-100 text-autumn-800 font-semibold transition">Bath Stone</button>
+          <button onclick="setThemeMood('winchester')" id="theme-winchester" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Winchester Mist</button>
+          <button onclick="setThemeMood('twilight')" id="theme-twilight" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Warm Study</button>
+        </div>
+      </div>
+    </div>
+    <!-- LESSON SWITCHER BAR -->
+    <div class="bg-[#f4efe4]/95 border-t border-[#e6decb] py-1.5 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-mono uppercase tracking-wider text-stone-600 font-semibold">📚 Select Lesson:</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="./index.html" class="px-3 py-1 rounded-full bg-white hover:bg-autumn-100 text-slatewarm-900 border border-[#dfd0b5] font-semibold transition shadow-xs">
+            ✨ Lesson 03 (Nov 28 PM) • If Clauses (0, 1, 2, 3)
+          </a>
+          <a href="./lesson-02.html" class="px-3 py-1 rounded-full bg-sage-700 text-white font-semibold shadow-sm">
+            🌿 Lesson 02 (Nov 28 AM) • Present Continuous (Viewing)
+          </a>
+          <a href="./lesson-01.html" class="px-3 py-1 rounded-full bg-white hover:bg-autumn-100 text-slatewarm-900 border border-[#dfd0b5] font-semibold transition shadow-xs">
+            📘 Lesson 01 (Nov 15) • Present Perfect
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7 relative z-10">
+
+    <!-- HERO BANNER -->
+    <section class="sanctuary-card rounded-3xl p-6 sm:p-9 relative overflow-hidden">
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+        <div class="lg:col-span-8 space-y-3.5">
+          <div id="hero-meta-pill" class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-sage-100/90 border border-sage-200 text-sage-800 text-xs font-medium"></div>
+          <h1 id="hero-heading" class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-slatewarm-900 leading-[1.16]"></h1>
+          <p id="hero-intro" class="text-stone-600 text-sm sm:text-base leading-relaxed max-w-3xl"></p>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+          <div onclick="switchTab('transcript')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-duration">Full Dialogue Log</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Full Transcript</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Every turn tidied with inline vocab & timestamps</p>
+          </div>
+          <div onclick="switchTab('vocab')" class="cursor-pointer p-4 rounded-2xl bg-sage-50/95 border border-sage-200 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700" id="stat-vocab-count">52 Items</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Vocabulary & Idioms</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">B2–C2 words, UK audio & Italian equivalents</p>
+          </div>
+          <div onclick="switchTab('fixes')" class="cursor-pointer p-4 rounded-2xl bg-autumn-50/95 border border-autumn-200 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-fixes-count">12 Fixes</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Note-Taker Fixes</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Sorted speech-to-text errors & 6 phrasing polishes</p>
+          </div>
+          <div onclick="switchTab('places')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700">Masterclass</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Topics & Practice</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Stage breakdowns, flashcards & quiz</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-TAB NAVIGATION BAR -->
+    <nav class="sanctuary-card rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2 no-print">
+      <div class="flex flex-wrap items-center gap-1.5 w-full sm:w-auto">
+        <button onclick="switchTab('transcript')" id="tab-btn-transcript" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm">
+          <i data-lucide="message-square-quote" class="w-4 h-4"></i>
+          <span>1. Lesson Transcript & Inline Vocab</span>
+        </button>
+        <button onclick="switchTab('vocab')" id="tab-btn-vocab" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="book-marked" class="w-4 h-4 text-autumn-600"></i>
+          <span>2. Vocabulary Dictionary</span>
+        </button>
+        <button onclick="switchTab('fixes')" id="tab-btn-fixes" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="sparkles" class="w-4 h-4 text-sage-600"></i>
+          <span>3. Note-Taker Fixes & Natural Strengths</span>
+        </button>
+        <button onclick="switchTab('places')" id="tab-btn-places" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="landmark" class="w-4 h-4 text-autumn-600"></i>
+          <span>4. Masterclass Topics & Strategy</span>
+        </button>
+        <button onclick="switchTab('practice')" id="tab-btn-practice" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="coffee" class="w-4 h-4 text-sage-600"></i>
+          <span>5. Peaceful Practice</span>
+        </button>
+        <button onclick="switchTab('grammar')" id="tab-btn-grammar" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="book-open-check" class="w-4 h-4 text-autumn-600"></i>
+          <span>6. Present Continuous Grammar</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- TAB 1: FULL LESSON TRANSCRIPT -->
+    <section id="tab-panel-transcript" class="tab-panel space-y-6">
+
+      <!-- COMPLETE STUDENT LESSON 02 WHITEBOARD NOTES (VISIBLE IMMEDIATELY) -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6 border-t-4 border-t-sage-700">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#e6decb] pb-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">📘 Lesson 02 Student Handout • Whiteboard Notes</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">
+              Present Continuous: Complete Class Notes &amp; Rules
+            </h2>
+            <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+              Everything from today's whiteboard in one tidy reference — core structure, <em>isn't / aren't</em>, why we don't use <em>don't</em>, <em>will</em> vs. plans, and stative verbs.
+            </p>
+          </div>
+          <button onclick="document.getElementById('whiteboard-notes-body').classList.toggle('hidden'); this.textContent = document.getElementById('whiteboard-notes-body').classList.contains('hidden') ? '📖 Show Class Notes' : '🔼 Hide Class Notes';" class="px-3.5 py-2 rounded-xl bg-parchment-100 hover:bg-autumn-100 border border-[#dfd0b5] text-xs font-semibold text-slatewarm-900 transition shrink-0">
+            🔼 Hide Class Notes
+          </button>
+        </div>
+
+        <div id="whiteboard-notes-body" class="space-y-5">
+          <!-- Today's Goals -->
+          <div class="p-4 rounded-2xl bg-sage-50/90 border border-sage-200 text-xs sm:text-sm space-y-1.5">
+            <div class="font-serif font-bold text-base text-sage-900">🎯 Today's Lesson Aims</div>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-1.5 text-stone-700">
+              <li>• <strong>1. Core Structure:</strong> Positive, negative &amp; questions (<em>am / is / are + verb-ing</em>)</li>
+              <li>• <strong>2. The 3 Uses:</strong> Right now, temporary projects &amp; fixed future plans</li>
+              <li>• <strong>3. Helper Verb Rules:</strong> <em>'m not / isn't / aren't</em> &amp; why we don't use <em>don't</em></li>
+              <li>• <strong>4. Key Contrasts:</strong> Stative verbs (no <em>-ing</em>), <em>will</em> vs. plans &amp; Present Perfect</li>
+            </ul>
+          </div>
+
+          <!-- Grid of Core Notes -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+
+            <!-- 1. Core Structure & isn't / aren't -->
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-l-4 border-l-sage-600">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">1. Core Structure &amp; <em>'m not / isn't / aren't</em></h3>
+              <p class="font-mono text-xs bg-parchment-100 px-3 py-1.5 rounded-lg text-slatewarm-900 font-semibold">Subject + am / is / are + verb-ing</p>
+              <ul class="space-y-1 text-stone-700">
+                <li>• <strong>(+) Positive:</strong> <em>I <strong>am</strong> working</em> • <em>She / My team <strong>is</strong> working</em> • <em>We / They <strong>are</strong> working</em></li>
+                <li>• <strong>(-) Negative:</strong>
+                  <ul class="pl-4 pt-1 space-y-0.5 text-stone-600">
+                    <li>– <strong>I'm not</strong> (<em>I</em>): <em>"I'm not working over Christmas."</em></li>
+                    <li>– <strong>isn't</strong> (1 person/thing — <em>he, she, it, my team, the ride</em>): <em>"She isn't working today."</em></li>
+                    <li>– <strong>aren't</strong> (plural or <em>you</em> — <em>you, we, they</em>): <em>"We aren't going tomorrow."</em></li>
+                  </ul>
+                </li>
+                <li>• <strong>(?) Question:</strong> Flip <em>Am / Is / Are</em> to the front → <em>"<strong>What are</strong> you <strong>doing</strong>?" / "<strong>Is</strong> she <strong>coming</strong>?"</em></li>
+                <li class="text-xs text-stone-500 pt-1">✏️ <strong>Spelling:</strong> Drop silent <em>-e</em> (<em>write → writing, come → coming</em>); double consonant after short vowel (<em>run → running</em>).</li>
+              </ul>
+            </div>
+
+            <!-- 2. Why We CANNOT Use "don't / doesn't" -->
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-l-4 border-l-autumn-500">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">2. Why Can't We Use <em>don't / doesn't</em>?</h3>
+              <p class="text-stone-600 leading-relaxed">
+                Each tense in English has its own helper verb — we <strong>never mix</strong> <em>don't</em> with Present Continuous or Present Perfect:
+              </p>
+              <div class="space-y-1.5 bg-parchment-50 p-3 rounded-xl border border-[#e6decb]">
+                <p>• <strong>Present Simple (routines &amp; stative verbs) → use <em>don't / doesn't</em>:</strong><br>
+                  <span class="text-sage-800">✅ "I <strong>don't</strong> work on Sundays." / "I <strong>don't</strong> want coffee."</span></p>
+                <p>• <strong>Present Continuous (with <em>-ing</em>) → use <em>'m not / isn't / aren't</em>:</strong><br>
+                  <span class="text-sage-800">✅ "She <strong>isn't</strong> working today."</span> <span class="text-autumn-800">(❌ Never: <s>She doesn't working</s>)</span></p>
+                <p>• <strong>Present Perfect (with <em>yet / since / for</em>) → use <em>haven't / hasn't</em>:</strong><br>
+                  <span class="text-sage-800">✅ "We <strong>haven't</strong> finished the calculations yet."</span> <span class="text-autumn-800">(❌ Never: <s>We don't finish... yet</s>)</span></p>
+              </div>
+            </div>
+
+            <!-- 3. The 3 Main Uses & "Will" Contrast -->
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-l-4 border-l-sage-600">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">3. The 3 Uses + <em>I'm going</em> vs. <em>I will go</em></h3>
+              <ul class="space-y-1 text-stone-700">
+                <li>1️⃣ <strong>Right Now:</strong> <em>"I <strong>am speaking</strong> English with you." / "The coaster <strong>is running</strong> a test."</em></li>
+                <li>2️⃣ <strong>Temporary Projects (this week/month/year):</strong> <em>"This month, I <strong>am designing</strong> a ride for Universal UK."</em></li>
+                <li>3️⃣ <strong>Fixed Future Plans (already decided/booked):</strong> <em>"Next week, I <strong>am going</strong> to Paris."</em></li>
+              </ul>
+              <div class="bg-sage-50/80 p-3 rounded-xl border border-sage-200 text-xs space-y-1 mt-1">
+                <p class="font-semibold text-sage-900">💡 Why say "I'm going to New York" instead of "I will go to New York"?</p>
+                <p class="text-stone-700">• <strong>I'm going to New York</strong> = You already planned or booked it before speaking.<br>
+                • <strong>I will go...</strong> = Deciding right now on the spot (<em>"I'll do my homework tomorrow morning"</em>) or open plans (<em>"We will decide day by day"</em>).</p>
+              </div>
+            </div>
+
+            <!-- 4. Stative Verbs & Present Perfect Contrast -->
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-l-4 border-l-autumn-500">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">4. Stative Verbs (No <em>-ing</em>!) &amp; <em>For / Since</em></h3>
+              <p class="text-stone-600">
+                <strong>Brain</strong> (<em>know, understand, remember, think</em>), <strong>Heart</strong> (<em>want, need, like, love, hate, prefer</em>), and <strong>Owning</strong> (<em>have</em>) stay in <strong>Present Simple</strong>:
+              </p>
+              <ul class="space-y-1 text-stone-700">
+                <li>• ✅ <em>"I <strong>want</strong> to feel more confident."</em> <span class="text-autumn-800">(❌ <s>I am wanting</s>)</span></li>
+                <li>• ✅ <em>"<strong>Do you understand</strong> the difference now?"</em> <span class="text-autumn-800">(❌ <s>Have you understand / Are you understanding</s>)</span></li>
+                <li>• ✅ <em>"I <strong>have</strong> one sister."</em> <span class="text-autumn-800">(❌ <s>I am having</s>)</span></li>
+              </ul>
+              <div class="bg-autumn-50/80 p-3 rounded-xl border border-autumn-200 text-xs mt-1">
+                <strong>🌉 Past-to-Now Bridge (<em>for / since</em>):</strong> Never use Present Continuous with <em>for</em> or <em>since</em>! Switch to <strong>Present Perfect</strong>: <em>"I <strong>have lived</strong> in Verona <strong>since</strong> I was born."</em>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Whiteboard Exercises Recap -->
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5">
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">✍️ Today's Whiteboard Practice Recap (Completed in Class)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs text-stone-700">
+              <div>1. Right now, my team <strong>is designing</strong> a ride for a park in England. <em>(singular team + ongoing project)</em></div>
+              <div>2. I <strong>want</strong> to feel more confident when I speak English. <em>(stative verb — no -ing)</em></div>
+              <div>3. Usually we <strong>speak</strong> Italian, but today we <strong>are speaking</strong> English. <em>(routine vs. today)</em></div>
+              <div>4. Next week, I <strong>am going</strong> to Paris for a three-day test. <em>(fixed future arrangement)</em></div>
+              <div>5. <strong>Do</strong> you <strong>understand</strong> the difference now? <em>(stative verb question with Do)</em></div>
+              <div>6. She <strong>isn't working</strong> today — she's on holiday. <em>(temporary negative)</em></div>
+              <div>7. I <strong>have lived</strong> in Verona <strong>since</strong> I was born. <em>(since = Present Perfect)</em></div>
+              <div>8. At the moment, I <strong>am preparing</strong> a report — we <strong>haven't finished</strong> the calculations <strong>yet</strong>.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sanctuary-card rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-sage-700 font-semibold">Interactive Conversation Transcript</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-0.5">
+              Our Speaking Workshop — With Vocabulary Explained Right In Context
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <input id="transcript-search" type="text" oninput="filterTranscript()" placeholder="Search transcript or time..." class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 focus:outline-none w-48" />
+            <select id="speaker-filter" onchange="filterTranscript()" class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">Both Speakers</option>
+              <option value="Mattia" id="opt-student-speaker">Mattia's Turns Only</option>
+              <option value="Louie">Louie Only</option>
+            </select>
+            <button onclick="toggleVocabHighlights()" id="btn-toggle-highlights" class="px-3 py-1.5 rounded-xl bg-autumn-100 text-autumn-800 border border-autumn-300 text-xs font-semibold">
+              <span>Vocab Highlights: On</span>
+            </button>
+            <button onclick="toggleAsrBadges()" id="btn-toggle-asr" class="px-3 py-1.5 rounded-xl bg-sage-100 text-sage-800 border border-sage-300 text-xs font-semibold">
+              <span>Note-Taker Fixes: Visible</span>
+            </button>
+            <button onclick="toggleItalianTranslations()" id="btn-toggle-it" class="px-3 py-1.5 rounded-xl bg-autumn-100 text-autumn-800 border border-autumn-300 text-xs font-semibold">
+              <span>🇮🇹 Italian: On</span>
+            </button>
+          </div>
+        </div>
+        <div id="chapter-pills-bar" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 space-y-4" id="transcript-stream-container"></div>
+        <aside class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+          <div class="sanctuary-card rounded-3xl p-5 sm:p-6 border-t-4 border-t-autumn-500 space-y-4 shadow-sm" id="vocab-inspector-card">
+            <div class="flex items-center justify-between gap-2 border-b border-[#e6decb] pb-3">
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold flex items-center gap-1.5">
+                <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+                Vocabulary Spotlight
+              </span>
+              <span id="insp-time" class="px-2.5 py-0.5 rounded-full bg-parchment-100 border border-parchment-300 font-mono text-xs text-stone-700">🕒 00:00</span>
+            </div>
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 id="insp-word" class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Select a word</h3>
+                <button id="insp-audio-btn" onclick="speakWord('Welcome')" class="p-2.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-sage-800 transition shrink-0">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 mt-1.5">
+                <span id="insp-ipa" class="text-xs font-mono text-stone-500"></span>
+                <span id="insp-pos" class="px-2 py-0.5 text-[11px] rounded-md bg-parchment-100 text-stone-700 font-medium"></span>
+                <span id="insp-level" class="px-2 py-0.5 text-[11px] rounded-md bg-autumn-100 text-autumn-800 font-mono font-semibold"></span>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-parchment-50 border border-parchment-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-stone-500">Meaning & Nuance</div>
+              <p id="insp-def" class="text-xs sm:text-sm text-slatewarm-800 leading-relaxed"></p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-sage-50/80 border border-sage-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-sage-700">How It Was Used in Our Lesson</div>
+              <p id="insp-quote" class="text-xs italic text-stone-700 leading-relaxed"></p>
+            </div>
+            <div class="flex items-center justify-between pt-1 text-xs border-t border-[#e6decb]">
+              <span class="text-stone-500" id="insp-l1-label">🇪🇸 Conexión en español:</span>
+              <span id="insp-l1" class="font-semibold text-sage-800"></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: VOCABULARY DICTIONARY -->
+    <section id="tab-panel-vocab" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-5">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">Timestamped Lexicon</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">Vocabulary, Idioms & Expressions</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="vocab-search" type="text" oninput="renderVocabGrid()" placeholder="Search word, meaning, time..." class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 w-52" />
+            <select id="vocab-level-filter" onchange="renderVocabGrid()" class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">All Levels (B2–C2)</option>
+              <option value="C2">C2 Mastery</option>
+              <option value="C1">C1 Advanced</option>
+              <option value="B2">B2 Upper-Intermediate</option>
+            </select>
+          </div>
+        </div>
+        <div id="vocab-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: NOTE-TAKER FIXES & GENTLE NOTES -->
+    <section id="tab-panel-fixes" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Your Natural Strengths & Gentle Phrasing Polishes</h2>
+        <div class="p-5 rounded-2xl bg-sage-50/90 border border-sage-200 space-y-3">
+          <div class="font-serif font-bold text-xl text-sage-800">Expressions You Used Naturally & Accurately Today</div>
+          <div id="student-strengths-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="gentle-polishes-grid"></div>
+      </div>
+
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">How We Sorted Out the Automated Note-Taker's Spelling Mistakes</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="asr-fixes-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: MASTERCLASS TOPICS -->
+    <section id="tab-panel-places" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Masterclass Frameworks & Strategic Breakdowns</h2>
+        <div id="cultural-places-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: PEACEFUL PRACTICE -->
+    <section id="tab-panel-practice" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Gentle Vocabulary Flashcards</h3>
+            <span id="fc-counter" class="text-xs font-mono text-stone-500">Card 1</span>
+          </div>
+          <div onclick="flipFlashcard()" class="cursor-pointer sanctuary-subcard rounded-2xl p-7 min-h-[240px] flex flex-col items-center justify-center text-center space-y-3 border-2 border-[#dfd0b5] hover:border-autumn-400 transition select-none">
+            <span id="fc-badge" class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-mono"></span>
+            <h4 id="fc-front-title" class="font-serif text-3xl font-bold text-slatewarm-900"></h4>
+            <p id="fc-sub" class="text-xs sm:text-sm text-stone-600 max-w-md leading-relaxed"></p>
+            <div id="fc-back-details" class="hidden space-y-2 pt-2 border-t border-parchment-200 w-full">
+              <p id="fc-quote" class="text-xs italic text-sage-800"></p>
+              <p id="fc-l1" class="text-xs font-semibold text-autumn-700"></p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-2">
+            <button onclick="prevFlashcard()" class="px-4 py-2 rounded-xl bg-parchment-100 hover:bg-parchment-200 text-xs font-semibold text-stone-700 transition">← Previous</button>
+            <button onclick="speakCurrentFlashcard()" class="px-4 py-2 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">🔊 Listen (UK)</button>
+            <button onclick="nextFlashcard()" class="px-4 py-2 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs font-semibold text-white transition">Next →</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Match the Concept to Our Lesson</h3>
+            <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">0 Completed</span>
+          </div>
+          <div id="quiz-container" class="space-y-4 max-h-[420px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+
+      <!-- 3 Thoughtful Conversation Prompts -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+      <!-- 3 Thoughtful Conversation Prompts -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+        <div class="flex items-center gap-2 text-autumn-800 font-serif font-bold text-2xl">
+          <i data-lucide="coffee" class="w-5 h-5 text-autumn-600"></i>
+          <span>3 Thoughtful Conversation Prompts for Mattia (For Next Lesson)</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 01 • Current Projects</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">What Are You Working On This Week?</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Describe 2 things you <strong>are working on</strong> at the moment (Present Continuous) and 1 thing you <strong>haven't finished yet</strong> (Present Perfect).
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
+            <span class="text-[11px] font-mono uppercase text-autumn-700 font-semibold">Prompt 02 • Fixed Plans vs. Spontaneous Decisions</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Milan Match &amp; Christmas Break</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Practice contrasting your fixed plans (<em>"Before Christmas, I am going to Milan to watch Inter"</em>) with open day-by-day choices (<em>"My friend and I will decide day by day"</em>).
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Prompt 03 • Stative Verbs in Action</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Brain, Heart &amp; Possession</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Prepare 3 questions for Louie using stative verbs in Present Simple (<em>Do you think...? / Do you prefer...? / How many ... do you have?</em>) without adding <em>-ing</em>!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: PRESENT CONTINUOUS GRAMMAR STRUCTURE & EXAMPLES -->
+    <section id="tab-panel-grammar" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="border-b border-[#e6decb] pb-4">
+          <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">Lesson 02 Grammar Reference • Present Continuous</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">
+            Present Continuous: Structure, Stative Verbs &amp; Future Plans
+          </h2>
+          <p class="text-sm text-stone-600 mt-1">
+            Your complete template from Lesson 02—covering positive, negative, and question forms, the 3 core uses (now, temporary projects, fixed future plans), stative verbs, and the contrast with <em>will</em> and <em>Present Perfect</em>.
+          </p>
+        </div>
+
+        <!-- 3 Core Structure Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-t-4 border-t-sage-600">
+            <span class="px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-800 text-[11px] font-mono font-semibold">1. POSITIVE (+)</span>
+            <h3 class="font-serif text-xl font-bold text-slatewarm-900">Subject + am / is / are + verb-ing</h3>
+            <p class="text-xs text-stone-600">Use <strong>am</strong> with <em>I</em>, <strong>is</strong> with <em>he, she, it, my team</em>, and <strong>are</strong> with <em>you, we, they</em>.</p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slatewarm-800 pt-1">
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>I am designing</strong> a ride for Universal.</span>
+                <button onclick="speakText('I am designing a ride for Universal.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>My team is working</strong> on a park in England.</span>
+                <button onclick="speakText('My team is working on a park in England.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>Today we are speaking</strong> English.</span>
+                <button onclick="speakText('Today we are speaking English.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-t-4 border-t-autumn-500">
+            <span class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-mono font-semibold">2. NEGATIVE (-)</span>
+            <h3 class="font-serif text-xl font-bold text-slatewarm-900">Subject + 'm not / isn't / aren't + verb-ing</h3>
+            <p class="text-xs text-stone-600">Add <strong>not</strong> directly to <em>am / is / are</em>. Never mix <em>don't</em> with <em>-ing</em>!</p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slatewarm-800 pt-1">
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>She isn't working</strong> today — she's on holiday.</span>
+                <button onclick="speakText('She is not working today, she is on holiday.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>I'm not working</strong> over Christmas.</span>
+                <button onclick="speakText('I am not working over Christmas.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>We aren't going</strong> to the office tomorrow.</span>
+                <button onclick="speakText('We are not going to the office tomorrow.')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-t-4 border-t-slatewarm-700">
+            <span class="px-2.5 py-0.5 rounded-full bg-stone-200 text-stone-800 text-[11px] font-mono font-semibold">3. QUESTION (?)</span>
+            <h3 class="font-serif text-xl font-bold text-slatewarm-900">Am / Is / Are + Subject + verb-ing?</h3>
+            <p class="text-xs text-stone-600">Move <strong>am / is / are</strong> in front of the subject to ask about right now or future plans.</p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slatewarm-800 pt-1">
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>What are you doing</strong> this week?</span>
+                <button onclick="speakText('What are you doing this week?')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>What are you doing</strong> for Christmas?</span>
+                <button onclick="speakText('What are you doing for Christmas?')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+              <li class="flex items-start justify-between gap-2">
+                <span>• <strong>Are you going out</strong> with friends tomorrow?</span>
+                <button onclick="speakText('Are you going out with friends tomorrow?')" class="text-sage-700 hover:text-sage-900 shrink-0" title="Listen">🔊</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Key Rules Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3">
+            <h4 class="font-serif text-xl font-bold text-slatewarm-900">The 3 Uses: Now, Temporary Projects &amp; Fixed Plans</h4>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              Present Continuous isn't just for this exact second—it also covers <strong>current projects</strong> (this week/month/year) and <strong>pre-arranged future plans</strong>.
+            </p>
+            <div class="space-y-2 text-xs sm:text-sm bg-parchment-50 rounded-xl p-3 border border-[#e6decb]">
+              <p class="text-sage-800">1️⃣ <strong>Right Now:</strong> "I <strong>am speaking</strong> English with you."</p>
+              <p class="text-sage-800">2️⃣ <strong>Temporary / Around Now:</strong> "This month, I <strong>am designing</strong> a ride for Universal UK."</p>
+              <p class="text-sage-800">3️⃣ <strong>Fixed Future Plan:</strong> "Next week, I <strong>am going</strong> to Paris for a three-day test."</p>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3">
+            <h4 class="font-serif text-xl font-bold text-slatewarm-900">Present Continuous vs. <em>Will</em> ("New York" Rule)</h4>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              Use <strong>Present Continuous</strong> when you have <em>already thought about and arranged</em> the plan. Use <strong>will</strong> when deciding on the spot or leaving things open.
+            </p>
+            <div class="space-y-2 text-xs sm:text-sm bg-parchment-50 rounded-xl p-3 border border-[#e6decb]">
+              <p class="text-sage-800">✅ <strong>Pre-planned:</strong> "This Christmas, I <strong>am going</strong> to New York." <em>(Already arranged)</em></p>
+              <p class="text-sage-800">✅ <strong>Deciding right now / open:</strong> "I <strong>will do</strong> my homework tomorrow morning." / "We <strong>will decide</strong> day by day."</p>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3">
+            <h4 class="font-serif text-xl font-bold text-slatewarm-900">Stative Verbs — No <em>-ing</em>!</h4>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              Verbs of the <strong>brain</strong> (<em>know, understand, remember, think</em>), <strong>heart</strong> (<em>want, need, like, love, hate</em>), and <strong>possession</strong> (<em>have</em>) stay in <strong>Present Simple</strong>.
+            </p>
+            <div class="space-y-2 text-xs sm:text-sm bg-parchment-50 rounded-xl p-3 border border-[#e6decb]">
+              <p class="text-sage-800">✅ "I <strong>want</strong> to feel more confident." <em>(Not: I am wanting)</em></p>
+              <p class="text-sage-800">✅ "<strong>Do you understand</strong> the difference now?" <em>(Not: Have you understand / Are you understanding)</em></p>
+              <p class="text-sage-800">✅ "I <strong>have</strong> one sister." <em>(Not: I am having)</em></p>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-3">
+            <h4 class="font-serif text-xl font-bold text-slatewarm-900">Present Continuous vs. Present Perfect (<em>Since / Yet</em>) &amp; Why No <em>Don't</em></h4>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <strong>Don't / doesn't</strong> is only for Present Simple routines &amp; stative verbs. With <em>-ing</em> use <strong>'m not / isn't / aren't</strong>, and with <em>since / for / yet</em> switch to <strong>Present Perfect (have / haven't)</strong>!
+            </p>
+            <div class="space-y-2 text-xs sm:text-sm bg-parchment-50 rounded-xl p-3 border border-[#e6decb]">
+              <p class="text-sage-800">✅ "She <strong>isn't</strong> working today." <em>(Never: She doesn't working)</em></p>
+              <p class="text-sage-800">✅ "I <strong>have lived</strong> in Verona <strong>since</strong> I was born." <em>(Never: I'm living... since)</em></p>
+              <p class="text-sage-800">✅ "We <strong>haven't finished</strong> the calculations <strong>yet</strong>." <em>(Never: We don't finish... yet)</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE PRESENT CONTINUOUS GAMES & ACTIVITIES -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- GAME 1: SENTENCE BUILDER -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Activity 1 • Word Order</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Present Continuous Sentence Builder</h3>
+            </div>
+            <span id="sb-progress" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">1 / 6</span>
+          </div>
+          <p id="sb-hint" class="text-xs sm:text-sm text-stone-600 italic"></p>
+          <div id="sb-answer-zone" class="min-h-[56px] p-3 rounded-2xl bg-parchment-50 border-2 border-dashed border-[#d8cbb0] flex flex-wrap gap-2 items-center"></div>
+          <div id="sb-bank-zone" class="flex flex-wrap gap-2 pt-1"></div>
+          <div id="sb-feedback" class="hidden text-xs sm:text-sm rounded-xl p-3"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <div class="flex gap-2">
+              <button onclick="sbReset()" class="px-3 py-1.5 rounded-xl bg-parchment-100 hover:bg-parchment-200 text-xs font-semibold text-stone-700 transition">↺ Reset</button>
+              <button onclick="sbCheck()" class="px-4 py-1.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs font-semibold text-white transition">✓ Check</button>
+              <button onclick="sbSpeak()" class="px-3 py-1.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">🔊 Listen</button>
+            </div>
+            <button onclick="sbNext()" class="px-3 py-1.5 rounded-xl bg-autumn-100 hover:bg-autumn-200 text-xs font-semibold text-autumn-800 transition">Next →</button>
+          </div>
+        </div>
+
+        <!-- GAME 2: CONTINUOUS, SIMPLE OR PERFECT? -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold">Activity 2 • Precision Drill</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Continuous, Stative or Perfect?</h3>
+            </div>
+            <span id="ppd-score" class="px-3 py-1 rounded-full bg-autumn-100 text-autumn-800 text-xs font-mono font-semibold">0 / 8</span>
+          </div>
+          <div id="ppd-container" class="space-y-3 max-h-[380px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- GAME 3: SPOT & FIX THE TRAP -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold">Activity 3 • Lesson 02 Trap Buster</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Spot &amp; Fix the Mistake</h3>
+            </div>
+            <span id="trap-score" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">0 / 6</span>
+          </div>
+          <div id="trap-container" class="space-y-3 max-h-[380px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- GAME 4: VOCABULARY EN-IT MATCH-UP -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Activity 4 • Memory Match</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">English ↔ Italian Vocab Match</h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="ipm-moves" class="px-3 py-1 rounded-full bg-parchment-100 text-stone-700 text-xs font-mono font-semibold">Moves: 0</span>
+              <button onclick="initIrregularMatch()" class="px-3 py-1 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">↻ Restart</button>
+            </div>
+          </div>
+          <p class="text-xs text-stone-600">Match each English vocabulary word (sage) with its Italian translation (amber).</p>
+          <div id="ipm-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+          <p id="ipm-status" class="text-xs font-semibold text-sage-800"></p>
+        </div>
+
+      </div>
+
+      <!-- SEND RESULTS TO LOUIE VIA PREPLY -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4 border-t-4 border-t-sage-600">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Homework Submission</span>
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Send Your Lesson 02 Results to Louie via Preply</h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+              When you finish practicing, click below to copy your score report and open Preply Messages—just paste (<kbd class="px-1.5 py-0.5 rounded bg-parchment-100 border border-[#dfd0b5] text-[10px]">Ctrl+V</kbd>) and send!
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <button onclick="copyAndOpenPreply()" class="px-4 py-2.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs sm:text-sm font-semibold text-white shadow-sm transition flex items-center gap-2">
+              <span>📋 Copy Report &amp; Open Preply</span>
+            </button>
+            <button onclick="downloadPreplyReport()" class="px-3 py-2.5 rounded-xl bg-parchment-100 hover:bg-parchment-200 border border-[#dfd0b5] text-xs font-semibold text-stone-800 transition">
+              ⬇️ Download .txt
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div class="lg:col-span-4 space-y-2">
+            <label for="preply-student-note" class="block text-xs font-semibold text-stone-700">Optional note or 4 homework sentences for Louie:</label>
+            <textarea id="preply-student-note" rows="4" oninput="refreshPreplyPreview()" placeholder="e.g. Ciao Louie! 1) At the moment I am working on... 2) Tomorrow I am going..." class="w-full rounded-xl bg-white border border-[#dfd0b5] p-3 text-xs text-stone-800 focus:outline-none"></textarea>
+          </div>
+          <div class="lg:col-span-8 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-stone-700">Preply Report Preview:</span>
+              <span id="preply-toast" class="text-xs font-semibold text-sage-800"></span>
+            </div>
+            <textarea id="preply-report-preview" rows="6" readonly class="w-full rounded-xl bg-parchment-50 border border-[#e6decb] p-3 font-mono text-[11px] text-stone-700 focus:outline-none"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script>
+    const LESSON_CONFIG = {
+      studentName: "Mattia",
+      lessonNumber: "Lesson 02",
+      lessonDate: "November 28, 2026",
+      lessonSubtitle: "Present Continuous, Stative Verbs & Future Plans • 46 Min • 18 Key Vocabulary Items",
+      l1FlagAndLabel: "🇮🇹 In italiano:",
+      heroHeadingHtml: `Welcome back, Mattia — Lesson 02: <span class="text-autumn-700 italic font-semibold">Present Continuous &amp; Future Plans</span>`,
+      heroIntroText: "Here is your complete Lesson 02 Sanctuary from November 28, 2026! Review our full interactive transcript (from your Parc Astérix ride certification in Paris to Present Continuous, Stative Verbs, and Italian-translated vocabulary), plus interactive exercises in Tab 6.",
+      defaultSpotlightKey: "currently"
+    };
+
+    const VOCAB_DB = {
+      "all-the-better": {
+        word: "all the better for seeing you",
+        ipa: "/ɔːl ðə ˈbet.ər fɔː ˈsiː.ɪŋ juː/",
+        pos: "idiomatic greeting",
+        level: "C1",
+        def: "A warm, polite British way to reply to 'How are you?', meaning seeing you has made my day even better.",
+        quote: "Louie (00:08): \"Yeah, all the better for seeing you.\"",
+        l1: "🇮🇹 ancora meglio ora che ti vedo",
+        turnId: "turn-3",
+        time: "00:08"
+      },
+      "certify": {
+        word: "certify",
+        ipa: "/ˈsɜː.tɪ.faɪ/",
+        pos: "verb",
+        level: "B2",
+        def: "To officially inspect and confirm that a structure, machine, or ride meets safety standards.",
+        quote: "Mattia (00:27): \"The inspection team was in the park to certify the ride.\"",
+        l1: "🇮🇹 certificare / collaudare",
+        turnId: "turn-6",
+        time: "00:27"
+      },
+      "day-by-day": {
+        word: "day by day",
+        ipa: "/deɪ baɪ deɪ/",
+        pos: "adverbial phrase",
+        level: "B2",
+        def: "Deciding or dealing with things gradually one day at a time, without a fixed advance plan.",
+        quote: "Mattia (02:37): \"My friend and I will decide day by day.\"",
+        l1: "🇮🇹 giorno per giorno",
+        turnId: "turn-12",
+        time: "02:37"
+      },
+      "clued-up": {
+        word: "clued up",
+        ipa: "/kluːd ʌp/",
+        pos: "adjective (UK informal)",
+        level: "C1",
+        def: "Well-informed and knowledgeable about a subject.",
+        quote: "Louie (03:43): \"You were quite clued up on the previous lesson.\"",
+        l1: "🇮🇹 ben informato / preparato",
+        turnId: "turn-13",
+        time: "03:43"
+      },
+      "future-plans": {
+        word: "future plans",
+        ipa: "/ˈfjuː.tʃər plænz/",
+        pos: "noun phrase",
+        level: "B1",
+        def: "Arrangements you have already thought about and decided to do in the future (expressed in English with Present Continuous).",
+        quote: "Louie (05:06): \"We also use Present Continuous for future plans — 'I am flying to Paris.'\"",
+        l1: "🇮🇹 programmi futuri (già decisi)",
+        turnId: "turn-17",
+        time: "05:06"
+      },
+      "go-on-vacation": {
+        word: "go on vacation",
+        ipa: "/ɡəʊ ɒn vəˈkeɪ.ʃən/",
+        pos: "collocation",
+        level: "B1",
+        def: "To travel or take time off for a holiday (note the preposition 'on', never 'to vacation').",
+        quote: "Louie (05:57): \"You're going on vacation — very good!\"",
+        l1: "🇮🇹 andare in vacanza",
+        turnId: "turn-19",
+        time: "05:57"
+      },
+      "stative-verbs": {
+        word: "stative verbs",
+        ipa: "/ˈsteɪ.tɪv vɜːbz/",
+        pos: "grammar term",
+        level: "B2",
+        def: "Verbs describing mental states, feelings, or possession (know, understand, want, like, have) that do NOT take -ing.",
+        quote: "Louie (08:01): \"When we talk about mental things in the head—like understand, remember, think—we do not put -ing on the end.\"",
+        l1: "🇮🇹 verbi di stato (niente -ing)",
+        turnId: "turn-29",
+        time: "08:01"
+      },
+      "temporary": {
+        word: "temporary",
+        ipa: "/ˈtem.pər.ər.i/",
+        pos: "adjective",
+        level: "B2",
+        def: "Lasting only for a limited period of time (this week, this month), not permanent.",
+        quote: "Louie (09:14): \"We also use Present Continuous for temporary situations happening this week or this month.\"",
+        l1: "🇮🇹 temporaneo / provvisorio",
+        turnId: "turn-31",
+        time: "09:14"
+      },
+      "cycling": {
+        word: "cycling",
+        ipa: "/ˈsaɪ.klɪŋ/",
+        pos: "noun / verb-ing",
+        level: "B1",
+        def: "Riding a bicycle for sport, exercise, or pleasure.",
+        quote: "Louie (13:53): \"We just say: 'I am working', 'I am cycling', 'I am traveling'.\"",
+        l1: "🇮🇹 andare in bici / ciclismo",
+        turnId: "turn-41",
+        time: "13:53"
+      },
+      "context": {
+        word: "context",
+        ipa: "/ˈkɒn.tekst/",
+        pos: "noun",
+        level: "B2",
+        def: "The situation surrounding a sentence that determines which tense or meaning fits best.",
+        quote: "Mattia (20:35): \"Ah, so it depends on the context!\"",
+        l1: "🇮🇹 contesto",
+        turnId: "turn-56",
+        time: "20:35"
+      },
+      "easy-to-get-around": {
+        word: "easy to get around",
+        ipa: "/ˈiː.zi tə ɡet əˈraʊnd/",
+        pos: "phrase",
+        level: "B2",
+        def: "Simple and convenient to travel from place to place inside a city.",
+        quote: "Mattia (39:23): \"Yes, Verona is easy to get around. It isn't a big city.\"",
+        l1: "🇮🇹 facile spostarsi / orientarsi",
+        turnId: "turn-84",
+        time: "39:23"
+      },
+      "currently": {
+        word: "currently",
+        ipa: "/ˈkʌr.ənt.li/",
+        pos: "adverb",
+        level: "B2",
+        def: "At the present time; right now (a classic trigger for Present Continuous).",
+        quote: "Louie (39:36): \"Currently, I am working.\"",
+        l1: "🇮🇹 attualmente / in questo periodo",
+        turnId: "turn-85",
+        time: "39:36"
+      },
+      "at-the-moment": {
+        word: "at the moment",
+        ipa: "/æt ðə ˈməʊ.mənt/",
+        pos: "phrase",
+        level: "B1",
+        def: "Right now; during this current period of time.",
+        quote: "Mattia (34:51): \"At the moment, I am preparing an inspection report.\"",
+        l1: "🇮🇹 al momento / ora",
+        turnId: "turn-77",
+        time: "34:51"
+      },
+      "deadline": {
+        word: "deadline",
+        ipa: "/ˈded.laɪn/",
+        pos: "noun",
+        level: "B2",
+        def: "The final time or date by which a task or project must be completed.",
+        quote: "Mattia (40:27): \"Wednesday was my deadline for preparing the ride for the inspection team.\"",
+        l1: "🇮🇹 scadenza",
+        turnId: "turn-86",
+        time: "40:27"
+      },
+      "schedule": {
+        word: "schedule",
+        ipa: "/ˈʃed.juːl/",
+        pos: "noun",
+        level: "B2",
+        def: "A plan of activities or tasks and when they will happen.",
+        quote: "Mattia (41:17): \"My schedule for next week is going to work, going to the gym, and relaxing in the evening.\"",
+        l1: "🇮🇹 programma / tabella di marcia",
+        turnId: "turn-90",
+        time: "41:17"
+      },
+      "so-far": {
+        word: "so far",
+        ipa: "/səʊ fɑːr/",
+        pos: "phrase",
+        level: "B2",
+        def: "Up until now (almost always paired with Present Perfect).",
+        quote: "Mattia (42:21): \"So far, I haven't visited America.\"",
+        l1: "🇮🇹 finora",
+        turnId: "turn-92",
+        time: "42:21"
+      },
+      "delayed": {
+        word: "delayed",
+        ipa: "/dɪˈleɪd/",
+        pos: "adjective",
+        level: "B1",
+        def: "Happening later than planned or scheduled (flights, trains, construction).",
+        quote: "Louie (42:26): \"Were you delayed at all during your trip?\"",
+        l1: "🇮🇹 in ritardo / posticipato",
+        turnId: "turn-93",
+        time: "42:26"
+      },
+      "confident": {
+        word: "confident",
+        ipa: "/ˈkɒn.fɪ.dənt/",
+        pos: "adjective",
+        level: "B2",
+        def: "Feeling sure and comfortable about your ability to do something well.",
+        quote: "Louie (42:40): \"I want to feel more confident speaking English.\"",
+        l1: "🇮🇹 sicuro/a di sé",
+        turnId: "turn-95",
+        time: "42:40"
+      }
+    };
+
+    const TRANSCRIPT_TURNS = [
+      { id: "turn-1", chapterId: "chap-1", chapterTitle: "Chapter I • Paris Ride Certification & Christmas Plans (00:03)", speaker: "Louie", time: "00:03", html: "Hello!", it: "Ciao!" },
+      { id: "turn-2", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "00:04", html: "Hi, hello! I'm good, and you?", it: "Ciao! Sto bene, e tu?" },
+      { id: "turn-3", chapterId: "", chapterTitle: "", speaker: "Louie", time: "00:08", html: "Yeah, <span class=\"vocab-mark\" data-vkey=\"all-the-better\" onclick=\"inspectVocab('all-the-better')\">all the better for seeing you</span>! May I ask — it's been a while — have you been in France?", it: "Ancora meglio ora che ti vedo! Posso chiederti — è passato un po' di tempo — sei stato in Francia?" },
+      { id: "turn-4", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "00:18", html: "Yes, last week I was in France, in Paris.", it: "Sì, la settimana scorsa ero in Francia, a Parigi." },
+      { id: "turn-5", chapterId: "", chapterTitle: "", speaker: "Louie", time: "00:23", html: "And how was France? How was it?", it: "E com'è andata in Francia? Com'è stato?" },
+      { id: "turn-6", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "00:27", html: "All good! I performed the acceleration test on the ride, and I changed the pressure to reduce the acceleration of the vehicle. On Tuesday, the inspection team was in the park to <span class=\"vocab-mark\" data-vkey=\"certify\" onclick=\"inspectVocab('certify')\">certify</span> <span class=\"asr-fix-pill\" title=\"Polished from 'certificate' (noun) to 'certify' (verb).\">✨ Verb: \"certify\"</span> the ride, and all good — there wasn't a problem, so the trip was good.", it: "Tutto bene! Ho eseguito il test di accelerazione sull'attrazione e ho modificato la pressione per ridurre l'accelerazione del veicolo. Martedì il team di ispezione era nel parco per certificare la giostra, e tutto bene: non c'è stato alcun problema, quindi il viaggio è andato bene." },
+      { id: "turn-7", chapterId: "", chapterTitle: "", speaker: "Louie", time: "01:20", html: "Nice, nice! And did you have time for yourself?", it: "Bello! E hai avuto un po' di tempo libero per te?" },
+      { id: "turn-8", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "01:28", html: "We started work at 8:00 a.m. and we finished work at 5:00 p.m. When we finished work, we went to the hotel, we had a shower, and we went out for dinner. After that, we went to sleep because we were so tired!", it: "Iniziavamo a lavorare alle 8:00 e finivamo alle 17:00. Quando finivamo di lavorare, andavamo in hotel, facevamo la doccia e uscivamo a cena. Dopodiché andavamo a dormire perché eravamo stanchissimi!" },
+      { id: "turn-9", chapterId: "", chapterTitle: "", speaker: "Louie", time: "02:08", html: "How was the food?", it: "Com'era il cibo?" },
+      { id: "turn-10", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "02:11", html: "My colleague and I went only to Italian restaurants, so we ate Italian food — so we didn't have a problem with the food!", it: "Io e il mio collega siamo andati solo in ristoranti italiani, quindi abbiamo mangiato cibo italiano — nessun problema con il cibo!" },
+      { id: "turn-11", chapterId: "", chapterTitle: "", speaker: "Louie", time: "02:29", html: "Oh, nice! And may I ask, what are your plans for Christmas?", it: "Ottimo! E posso chiederti quali sono i tuoi programmi per Natale?" },
+      { id: "turn-12", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "02:37", html: "For Christmas, I will not go to work for maybe two weeks, but I don't have a specific plan. Before Christmas, I'm going to Milan to watch a football match. For the Christmas holiday, I don't have a plan yet — my friend and I will decide <span class=\"vocab-mark\" data-vkey=\"day-by-day\" onclick=\"inspectVocab('day-by-day')\">day by day</span>.", it: "Per Natale non andrò al lavoro per circa due settimane, ma non ho un programma preciso. Prima di Natale vado a Milano a vedere una partita di calcio. Per le vacanze di Natale non ho ancora un piano: io e il mio amico decideremo giorno per giorno." },
+
+      { id: "turn-13", chapterId: "chap-2", chapterTitle: "Chapter II • Present Continuous: Now, Temporary Projects & Future Plans (03:43)", speaker: "Louie", time: "03:43", html: "Understandable! Very good — so you're not working over Christmas. Let me show you the canvas: today we are doing <strong>Present Continuous</strong>. You were quite <span class=\"vocab-mark\" data-vkey=\"clued-up\" onclick=\"inspectVocab('clued-up')\">clued up</span> on the previous lesson, so do you know when we use the Present Continuous?", it: "Comprensibile! Molto bene, quindi non lavori a Natale. Ti mostro la lavagna: oggi facciamo il Present Continuous. Eri molto preparato nella scorsa lezione, quindi sai quando usiamo il Present Continuous?" },
+      { id: "turn-14", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "04:10", html: "Yes! I use Present Continuous when I describe an action that I'm doing now: <em>\"I'm talking with you\"</em>, <em>\"I'm working.\"</em>", it: "Sì! Uso il Present Continuous quando descrivo un'azione che sto facendo adesso: \"Sto parlando con te\", \"Sto lavorando\"." },
+      { id: "turn-15", chapterId: "", chapterTitle: "", speaker: "Louie", time: "04:34", html: "Exactly right! And when else do we use Present Continuous besides right now?", it: "Esatto! E in quali altri casi usiamo il Present Continuous oltre ad adesso?" },
+      { id: "turn-16", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "04:42", html: "When else?", it: "In quali altri casi?" },
+      { id: "turn-17", chapterId: "", chapterTitle: "", speaker: "Louie", time: "05:06", html: "We also use it for <span class=\"vocab-mark\" data-vkey=\"future-plans\" onclick=\"inspectVocab('future-plans')\">future plans</span>! For example, if I ask, <em>\"What are you doing next month?\"</em> you can say: <em>\"I am flying to Paris\"</em> or <em>\"I am going to a football game.\"</em> For example, what are you doing next summer?", it: "Lo usiamo anche per i programmi futuri! Ad esempio, se ti chiedo: \"Cosa fai il mese prossimo?\", puoi dire: \"Volo a Parigi\" o \"Vado a una partita di calcio\". Ad esempio, cosa fai la prossima estate?" },
+      { id: "turn-18", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "05:50", html: "Next summer, I'm going on vacation with my friends.", it: "La prossima estate vado in vacanza con i miei amici." },
+      { id: "turn-19", chapterId: "", chapterTitle: "", speaker: "Louie", time: "05:57", html: "You're <span class=\"vocab-mark\" data-vkey=\"go-on-vacation\" onclick=\"inspectVocab('go-on-vacation')\">going on vacation</span> — very good! And where are you going?", it: "\"Going ON vacation\" — molto bene! E dove andate?" },
+      { id: "turn-20", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "06:05", html: "I don't know yet! For example: <em>\"I'm going to America, and I'm visiting Central Park.\"</em>", it: "Non lo so ancora! Per esempio: \"Vado in America e visito Central Park\"." },
+      { id: "turn-21", chapterId: "", chapterTitle: "", speaker: "Louie", time: "06:29", html: "Nice, very good! And what are your plans for this weekend? What are you doing this weekend?", it: "Ottimo! E quali sono i tuoi programmi per questo weekend? Cosa fai questo fine settimana?" },
+      { id: "turn-22", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "06:36", html: "This weekend, I'm going out with my friends.", it: "Questo weekend esco con i miei amici." },
+      { id: "turn-23", chapterId: "", chapterTitle: "", speaker: "Louie", time: "06:49", html: "Cool! And what are you doing with your friends?", it: "Bello! E cosa fate insieme?" },
+      { id: "turn-24", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "06:59", html: "I'm going out to eat tomorrow evening and to have a drink.", it: "Esco a mangiare domani sera e a bere qualcosa." },
+      { id: "turn-25", chapterId: "", chapterTitle: "", speaker: "Louie", time: "07:18", html: "Ah, so you're going to a restaurant and a bar! What will you drink at the bar?", it: "Ah, quindi vai al ristorante e in un bar! Cosa berrai al bar?" },
+      { id: "turn-26", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "07:35", html: "I'm drinking a gin and tonic!", it: "Bevo un gin tonic!" },
+      { id: "turn-27", chapterId: "", chapterTitle: "", speaker: "Louie", time: "07:38", html: "Hey, very nice!", it: "Ehi, ottima scelta!" },
+      { id: "turn-28", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "07:45", html: "Do I use the Present Continuous for tomorrow here too — <em>\"Tomorrow I'm going to a bar and I'm drinking a gin and tonic\"</em>?", it: "Uso il Present Continuous per domani anche qui — \"Domani vado in un bar e bevo un gin tonic\"?" },
+      { id: "turn-29", chapterId: "", chapterTitle: "", speaker: "Louie", time: "08:01", html: "Good question! Going to the bar is your fixed plan (<em>\"Tomorrow I'm going to a bar\"</em>), while ordering a drink on the night is usually <em>\"I'll have a gin and tonic.\"</em> That also brings us to <span class=\"vocab-mark\" data-vkey=\"stative-verbs\" onclick=\"inspectVocab('stative-verbs')\">stative verbs</span>: when we talk about mental states in your head (like <em>understand, remember, think, know</em>), feelings/desires (<em>want, like</em>), or possession (<em>have</em>), we do <strong>not</strong> put <em>-ing</em> on the end. Right now, you <strong>want</strong> to improve your English — never <em>\"I am wanting.\"</em> For example, do you have any brothers and sisters?", it: "Ottima domanda! Andare al bar è il tuo programma fisso (\"Tomorrow I'm going to a bar\"), mentre ordinare da bere sul momento è di solito \"I'll have a gin and tonic\". Questo ci porta anche ai verbi di stato (stative verbs): quando parliamo di stati mentali (understand, remember, think, know), desideri/sentimenti (want, like) o possesso (have), NON mettiamo -ing alla fine. Ad esempio, hai fratelli o sorelle?" },
+      { id: "turn-30", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "09:11", html: "Yes, I have one sister.", it: "Sì, ho una sorella." },
+      { id: "turn-31", chapterId: "", chapterTitle: "", speaker: "Louie", time: "09:14", html: "Exactly: <em>\"I have one sister\"</em> — no <em>-ing</em>. Now let's add the third use of Present Continuous: <span class=\"vocab-mark\" data-vkey=\"temporary\" onclick=\"inspectVocab('temporary')\">temporary</span> situations or projects happening around now — within this week, this month, or this season. For example: <em>\"We are designing a ride for Disneyland Florida.\"</em> What are you doing this month in November?", it: "Esatto: \"I have one sister\" — niente -ing. Ora aggiungiamo il terzo uso del Present Continuous: situazioni o progetti temporanei in corso in questo periodo (questa settimana, questo mese). Ad esempio: \"Stiamo progettando un'attrazione per Disneyland Florida\". Tu cosa stai facendo questo mese?" },
+      { id: "turn-32", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "11:19", html: "I'm designing a ride for Universal Studios in England.", it: "Sto progettando un'attrazione per gli Universal Studios in Inghilterra." },
+      { id: "turn-33", chapterId: "", chapterTitle: "", speaker: "Louie", time: "11:32", html: "That is so cool! That's near where I'm from. Our nearest big theme park right now is Thorpe Park. Do you know Thorpe Park?", it: "Fantastico! È vicino a dove sono nato. Il nostro parco divertimenti più grande lì vicino al momento è Thorpe Park. Conosci Thorpe Park?" },
+      { id: "turn-34", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "12:05", html: "No, I know Chessington — because we have a ride in Chessington, though I don't know the details about it.", it: "No, conosco Chessington — perché abbiamo un'attrazione a Chessington, anche se non ne conosco i dettagli." },
+      { id: "turn-35", chapterId: "", chapterTitle: "", speaker: "Louie", time: "12:19", html: "Chessington used to be our biggest park, but because of local planning laws, rides at Chessington cannot go above the treetops! At Thorpe Park you can build above the trees, so Thorpe Park became our biggest coaster park.", it: "Chessington era il nostro parco più grande, ma per via delle leggi urbanistiche locali le giostre a Chessington non possono superare l'altezza degli alberi! A Thorpe Park invece si può costruire sopra gli alberi." },
+      { id: "turn-36", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "12:51", html: "Okay, I didn't know this! I'll ask my colleague about it.", it: "Ok, non lo sapevo! Chiederò al mio collega." },
+      { id: "turn-37", chapterId: "", chapterTitle: "", speaker: "Louie", time: "12:57", html: "And what are you doing this year in general?", it: "E cosa stai facendo quest'anno in generale?" },
+      { id: "turn-38", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "13:29", html: "This year I'm working, and I'm riding a bicycle as a hobby.", it: "Quest'anno sto lavorando e vado in bicicletta per hobby." },
+      { id: "turn-39", chapterId: "", chapterTitle: "", speaker: "Louie", time: "13:53", html: "Good! Notice we go straight to the action verb — <em>\"I am working\"</em>, <em>\"I am <span class=\"vocab-mark\" data-vkey=\"cycling\" onclick=\"inspectVocab('cycling')\">cycling</span>\"</em>, <em>\"I am traveling\"</em> (never <em>\"I'm doing working\"</em>). Now, can you ask me a question using the Present Continuous?", it: "Bene! Nota che andiamo dritti al verbo d'azione: \"I am working\", \"I am cycling\", \"I am traveling\" (mai \"I'm doing working\"). Ora puoi farmi tu una domanda usando il Present Continuous?" },
+      { id: "turn-40", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "15:03", html: "What are you doing this week?", it: "Cosa stai facendo questa settimana?" },
+      { id: "turn-41", chapterId: "", chapterTitle: "", speaker: "Louie", time: "15:09", html: "This week, I am teaching!", it: "Questa settimana sto insegnando!" },
+      { id: "turn-42", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "15:17", html: "And what are you doing this weekend?", it: "E cosa fai questo weekend?" },
+      { id: "turn-43", chapterId: "", chapterTitle: "", speaker: "Louie", time: "15:23", html: "This weekend, I am going to a massage parlor — I pulled my leg doing weighted squats at the gym because I forgot my trainers!", it: "Questo weekend vado in un centro massaggi: mi sono stirato una gamba facendo squat con i pesi in palestra perché avevo dimenticato le scarpe da ginnastica!" },
+      { id: "turn-44", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "15:53", html: "Squats are the worst exercise in the gym!", it: "Gli squat sono il peggior esercizio in palestra!" },
+      { id: "turn-45", chapterId: "", chapterTitle: "", speaker: "Louie", time: "15:57", html: "Haha, yes — I do kickboxing, so I need them to keep my side kick strong! Do you have any questions so far?", it: "Haha, sì — faccio kickboxing, quindi mi servono per rinforzare il calcio laterale! Hai domande finora?" },
+
+      { id: "turn-46", chapterId: "chap-3", chapterTitle: "Chapter III • Present Continuous vs. \"Will\" & Stative Verbs (17:15)", speaker: "Mattia", time: "17:15", html: "Just to confirm: I use Present Continuous to describe an action I'm doing now, and to describe my future plans?", it: "Solo per confermare: uso il Present Continuous per descrivere un'azione che faccio ora e per i miei programmi futuri?" },
+      { id: "turn-47", chapterId: "", chapterTitle: "", speaker: "Louie", time: "17:41", html: "Yes — specifically your pre-arranged future plans!", it: "Sì — nello specifico i tuoi programmi futuri già organizzati!" },
+      { id: "turn-48", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "17:51", html: "One question: if I say <em>\"This Christmas, I will go to New York\"</em> vs. <em>\"This Christmas, I'm going to New York\"</em> — are the two sentences equal?", it: "Una domanda: se dico \"Questo Natale andrò (will go) a New York\" oppure \"Questo Natale vado (I'm going) a New York\" — le due frasi sono uguali?" },
+      { id: "turn-49", chapterId: "", chapterTitle: "", speaker: "Louie", time: "18:24", html: "Great question — not quite! If someone asks, <em>\"What are your plans for Christmas?\"</em> and you have already thought about it and booked it, we say: <em>\"I am going to New York.\"</em> Using <em>\"I will go to New York\"</em> sounds like you just decided on the spot right now!", it: "Ottima domanda — non proprio! Se qualcuno ti chiede \"Quali sono i tuoi programmi per Natale?\" e ci hai già pensato e prenotato, diciamo: \"I am going to New York\". Usare \"I will go\" suona come se lo avessi appena deciso sul momento!" },
+      { id: "turn-50", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "19:54", html: "So when do I use <em>will</em>?", it: "Quindi quando uso \"will\"?" },
+      { id: "turn-51", chapterId: "", chapterTitle: "", speaker: "Louie", time: "20:23", html: "Use <em>will</em> when you decide right now during the conversation (for example, if I offer you a choice between Paris or Germany right now), or when there isn't a fixed plan yet.", it: "Usa \"will\" quando decidi sul momento durante la conversazione, oppure quando non c'è ancora un piano fissato." },
+      { id: "turn-52", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "20:35", html: "Ah, so it depends on the <span class=\"vocab-mark\" data-vkey=\"context\" onclick=\"inspectVocab('context')\">context</span>! If it's something I prepared in advance, like a vacation, I use Present Continuous. If I'm speaking with you and decide now — like <em>\"I will do my homework tomorrow morning\"</em> — I use <em>will</em>.", it: "Ah, quindi dipende dal contesto! Se è qualcosa che ho preparato in anticipo, come una vacanza, uso il Present Continuous. Se sto parlando con te e decido adesso — tipo \"Farò i compiti domani mattina\" — uso \"will\"." },
+      { id: "turn-53", chapterId: "", chapterTitle: "", speaker: "Louie", time: "21:09", html: "Spot on — 100% right! Now let's double-check stative verbs (brain, heart, and owning). Can you ask me a question with a possession stative verb?", it: "Perfetto — esatto al 100%! Ora verifichiamo i verbi di stato (mente, cuore e possesso). Puoi farmi una domanda con un verbo di possesso?" },
+      { id: "turn-54", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "23:25", html: "How many cars do you have?", it: "Quante auto hai?" },
+      { id: "turn-55", chapterId: "", chapterTitle: "", speaker: "Louie", time: "23:36", html: "Good! <em>\"I have one car.\"</em> Easy peasy. Now ask me a stative verb question using a brain verb!", it: "Bene! \"Ho una macchina\". Facilissimo. Ora fammi una domanda con un verbo mentale!" },
+      { id: "turn-56", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "24:28", html: "What do you think about Inter Milan?", it: "Cosa pensi dell'Inter?" },
+      { id: "turn-57", chapterId: "", chapterTitle: "", speaker: "Louie", time: "24:38", html: "Haha, I'm joking — great question! And what about a feeling verb: do you hate Manchester United?", it: "Haha, ottima domanda! E con un verbo di sentimento: odi il Manchester United?" },
+      { id: "turn-58", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "25:22", html: "No, only when they play against Inter Milan! At other times I don't hate Manchester United. I hate Manchester City, because three years ago we lost the Champions League final to Manchester City!", it: "No, solo quando giocano contro l'Inter! Negli altri momenti non odio il Manchester United. Odio il Manchester City, perché tre anni fa abbiamo perso la finale di Champions League contro il Manchester City!" },
+
+      { id: "turn-59", chapterId: "chap-4", chapterTitle: "Chapter IV • Practice Drills & Present Perfect Contrast (26:07)", speaker: "Louie", time: "26:07", html: "Haha, fair enough! Now let's try 6 fill-in-the-gap sentences choosing between Present Continuous and Present Simple.", it: "Haha, comprensibile! Ora proviamo 6 frasi da completare scegliendo tra Present Continuous e Present Simple." },
+      { id: "turn-60", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "26:34", html: "1) <em>\"Right now, my team <strong>is designing</strong></em> <span class=\"asr-fix-pill\" title=\"Remember: 'my team' is singular (it) -> 'is designing'.\">✨ Singular: \"is designing\"</span> <em>a ride for a park in England.\"</em> — Present Continuous!", it: "1) \"In questo momento il mio team sta progettando un'attrazione per un parco in Inghilterra.\" — Present Continuous!" },
+      { id: "turn-61", chapterId: "", chapterTitle: "", speaker: "Louie", time: "26:51", html: "Very good! Number 2?", it: "Molto bene! Numero 2?" },
+      { id: "turn-62", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "27:07", html: "2) <em>\"I <strong>want</strong> to feel more confident when I speak English.\"</em>", it: "2) \"Voglio sentirmi più sicuro quando parlo inglese.\"" },
+      { id: "turn-63", chapterId: "", chapterTitle: "", speaker: "Louie", time: "27:13", html: "Nice! Number 3?", it: "Ottimo! Numero 3?" },
+      { id: "turn-64", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "27:21", html: "3) <em>\"Usually we <strong>speak</strong> Italian in the office, but today we <strong>are speaking</strong> English.\"</em> I use Present Continuous in the second part because it's an ongoing action happening today.", it: "3) \"Di solito parliamo italiano in ufficio, ma oggi parliamo inglese.\" Uso il Present Continuous nella seconda parte perché è un'azione in corso oggi." },
+      { id: "turn-65", chapterId: "", chapterTitle: "", speaker: "Louie", time: "27:54", html: "Perfect explanation! Number 4?", it: "Spiegazione perfetta! Numero 4?" },
+      { id: "turn-66", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "27:56", html: "4) <em>\"Next week, I <strong>am going</strong> to Paris for a three-day test.\"</em>", it: "4) \"La prossima settimana vado a Parigi per un test di tre giorni.\"" },
+      { id: "turn-67", chapterId: "", chapterTitle: "", speaker: "Louie", time: "28:26", html: "Exactly — because a three-day work test is already scheduled and planned. What about number 5?", it: "Esatto, perché un test di lavoro di tre giorni è già programmato. E la numero 5?" },
+      { id: "turn-68", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "29:50", html: "5) <em>\"Have you understand the difference now?\"</em>", it: "5) \"Hai capito la differenza ora?\"" },
+      { id: "turn-69", chapterId: "", chapterTitle: "", speaker: "Louie", time: "29:54", html: "Careful here! Because <em>understand</em> is a stative verb in the present, we ask: <em>\"<strong>Do you understand</strong> the difference now?\"</em> (Never <em>\"Have you understand\"</em> or <em>\"Are you understanding\"</em>.) Is that clear?", it: "Attenzione qui! Poiché \"understand\" è un verbo di stato al presente, chiediamo: \"Do you understand the difference now?\" (Mai \"Have you understand\" o \"Are you understanding\"). È chiaro?" },
+      { id: "turn-70", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "31:18", html: "Yes, I understand!", it: "Sì, capisco!" },
+      { id: "turn-71", chapterId: "", chapterTitle: "", speaker: "Louie", time: "31:20", html: "Perfect! And number 6?", it: "Perfetto! E la numero 6?" },
+      { id: "turn-72", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "31:25", html: "6) <em>\"She <strong>isn't working</strong> today — she's on holiday.\"</em>", it: "6) \"Oggi non lavora — è in ferie.\"" },
+      { id: "turn-73", chapterId: "", chapterTitle: "", speaker: "Louie", time: "31:32", html: "Very nice! Now let's compare <strong>Present Continuous vs. Present Perfect</strong>: remember, from the past up to now (with <em>for</em> or <em>since</em>) is Present Perfect (<em>\"I have worked in Verona since 2024\"</em>). Try number 1 here!", it: "Molto bene! Ora confrontiamo Present Continuous e Present Perfect: ricorda che dal passato fino a oggi (con for o since) si usa il Present Perfect. Prova la numero 1!" },
+      { id: "turn-74", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "32:41", html: "<em>\"I'm living in Verona since I was born\"</em>... no, wait!", it: "\"Vivo a Verona da quando sono nato\"... no, aspetta!" },
+      { id: "turn-75", chapterId: "", chapterTitle: "", speaker: "Louie", time: "32:48", html: "Aha — because of <strong>since</strong> (connecting when you were born up to now), it must be Present Perfect: <em>\"I <strong>have lived</strong> (or <strong>I've lived</strong>) in Verona since I was born.\"</em> (Note: <em>\"I lived\"</em> alone is Past Simple for a finished past period, so with <em>since I was born</em> always keep <em>have</em> / <em>'ve</em>!)", it: "Esatto: per via di \"since\" (che collega la nascita fino a oggi), serve il Present Perfect: \"I have lived (o I've lived) in Verona since I was born\"!" },
+      { id: "turn-76", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "34:35", html: "Okay, perfect — when an action started in the past and continues to now with <em>since</em>, I use Present Perfect.", it: "Ok, perfetto — quando un'azione è iniziata nel passato e continua ancora adesso con \"since\", uso il Present Perfect." },
+      { id: "turn-77", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "34:51", html: "2) <em>\"<span class=\"vocab-mark\" data-vkey=\"at-the-moment\" onclick=\"inspectVocab('at-the-moment')\">At the moment</span>, I <strong>am preparing</strong> an inspection report.\"</em>", it: "2) \"Al momento sto preparando un rapporto di ispezione.\"" },
+      { id: "turn-78", chapterId: "", chapterTitle: "", speaker: "Louie", time: "35:05", html: "Very good! And number 3: <em>\"We __________ (not / finish) the calculations yet.\"</em>", it: "Ottimo! E la numero 3: \"Non abbiamo ancora finito i calcoli\"." },
+      { id: "turn-79", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "35:18", html: "<em>\"We didn't finish\"</em> — or why can't I say <em>\"We don't finish the calculations yet\"</em>?", it: "\"We didn't finish\" — o perché non posso dire \"We don't finish the calculations yet\"?" },
+      { id: "turn-80", chapterId: "", chapterTitle: "", speaker: "Louie", time: "35:46", html: "Great question! <strong>Don't</strong> is only for Present Simple routines and general facts (like <em>\"I don't like pancakes\"</em>). Because <strong>yet</strong> connects the past up until now, it belongs to <strong>Present Perfect</strong> — which uses <strong>have / haven't</strong> as its helper verb: <em>\"We <strong>haven't finished</strong> the calculations yet.\"</em>", it: "Ottima domanda! \"Don't\" si usa solo per il Present Simple (abitudini o fatti generali come \"Non mi piacciono i pancake\"). Poiché \"yet\" collega il passato fino ad adesso, richiede il Present Perfect, che usa \"have / haven't\": \"We haven't finished the calculations yet\"." },
+      { id: "turn-81", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "37:26", html: "Okay, now I understand — yes!", it: "Ok, adesso ho capito — sì!" },
+
+      { id: "turn-82", chapterId: "chap-5", chapterTitle: "Chapter V • Vocabulary Builder & Next Lesson Wrap-Up (38:21)", speaker: "Louie", time: "38:21", html: "Now let's go through today's vocabulary! First: <strong>easy to get around</strong> — when a city is easy to travel around. For example, Oxford and Tokyo are easy to get around. Is Verona easy to get around?", it: "Ora vediamo il vocabolario di oggi! Primo: \"easy to get around\" — quando è facile spostarsi in una città. È facile spostarsi a Verona?" },
+      { id: "turn-83", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "39:23", html: "Yes, Verona is <span class=\"vocab-mark\" data-vkey=\"easy-to-get-around\" onclick=\"inspectVocab('easy-to-get-around')\">easy to get around</span>! Milan and Rome, so-so — they're big cities — but Verona, yes.", it: "Sì, a Verona è facile spostarsi! Milano e Roma così così, ma Verona sì." },
+      { id: "turn-84", chapterId: "", chapterTitle: "", speaker: "Louie", time: "39:36", html: "Next: <span class=\"vocab-mark\" data-vkey=\"currently\" onclick=\"inspectVocab('currently')\">currently</span> and <strong>at the moment</strong> — both are great triggers for Present Continuous (<em>\"Currently, I am working\"</em>). Next word: <strong>deadline</strong>. Did you have a deadline in Paris?", it: "Poi: \"currently\" e \"at the moment\" — entrambi ottimi indicatori per il Present Continuous. Parola successiva: \"deadline\" (scadenza). Avevi una scadenza a Parigi?" },
+      { id: "turn-85", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "40:27", html: "Yes, I had a <span class=\"vocab-mark\" data-vkey=\"deadline\" onclick=\"inspectVocab('deadline')\">deadline</span>! Wednesday was my deadline for preparing the ride for the inspection team that arrived at the park the next day.", it: "Sì, avevo una scadenza! Mercoledì era la mia scadenza per preparare l'attrazione per il team di ispezione che arrivava al parco il giorno dopo." },
+      { id: "turn-86", chapterId: "", chapterTitle: "", speaker: "Louie", time: "40:53", html: "Very good! Next: <strong>schedule</strong>. What is your schedule like for next week?", it: "Molto bene! Poi: \"schedule\" (programma). Qual è il tuo programma per la prossima settimana?" },
+      { id: "turn-87", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "41:17", html: "My <span class=\"vocab-mark\" data-vkey=\"schedule\" onclick=\"inspectVocab('schedule')\">schedule</span> for next week is going to work, going to the gym, and relaxing in the evening.", it: "Il mio programma per la prossima settimana è andare al lavoro, andare in palestra e rilassarmi la sera." },
+      { id: "turn-88", chapterId: "", chapterTitle: "", speaker: "Louie", time: "41:47", html: "Nice! Next phrase: <strong>so far</strong> (<em>finora</em>), which pairs with Present Perfect — <em>\"So far, I've been to France four times.\"</em> Have you been to the States?", it: "Bene! Espressione successiva: \"so far\" (finora), che si usa con il Present Perfect. Sei mai stato negli Stati Uniti?" },
+      { id: "turn-89", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "42:21", html: "No — <span class=\"vocab-mark\" data-vkey=\"so-far\" onclick=\"inspectVocab('so-far')\">so far</span>, I haven't visited America!", it: "No — finora non ho visitato l'America!" },
+      { id: "turn-90", chapterId: "", chapterTitle: "", speaker: "Louie", time: "42:26", html: "Perfect sentence! Next: <span class=\"vocab-mark\" data-vkey=\"delayed\" onclick=\"inspectVocab('delayed')\">delayed</span>. Were you delayed at all during your Paris trip?", it: "Frase perfetta! Poi: \"delayed\" (in ritardo). Hai subito ritardi durante il viaggio a Parigi?" },
+      { id: "turn-91", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "42:39", html: "No, no delays!", it: "No, nessun ritardo!" },
+      { id: "turn-92", chapterId: "", chapterTitle: "", speaker: "Louie", time: "42:40", html: "And our final word: <span class=\"vocab-mark\" data-vkey=\"confident\" onclick=\"inspectVocab('confident')\">confident</span>. Last session you said <em>\"I want to improve my confidence\"</em> — an even more natural way to say that is: <em>\"I want to feel more confident speaking English.\"</em>", it: "E l'ultima parola: \"confident\" (sicuro di sé). La scorsa volta hai detto \"I want to improve my confidence\" — un modo ancora più naturale è: \"I want to feel more confident speaking English\"." },
+      { id: "turn-93", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "44:10", html: "<em>\"I want to feel more confident speaking English.\"</em> Got it! Can you share today's notes with me?", it: "\"I want to feel more confident speaking English.\" Capito! Puoi condividere con me gli appunti di oggi?" },
+      { id: "turn-94", chapterId: "", chapterTitle: "", speaker: "Louie", time: "45:00", html: "Absolutely — I'll upload your Lesson 02 notes and transcript to your Sanctuary portal right now, and I'll see you in tomorrow's lesson!", it: "Certamente — carico subito gli appunti e la trascrizione della Lezione 02 sul tuo portale Sanctuary, e ci vediamo alla lezione di domani!" },
+      { id: "turn-95", chapterId: "", chapterTitle: "", speaker: "Mattia", time: "45:55", html: "Thank you, have a good night!", it: "Grazie, buonanotte!" }
+    ];
+
+    const STUDENT_STRENGTHS = [
+      {
+        time: "🕒 00:27",
+        phrase: "Clear Technical Storytelling (Past Simple)",
+        desc: "You explained your Paris trip smoothly in Past Simple—covering acceleration tests, pressure adjustments, and safety certification with zero hesitation."
+      },
+      {
+        time: "🕒 20:35",
+        phrase: "Mastering 'Present Continuous vs. Will' by Context",
+        desc: "You summarized the exact difference in your own words: Present Continuous for prepared plans (a holiday) vs. 'will' for decisions made in the moment."
+      },
+      {
+        time: "🕒 23:25 & 24:28",
+        phrase: "Spot-On Stative Verb Questions",
+        desc: "You immediately formed two natural Present Simple questions with stative verbs: 'How many cars do you have?' and 'What do you think about Inter Milan?'"
+      },
+      {
+        time: "🕒 40:27 & 42:21",
+        phrase: "Instant Active Use of New Vocabulary",
+        desc: "Right after learning 'deadline' and 'so far', you built accurate, natural sentences about your Wednesday inspection deadline and 'So far, I haven't visited America.'"
+      }
+    ];
+
+    const GENTLE_POLISHES = [
+      {
+        topic: "Stative Verb Questions ('Do you...?' vs. 'Have you...?')",
+        time: "29:50",
+        said: "Have you understand the difference now?",
+        natural: "Do you understand the difference now?",
+        why: "'Understand' is a mental stative verb in the present, so questions use 'Do you + base verb?' (never 'Have you understand' or 'Are you understanding')."
+      },
+      {
+        topic: "Ongoing Past-to-Now with 'Since'",
+        time: "32:41",
+        said: "I'm living in Verona since I was born.",
+        natural: "I have lived (I've lived) in Verona since I was born.",
+        why: "Whenever 'since' or 'for' connects the past to now, switch from Present Continuous to Present Perfect ('have/has + past participle')."
+      },
+      {
+        topic: "Negative Present Perfect with 'Yet'",
+        time: "35:18",
+        said: "We didn't finish / We don't finish the calculations yet.",
+        natural: "We haven't finished the calculations yet.",
+        why: "'Don't' is for Present Simple routines; 'yet' bridges the past to right now, so pair it with 'haven't / hasn't + past participle'."
+      },
+      {
+        topic: "Singular Collective Nouns ('My team is...')",
+        time: "26:34",
+        said: "Right now, my team are designed a ride...",
+        natural: "Right now, my team is designing a ride...",
+        why: "Treat 'my team' as one single unit ('is') and add '-ing' (not '-ed') for Present Continuous."
+      },
+      {
+        topic: "Preposition with Vacation / Holiday",
+        time: "05:50",
+        said: "Next summer, I'm going to vacation with my friends.",
+        natural: "Next summer, I'm going on vacation with my friends.",
+        why: "We go TO a place (go to America, go to Paris), but we go ON vacation / ON holiday / ON a trip."
+      },
+      {
+        topic: "Certify (Verb) vs. Certificate (Noun)",
+        time: "00:27",
+        said: "...in the park for certificate the ride.",
+        natural: "...in the park to certify the ride.",
+        why: "Use 'to + verb' ('to certify') to express purpose ('per certificare'), whereas 'a certificate' is the paper document."
+      }
+    ];
+
+    const ASR_FIXES = [
+      {
+        time: "00:27",
+        speaker: "Mattia",
+        wrong: "for certificate the ride",
+        right: "to certify the ride",
+        note: "Polished noun 'certificate' into the action verb 'to certify'."
+      },
+      {
+        time: "02:37",
+        speaker: "Mattia",
+        wrong: "a specific plain",
+        right: "a specific plan",
+        note: "Pronunciation tip: 'plan' (/plæn/, short 'a') vs. 'plane/plain' (/pleɪn/)."
+      },
+      {
+        time: "12:05",
+        speaker: "Mattia",
+        wrong: "Chenshington",
+        right: "Chessington",
+        note: "Chessington World of Adventures — theme park southwest of London."
+      },
+      {
+        time: "26:34",
+        speaker: "Mattia",
+        wrong: "are designed",
+        right: "is designing",
+        note: "Present Continuous form: am/is/are + verb-ing."
+      }
+    ];
+
+    const CULTURAL_PLACES = [
+      {
+        meta: "Grammar Focus • Lesson 02",
+        badge: "Present Continuous",
+        title: "Now, Temporary Projects & Fixed Plans",
+        desc: "Formula: Subject + am/is/are + verb-ing. Use it for actions happening right now, temporary projects this week/month ('I'm designing a ride for Universal'), and pre-arranged plans ('Next week I'm going to Paris').",
+        quote: "\"Usually we speak Italian in the office, but today we are speaking English.\"",
+        tags: ["present-continuous", "future-plans", "grammar"]
+      },
+      {
+        meta: "Context Rule • Future",
+        badge: "Continuous vs. Will",
+        title: "Pre-Planned ('I'm going') vs. On-the-Spot ('I'll go')",
+        desc: "When you have already prepared or arranged a plan, native speakers use Present Continuous ('This Christmas, I'm going to New York'). Reserve 'will' for spontaneous decisions made during the conversation or open plans ('We will decide day by day').",
+        quote: "\"Ah, so it depends on the context! If I prepared it in advance, I use Present Continuous.\"",
+        tags: ["will", "plans", "nuance"]
+      },
+      {
+        meta: "UK Engineering Trivia",
+        badge: "Theme Parks",
+        title: "Thorpe Park, Chessington & Universal UK",
+        desc: "While Mattia's company has a ride at Chessington and is currently designing an attraction for the brand-new Universal UK park near Oxford, Chessington rides legally cannot rise above the tree line—making Thorpe Park the UK's tallest thrill-coaster hub.",
+        quote: "\"I'm designing a ride for Universal Studios in England.\"",
+        tags: ["universal-uk", "thorpe-park", "chessington"]
+      }
+    ];
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: "1. You booked your flights last month. Someone asks: 'What are your plans for Christmas?' Which is most natural?",
+        options: [
+          "I'm going to New York.",
+          "I will go to New York.",
+          "I go to New York."
+        ],
+        correct: 0,
+        explain: "For pre-arranged plans you already prepared, use Present Continuous ('I'm going')."
+      },
+      {
+        q: "2. Which question is grammatically correct right now?",
+        options: [
+          "Do you understand the difference now?",
+          "Are you understanding the difference now?",
+          "Have you understand the difference now?"
+        ],
+        correct: 0,
+        explain: "'Understand' is a mental stative verb — never add '-ing', and form present questions with 'Do you...?'."
+      },
+      {
+        q: "3. Choose the correct sentence for someone born in Verona who still lives there today:",
+        options: [
+          "I have lived in Verona since I was born.",
+          "I am living in Verona since I was born.",
+          "I live in Verona since I was born."
+        ],
+        correct: 0,
+        explain: "With 'since' or 'for' connecting the past to now, always use Present Perfect ('have lived')."
+      },
+      {
+        q: "4. Complete the sentence: 'We __________ the stress calculations yet.'",
+        options: [
+          "haven't finished",
+          "don't finish",
+          "aren't finishing"
+        ],
+        correct: 0,
+        explain: "'Yet' connects the past up to now, requiring Present Perfect ('haven't finished')."
+      },
+      {
+        q: "5. Complete the contrast: 'Usually we speak Italian in the office, but today we __________ English.'",
+        options: [
+          "are speaking",
+          "speak",
+          "have spoken"
+        ],
+        correct: 0,
+        explain: "'Today' is a temporary ongoing exception to the usual routine → Present Continuous ('are speaking')."
+      },
+      {
+        q: "6. Which word means 'the final date or time by which a task must be finished' (scadenza)?",
+        options: [
+          "deadline",
+          "schedule",
+          "delayed"
+        ],
+        correct: 0,
+        explain: "'Deadline' = scadenza ('Wednesday was my deadline for preparing the ride')."
+      }
+    ];
+
+    const FLASHCARD_KEYS = Object.keys(VOCAB_DB);
+    // CORE APPLICATION ENGINE
+    let currentCardIndex = 0;
+    let isCardFlipped = false;
+    let quizAnswered = new Set();
+    let speechRate = 1.0;
+
+    function initHeaderAndHero() {
+      document.getElementById('page-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary | ${LESSON_CONFIG.lessonNumber}`;
+      document.getElementById('brand-initial').textContent = LESSON_CONFIG.studentName.charAt(0).toUpperCase();
+      document.getElementById('brand-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary`;
+      document.getElementById('brand-badge').textContent = `${LESSON_CONFIG.lessonNumber} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-meta-pill').textContent = `${LESSON_CONFIG.lessonDate} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-heading').innerHTML = LESSON_CONFIG.heroHeadingHtml;
+      document.getElementById('hero-intro').textContent = LESSON_CONFIG.heroIntroText;
+      document.getElementById('opt-student-speaker').value = LESSON_CONFIG.studentName;
+      document.getElementById('opt-student-speaker').textContent = `${LESSON_CONFIG.studentName}'s Turns Only`;
+      document.getElementById('stat-vocab-count').textContent = `${Object.keys(VOCAB_DB).length} Items`;
+      document.getElementById('stat-fixes-count').textContent = `${ASR_FIXES.length} Fixes`;
+
+      const chapters = TRANSCRIPT_TURNS.filter(t => t.chapterId && t.chapterTitle);
+      document.getElementById('chapter-pills-bar').innerHTML = chapters.map(c => `
+        <button onclick="scrollToChapter('${c.chapterId}')" class="px-2.5 py-1 rounded-lg bg-parchment-100 hover:bg-autumn-100 text-stone-700 text-xs font-medium transition border border-parchment-200">
+          ${c.time} • ${c.chapterTitle.split('•')[1] || c.chapterTitle}
+        </button>
+      `).join('');
+    }
+
+    function renderTranscript() {
+      const container = document.getElementById('transcript-stream-container');
+      const searchVal = (document.getElementById('transcript-search')?.value || '').toLowerCase().trim();
+      const speakerFilter = document.getElementById('speaker-filter')?.value || 'all';
+
+      let html = '';
+      TRANSCRIPT_TURNS.forEach(turn => {
+        if (turn.chapterTitle && speakerFilter === 'all' && !searchVal) {
+          html += `
+            <div id="${turn.chapterId}" class="pt-3 pb-1">
+              <div class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sage-100/90 via-parchment-100 to-autumn-50 border border-sage-200 flex items-center gap-2 text-xs sm:text-sm font-serif font-bold text-sage-800 shadow-sm">
+                <span>${turn.chapterTitle}</span>
+              </div>
+            </div>
+          `;
+        }
+        if (speakerFilter !== 'all' && turn.speaker !== speakerFilter) return;
+        const plainText = turn.html.replace(/<[^>]+>/g, '').toLowerCase();
+        const itText = (turn.it || '').toLowerCase();
+        if (searchVal && !plainText.includes(searchVal) && !itText.includes(searchVal) && !turn.time.includes(searchVal)) return;
+
+        const isStudent = turn.speaker !== 'Louie';
+        const cardStyle = isStudent
+          ? 'bg-[#fffdf9] border-l-4 border-l-autumn-500 border border-[#e6decb]'
+          : 'bg-[#f8faf8] border-l-4 border-l-sage-600 border border-[#d8e4dc]';
+        const badgeStyle = isStudent
+          ? 'bg-autumn-100 text-autumn-800 border-autumn-200'
+          : 'bg-sage-100 text-sage-800 border-sage-200';
+
+        html += `
+          <article id="${turn.id}" class="rounded-2xl p-4 sm:p-5 ${cardStyle} shadow-sm transition-all duration-300 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeStyle}">
+                  ${isStudent ? '🎙️ ' + turn.speaker : '🍂 Louie'}
+                </span>
+                <span class="font-mono text-xs text-stone-500">🕒 ${turn.time}</span>
+              </div>
+              <button onclick="speakPlainTurn('${turn.id}')" class="text-stone-400 hover:text-sage-700 transition p-1 rounded-lg">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <div class="text-sm sm:text-[15px] text-slatewarm-800 leading-relaxed">${turn.html}</div>
+            ${turn.it ? `<div class="it-translation text-xs sm:text-sm text-stone-600 italic bg-parchment-50/80 border-l-2 border-autumn-300 pl-3 py-1.5 rounded-r-lg ${italianOn ? '' : 'hidden'}">🇮🇹 ${turn.it}</div>` : ''}
+          </article>
+        `;
+      });
+
+      container.innerHTML = html;
+      lucide.createIcons();
+      initVocabTooltips();
+    }
+
+    function initVocabTooltips() {
+      document.querySelectorAll('.vocab-mark').forEach(el => {
+        const key = el.getAttribute('data-vkey');
+        const item = VOCAB_DB[key];
+        if (!item) return;
+        if (el._tippy) el._tippy.destroy();
+        tippy(el, {
+          theme: 'autumn-sanctuary',
+          allowHTML: true,
+          interactive: true,
+          animation: 'shift-away',
+          maxWidth: 320,
+          content: `
+            <div class="p-2.5 space-y-2 text-left">
+              <div class="flex items-center justify-between gap-2 border-b border-parchment-200 pb-1.5">
+                <div>
+                  <span class="font-serif font-bold text-base text-slatewarm-900">${item.word}</span>
+                  <span class="block font-mono text-[10px] text-stone-500">${item.ipa} • ${item.pos}</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <span class="px-1.5 py-0.5 rounded bg-autumn-100 text-autumn-800 font-mono text-[10px] font-bold">${item.level}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-sage-100 text-sage-800 font-mono text-[10px]">🕒 ${item.time}</span>
+                </div>
+              </div>
+              <p class="text-xs text-stone-700 leading-snug">${item.def}</p>
+              <div class="flex items-center justify-between pt-1 text-[11px] border-t border-parchment-200">
+                <span class="text-sage-800 font-semibold">${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')}</span>
+                <button onclick="speakWord('${item.word.replace(/'/g, "\\'")}')" class="px-2 py-0.5 rounded bg-sage-700 text-white text-[10px] font-semibold">🔊 Listen</button>
+              </div>
+            </div>
+          `
+        });
+      });
+    }
+
+    function inspectVocab(key) {
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('insp-time').textContent = `🕒 ${item.time}`;
+      document.getElementById('insp-word').textContent = item.word;
+      document.getElementById('insp-ipa').textContent = item.ipa;
+      document.getElementById('insp-pos').textContent = item.pos;
+      document.getElementById('insp-level').textContent = item.level;
+      document.getElementById('insp-def').textContent = item.def;
+      document.getElementById('insp-quote').textContent = item.quote;
+      document.getElementById('insp-l1-label').textContent = LESSON_CONFIG.l1FlagAndLabel;
+      document.getElementById('insp-l1').textContent = item.l1 || '';
+      document.getElementById('insp-audio-btn').setAttribute('onclick', `speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')`);
+    }
+
+    function renderVocabGrid() {
+      const grid = document.getElementById('vocab-cards-grid');
+      const search = (document.getElementById('vocab-search')?.value || '').toLowerCase().trim();
+      const levelFilter = document.getElementById('vocab-level-filter')?.value || 'all';
+
+      const entries = Object.entries(VOCAB_DB).filter(([key, item]) => {
+        if (levelFilter !== 'all' && item.level !== levelFilter) return false;
+        if (search) {
+          const hay = `${item.word} ${item.def} ${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')} ${item.time}`.toLowerCase();
+          if (!hay.includes(search)) return false;
+        }
+        return true;
+      });
+
+      grid.innerHTML = entries.map(([key, item]) => `
+        <div class="sanctuary-subcard rounded-2xl p-5 flex flex-col justify-between space-y-3 hover:border-autumn-400">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-autumn-100 text-autumn-800 font-mono text-[11px] font-bold">${item.level}</span>
+                <span class="px-2 py-0.5 rounded-md bg-parchment-100 text-stone-600 text-[11px]">${item.pos}</span>
+              </div>
+              <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="px-2.5 py-0.5 rounded-full bg-sage-100 hover:bg-sage-200 text-sage-800 font-mono text-[11px] font-semibold">
+                🕒 ${item.time} ↗
+              </button>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-slatewarm-900">${item.word}</h3>
+                <span class="text-xs font-mono text-stone-500">${item.ipa}</span>
+              </div>
+              <button onclick="speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')" class="p-2 rounded-xl bg-parchment-100 hover:bg-sage-100 text-sage-800">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${item.def}</p>
+            <p class="text-xs italic text-stone-500 bg-parchment-50 p-2.5 rounded-xl border border-parchment-200">${item.quote}</p>
+          </div>
+          <div class="pt-2 border-t border-parchment-200 flex items-center justify-between text-xs">
+            <span class="text-sage-800 font-medium">${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')}</span>
+            <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="text-autumn-700 hover:underline font-semibold text-[11px]">See in Transcript →</button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function jumpToTranscriptTurn(turnId, vocabKey) {
+      switchTab('transcript');
+      setTimeout(() => {
+        if (vocabKey) inspectVocab(vocabKey);
+        const el = document.getElementById(turnId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.remove('turn-highlight-flash');
+          void el.offsetWidth;
+          el.classList.add('turn-highlight-flash');
+        }
+      }, 100);
+    }
+
+    function renderFixesAndPlaces() {
+      // 1. Natural Strengths
+      const strengthsContainer = document.getElementById('student-strengths-grid');
+      if (strengthsContainer && Array.isArray(STUDENT_STRENGTHS)) {
+        strengthsContainer.innerHTML = STUDENT_STRENGTHS.map(s => {
+          const time = s.time || '⭐ Observed Today';
+          const phrase = s.phrase || s.title || '';
+          const note = s.note || s.desc || s.quote || '';
+          return `
+            <div class="p-4 rounded-2xl bg-white/95 border border-sage-200/90 shadow-sm space-y-1.5 transition hover:border-sage-400">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[11px] text-sage-700 font-semibold">${time}</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage-100 text-sage-800 font-medium">Natural Reflex</span>
+              </div>
+              <div class="font-bold text-slatewarm-900 text-sm leading-snug">${phrase}</div>
+              <p class="text-stone-600 text-xs leading-relaxed">${note}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. Gentle Phrasing Polishes
+      const polishesContainer = document.getElementById('gentle-polishes-grid');
+      if (polishesContainer && Array.isArray(GENTLE_POLISHES)) {
+        polishesContainer.innerHTML = GENTLE_POLISHES.map(p => {
+          const topic = p.topic || 'Phrasing Polish';
+          const time = p.time || '';
+          const said = p.said || p.spoken || '';
+          const natural = p.natural || p.polished || '';
+          const why = p.why || p.note || '';
+          const safeAudio = (natural || '').replace(/'/g, "\\'");
+          return `
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-l-4 border-l-sage-500 shadow-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-sage-800 font-serif text-sm">${topic}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-parchment-100 font-mono text-[11px] text-stone-600 border border-parchment-200">🕒 ${time}</span>
+              </div>
+              <div class="p-3 rounded-xl bg-autumn-50/70 border border-autumn-200/80 text-xs text-stone-600 space-y-1">
+                <div class="font-semibold text-autumn-800 uppercase text-[10px] tracking-wider">In the moment:</div>
+                <div class="italic text-stone-700 font-medium">"${said}"</div>
+              </div>
+              <div class="p-3 rounded-xl bg-sage-50 border border-sage-200 text-xs text-slatewarm-900 flex items-center justify-between gap-2">
+                <div>
+                  <div class="font-semibold text-sage-800 uppercase text-[10px] tracking-wider">Natural Polish:</div>
+                  <strong class="text-slatewarm-900 text-sm font-serif">"${natural}"</strong>
+                </div>
+                ${natural ? `<button onclick="speakWord('${safeAudio}')" class="p-2 rounded-xl bg-white text-sage-700 hover:bg-sage-100 border border-sage-200 transition shadow-xs" title="Listen">🔊</button>` : ''}
+              </div>
+              <p class="text-xs text-stone-600 leading-relaxed pt-0.5">${why}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 3. ASR Speech-to-Text Corrections
+      const fixesContainer = document.getElementById('asr-fixes-grid');
+      if (fixesContainer && Array.isArray(ASR_FIXES)) {
+        fixesContainer.innerHTML = ASR_FIXES.map(f => `
+          <div class="sanctuary-subcard rounded-2xl p-4 sm:p-5 space-y-2.5 border-t-4 border-t-autumn-400 shadow-sm hover:border-autumn-500 transition">
+            <div class="flex items-center justify-between text-[11px] font-mono">
+              <span class="font-semibold text-autumn-700 px-2 py-0.5 rounded-md bg-autumn-50 border border-autumn-200">${f.speaker}</span>
+              <span class="text-stone-500">🕒 ${f.time}</span>
+            </div>
+            <div class="p-2 rounded-lg bg-parchment-50 border border-parchment-200 text-xs text-stone-500 line-through">
+              Note-taker wrote: "${f.wrong}"
+            </div>
+            <div class="text-sm font-serif font-bold text-sage-800 flex items-center gap-1.5">
+              <span>✨ Said: "${f.right}"</span>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">${f.note}</p>
+          </div>
+        `).join('');
+      }
+
+      // 4. Masterclass Topics & Strategy
+      const placesContainer = document.getElementById('cultural-places-grid');
+      if (placesContainer && Array.isArray(CULTURAL_PLACES)) {
+        placesContainer.innerHTML = CULTURAL_PLACES.map(c => `
+          <div class="sanctuary-subcard rounded-2xl p-6 sm:p-7 space-y-4 border-l-4 border-l-autumn-500 shadow-sm hover:border-autumn-600 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-mono text-autumn-700 font-semibold px-2.5 py-0.5 rounded-full bg-autumn-50 border border-autumn-200">${c.meta}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-medium border border-autumn-200">${c.badge}</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-[1.65rem] font-bold text-slatewarm-900 leading-snug">${c.title}</h3>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${c.desc}</p>
+            <div class="p-4 rounded-xl bg-parchment-50 border border-parchment-200 text-xs sm:text-sm italic text-stone-700 leading-relaxed border-l-2 border-l-autumn-400">
+              ${c.quote}
+            </div>
+            ${c.tags && c.tags.length ? `
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${c.tags.map(t => `<span class="px-2 py-0.5 rounded-md bg-sage-50 text-sage-700 text-[10px] font-mono border border-sage-200">#${t}</span>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderFlashcard() {
+      const key = FLASHCARD_KEYS[currentCardIndex];
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('fc-counter').textContent = `Card ${currentCardIndex + 1} of ${FLASHCARD_KEYS.length}`;
+      document.getElementById('fc-badge').textContent = `${item.time} • ${item.pos} (${item.level})`;
+      document.getElementById('fc-front-title').textContent = item.word;
+      const subEl = document.getElementById('fc-sub');
+      const backEl = document.getElementById('fc-back-details');
+      if (!isCardFlipped) {
+        subEl.textContent = `${item.ipa} — Click card to reveal meaning & lesson context`;
+        backEl.classList.add('hidden');
+      } else {
+        subEl.textContent = item.def;
+        document.getElementById('fc-quote').textContent = item.quote;
+        document.getElementById('fc-l1').textContent = item.l1 || '';
+        backEl.classList.remove('hidden');
+      }
+    }
+    function flipFlashcard() { isCardFlipped = !isCardFlipped; renderFlashcard(); }
+    function nextFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex + 1) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function prevFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex - 1 + FLASHCARD_KEYS.length) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function speakCurrentFlashcard() { const item = VOCAB_DB[FLASHCARD_KEYS[currentCardIndex]]; if (item) speakWord(item.word); }
+
+    function renderQuiz() {
+      document.getElementById('quiz-container').innerHTML = QUIZ_QUESTIONS.map((q, qIdx) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2.5">
+          <p class="text-xs sm:text-sm font-medium text-slatewarm-900">${q.q}</p>
+          <div class="flex flex-wrap gap-2">
+            ${q.options.map((opt, oIdx) => `
+              <button id="qbtn-${qIdx}-${oIdx}" onclick="answerQuiz(${qIdx}, ${oIdx})" class="px-3 py-1.5 rounded-xl border border-[#dfd0b5] bg-parchment-50 hover:bg-autumn-100 text-xs font-medium text-stone-700 transition">${opt}</button>
+            `).join('')}
+          </div>
+          <p id="qexp-${qIdx}" class="hidden text-xs text-sage-800 bg-sage-50 p-2.5 rounded-xl border border-sage-200"></p>
+        </div>
+      `).join('');
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      const q = QUIZ_QUESTIONS[qIdx];
+      const expEl = document.getElementById(`qexp-${qIdx}`);
+      q.options.forEach((_, idx) => {
+        const btn = document.getElementById(`qbtn-${qIdx}-${idx}`);
+        if (idx === q.correct) btn.className = 'px-3 py-1.5 rounded-xl border border-sage-500 bg-sage-600 text-white text-xs font-semibold';
+        else if (idx === oIdx) btn.className = 'px-3 py-1.5 rounded-xl border border-autumn-300 bg-autumn-100 text-autumn-900 text-xs';
+      });
+      expEl.textContent = `✨ ${q.explain || q.exp || ''}`;
+      expEl.classList.remove('hidden');
+      if (oIdx === q.correct && !quizAnswered.has(qIdx)) {
+        quizAnswered.add(qIdx);
+        document.getElementById('quiz-score-badge').textContent = `${quizAnswered.size} / ${QUIZ_QUESTIONS.length} Completed`;
+        if (quizAnswered.size === QUIZ_QUESTIONS.length && typeof confetti === 'function') {
+          confetti({ particleCount: 55, spread: 60, origin: { y: 0.7 } });
+        }
+      }
+    }
+
+    function switchTab(tabName) {
+      ['transcript', 'vocab', 'fixes', 'places', 'practice', 'grammar'].forEach(t => {
+        const panel = document.getElementById(`tab-panel-${t}`);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (t === tabName) {
+          panel.classList.remove('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100';
+        }
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterTranscript() { renderTranscript(); }
+    function scrollToChapter(chapId) {
+      document.getElementById('speaker-filter').value = 'all';
+      document.getElementById('transcript-search').value = '';
+      renderTranscript();
+      const el = document.getElementById(chapId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    let highlightsOn = true;
+    function toggleVocabHighlights() {
+      highlightsOn = !highlightsOn;
+      document.body.classList.toggle('hide-vocab-highlights', !highlightsOn);
+      document.getElementById('btn-toggle-highlights').querySelector('span').textContent = `Vocab Highlights: ${highlightsOn ? 'On' : 'Off'}`;
+    }
+
+    let italianOn = true;
+    function toggleItalianTranslations() {
+      italianOn = !italianOn;
+      document.querySelectorAll('.it-translation').forEach(el => el.classList.toggle('hidden', !italianOn));
+      const btn = document.getElementById('btn-toggle-it');
+      if (btn) btn.querySelector('span').textContent = `🇮🇹 Italian: ${italianOn ? 'On' : 'Off'}`;
+    }
+
+    let asrBadgesOn = true;
+    function toggleAsrBadges() {
+      asrBadgesOn = !asrBadgesOn;
+      document.body.classList.toggle('hide-asr-fixes', !asrBadgesOn);
+      document.getElementById('btn-toggle-asr').querySelector('span').textContent = `Note-Taker Fixes: ${asrBadgesOn ? 'Visible' : 'Hidden'}`;
+    }
+
+    function setThemeMood(mood) { document.body.setAttribute('data-theme', mood); }
+    function setVoiceRate(rate) { speechRate = rate; }
+
+    function speakText(text) { speakWord(text); }
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = speechRate;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakPlainTurn(turnId) {
+      const turn = TRANSCRIPT_TURNS.find(t => t.id === turnId);
+      if (!turn) return;
+      const temp = document.createElement('div');
+      temp.innerHTML = turn.html;
+      temp.querySelectorAll('.asr-fix-pill').forEach(el => el.remove());
+      speakWord(temp.textContent || '');
+    }
+
+    // Web Audio API Soundscape Engine
+    let audioCtx = null, soundscapePlaying = false, masterGain = null, lfoTimer = null, currentFilter = null;
+    function buildNoiseBuffer(ctx) {
+      const bufferSize = ctx.sampleRate * 4;
+      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+      const output = buffer.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+      for (let i = 0; i < bufferSize; i++) {
+        const white = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + white * 0.0555179;
+        b1 = 0.99332 * b1 + white * 0.0750759;
+        b2 = 0.96900 * b2 + white * 0.1538520;
+        b3 = 0.86650 * b3 + white * 0.3104856;
+        b4 = 0.55000 * b4 + white * 0.5329522;
+        b5 = -0.7616 * b5 - white * 0.0168980;
+        output[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.04;
+        b6 = white * 0.115926;
+      }
+      return buffer;
+    }
+
+    function toggleSoundscape() {
+      const label = document.getElementById('soundscape-label');
+      if (!soundscapePlaying) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const noiseSource = audioCtx.createBufferSource();
+        noiseSource.buffer = buildNoiseBuffer(audioCtx);
+        noiseSource.loop = true;
+        currentFilter = audioCtx.createBiquadFilter();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = parseFloat(document.getElementById('soundscape-volume').value || '0.22');
+        noiseSource.connect(currentFilter);
+        currentFilter.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+        noiseSource.start();
+        audioCtx._activeSource = noiseSource;
+        soundscapePlaying = true;
+        changeSoundscapePreset(document.getElementById('soundscape-preset').value);
+        label.textContent = 'London Breeze: Playing';
+      } else {
+        if (lfoTimer) clearInterval(lfoTimer);
+        if (audioCtx && audioCtx._activeSource) { try { audioCtx._activeSource.stop(); } catch (e) {} }
+        soundscapePlaying = false;
+        label.textContent = 'London Breeze Audio: Off';
+      }
+    }
+
+    function changeSoundscapePreset(preset) {
+      if (!currentFilter || !audioCtx) return;
+      if (lfoTimer) clearInterval(lfoTimer);
+      if (preset === 'breeze') {
+        currentFilter.type = 'bandpass';
+        currentFilter.frequency.value = 340;
+      } else if (preset === 'rain') {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 880;
+      } else {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 240;
+      }
+    }
+    function updateSoundscapeVolume(val) { if (masterGain && audioCtx) masterGain.gain.value = parseFloat(val); }
+
+    // Canvas Autumn Leaves Engine
+    const canvas = document.getElementById('autumn-breeze-canvas');
+    const ctx = canvas.getContext('2d');
+    let leaves = [], leafMode = 1, breezeTime = 0;
+    const LEAF_COLORS = ['rgba(190,111,56,0.42)', 'rgba(211,140,87,0.40)', 'rgba(165,191,177,0.42)', 'rgba(203,179,142,0.45)'];
+    function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+    function rebuildLeaves() {
+      const count = leafMode === 1 ? 15 : leafMode === 2 ? 30 : 0;
+      leaves = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width, y: Math.random() * canvas.height,
+        size: 6 + Math.random() * 8, speedY: 0.35 + Math.random() * 0.55, speedX: 0.25 + Math.random() * 0.45,
+        angle: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 0.014, swayOffset: Math.random() * 100,
+        color: LEAF_COLORS[Math.floor(Math.random() * LEAF_COLORS.length)]
+      }));
+    }
+    function cycleLeafBreeze() {
+      leafMode = (leafMode + 1) % 3;
+      document.getElementById('leaves-label').textContent = leafMode === 1 ? 'Leaves: Gentle' : leafMode === 2 ? 'Leaves: Breeze' : 'Leaves: Still';
+      rebuildLeaves();
+    }
+    function animateLeaves() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (leafMode !== 0) {
+        breezeTime += 0.01;
+        leaves.forEach(l => {
+          l.y += l.speedY; l.x += l.speedX + Math.sin(breezeTime + l.swayOffset) * 0.45; l.angle += l.spin;
+          if (l.y > canvas.height + 20) { l.y = -20; l.x = Math.random() * canvas.width; }
+          if (l.x > canvas.width + 20) l.x = -20;
+          ctx.save(); ctx.translate(l.x, l.y); ctx.rotate(l.angle); ctx.fillStyle = l.color;
+          ctx.beginPath(); ctx.ellipse(0, 0, l.size, l.size * 0.52, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        });
+      }
+      requestAnimationFrame(animateLeaves);
+    }
+
+    // --- LESSON 02 PRESENT CONTINUOUS INTERACTIVE GAMES ---
+    const SB_ITEMS = [
+      { target: "At the moment, I am preparing a report.", words: ["At", "the", "moment,", "I", "am", "preparing", "a", "report."], it: "🇮🇹 Al momento sto preparando un rapporto." },
+      { target: "What are you doing for Christmas?", words: ["What", "are", "you", "doing", "for", "Christmas?"], it: "🇮🇹 Cosa fai per Natale? (piano già deciso)" },
+      { target: "Do you understand the difference now?", words: ["Do", "you", "understand", "the", "difference", "now?"], it: "🇮🇹 Capisci la differenza adesso? (verbo di stato!)" },
+      { target: "She isn't working today.", words: ["She", "isn't", "working", "today."], it: "🇮🇹 Oggi lei non lavora." },
+      { target: "I want to feel more confident.", words: ["I", "want", "to", "feel", "more", "confident."], it: "🇮🇹 Voglio sentirmi più sicuro." },
+      { target: "We haven't finished the calculations yet.", words: ["We", "haven't", "finished", "the", "calculations", "yet."], it: "🇮🇹 Non abbiamo ancora finito i calcoli." }
+    ];
+    let sbIdx = 0, sbChosen = [], sbPool = [], sbSolved = new Set();
+    function sbShuffle(arr) { return [...arr].sort(() => Math.random() - 0.5); }
+    function sbLoad() {
+      const item = SB_ITEMS[sbIdx];
+      sbChosen = [];
+      sbPool = sbShuffle(item.words.map((w, i) => ({ w, id: i })));
+      document.getElementById('sb-progress').textContent = `${sbIdx + 1} / ${SB_ITEMS.length}`;
+      document.getElementById('sb-hint').textContent = item.it;
+      const fb = document.getElementById('sb-feedback');
+      fb.classList.add('hidden'); fb.textContent = '';
+      sbRender();
+    }
+    function sbRender() {
+      const ans = document.getElementById('sb-answer-zone');
+      const bank = document.getElementById('sb-bank-zone');
+      ans.innerHTML = sbChosen.length === 0
+        ? '<span class="text-xs text-stone-400">Click the words below in order...</span>'
+        : sbChosen.map((obj, idx) => `<button onclick="sbRemove(${idx})" class="px-3 py-1.5 rounded-xl bg-sage-700 text-white text-xs sm:text-sm font-semibold shadow-sm hover:bg-sage-800 transition">${obj.w}</button>`).join('');
+      bank.innerHTML = sbPool.map((obj, idx) => `<button onclick="sbPick(${idx})" class="px-3 py-1.5 rounded-xl bg-parchment-100 hover:bg-autumn-100 border border-[#dfd0b5] text-xs sm:text-sm font-semibold text-slatewarm-900 transition">${obj.w}</button>`).join('');
+    }
+    function sbPick(idx) { sbChosen.push(sbPool.splice(idx, 1)[0]); sbRender(); }
+    function sbRemove(idx) { sbPool.push(sbChosen.splice(idx, 1)[0]); sbRender(); }
+    function sbReset() { sbLoad(); }
+    function sbSpeak() { speakText(SB_ITEMS[sbIdx].target); }
+    function sbNext() { sbIdx = (sbIdx + 1) % SB_ITEMS.length; sbLoad(); }
+    function sbCheck() {
+      const built = sbChosen.map(o => o.w).join(' ');
+      const target = SB_ITEMS[sbIdx].target;
+      const fb = document.getElementById('sb-feedback');
+      fb.classList.remove('hidden');
+      if (built === target) {
+        sbSolved.add(sbIdx);
+        refreshPreplyPreview();
+        fb.className = 'text-xs sm:text-sm rounded-xl p-3 bg-sage-100 text-sage-900 border border-sage-300 font-semibold';
+        fb.textContent = `✅ Perfetto! "${target}"`;
+        if (typeof confetti === 'function') confetti({ particleCount: 35, spread: 50, origin: { y: 0.7 } });
+      } else {
+        fb.className = 'text-xs sm:text-sm rounded-xl p-3 bg-autumn-50 text-autumn-900 border border-autumn-200';
+        fb.textContent = `💡 Almost! Check the word order and try again.`;
+      }
+    }
+
+    const PPD_ITEMS = [
+      { q: "1. Right now, my team _____ a ride for a park in England.", opts: ["is designing", "designs", "are designed"], ans: 0, exp: "'Right now' = Present Continuous, and 'my team' is singular ('is designing')." },
+      { q: "2. I _____ to feel more confident when I speak English.", opts: ["want", "am wanting", "wanting"], ans: 0, exp: "'Want' is a stative verb — never add '-ing'!" },
+      { q: "3. Next week, I _____ to Paris for a scheduled 3-day test.", opts: ["am going", "go", "going"], ans: 0, exp: "Pre-arranged future plan → Present Continuous ('am going')." },
+      { q: "4. _____ you _____ the difference now?", opts: ["Do / understand", "Are / understanding", "Have / understand"], ans: 0, exp: "'Understand' is a mental stative verb → 'Do you understand?'" },
+      { q: "5. I _____ in Verona since I was born.", opts: ["have lived", "am living", "live"], ans: 0, exp: "With 'since' connecting past to now, use Present Perfect ('have lived')." },
+      { q: "6. She _____ working today — she's on holiday.", opts: ["isn't", "doesn't", "aren't"], ans: 0, exp: "Present Continuous negative with 'she' → 'isn't working'." },
+      { q: "7. Next summer, I'm going _____ vacation with my friends.", opts: ["on", "to", "for"], ans: 0, exp: "Natural collocation: 'go ON vacation' / 'go ON holiday'." },
+      { q: "8. So far, I _____ visited America.", opts: ["haven't", "don't", "am not"], ans: 0, exp: "'So far' pairs with Present Perfect ('haven't visited')." }
+    ];
+    let ppdSolved = new Set();
+    function renderPpd() {
+      const c = document.getElementById('ppd-container');
+      c.innerHTML = PPD_ITEMS.map((item, i) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2">
+          <p class="text-xs sm:text-sm font-semibold text-slatewarm-900">${item.q}</p>
+          <div class="flex flex-wrap gap-1.5">
+            ${item.opts.map((o, oi) => `<button onclick="checkPpd(${i}, ${oi}, this)" class="ppd-opt-${i} px-3 py-1 rounded-lg bg-parchment-100 hover:bg-sage-100 border border-[#dfd0b5] text-xs font-semibold text-stone-800 transition">${o}</button>`).join('')}
+          </div>
+          <p id="ppd-exp-${i}" class="hidden text-xs pt-1"></p>
+        </div>
+      `).join('');
+    }
+    function checkPpd(qi, oi, btn) {
+      const item = PPD_ITEMS[qi];
+      const exp = document.getElementById(`ppd-exp-${qi}`);
+      exp.classList.remove('hidden');
+      if (oi === item.ans) {
+        btn.className = `ppd-opt-${qi} px-3 py-1 rounded-lg bg-sage-700 text-white text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-sage-800 font-medium';
+        exp.textContent = `✅ ${item.exp}`;
+        if (!ppdSolved.has(qi)) {
+          ppdSolved.add(qi);
+          document.getElementById('ppd-score').textContent = `${ppdSolved.size} / ${PPD_ITEMS.length}`;
+          refreshPreplyPreview();
+          if (ppdSolved.size === PPD_ITEMS.length && typeof confetti === 'function') confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
+        }
+      } else {
+        btn.className = `ppd-opt-${qi} px-3 py-1 rounded-lg bg-autumn-100 text-autumn-900 border border-autumn-300 text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-autumn-800';
+        exp.textContent = `💡 Try again!`;
+      }
+    }
+
+    const TRAP_ITEMS = [
+      { wrong: "I am living in Verona since I was born.", opts: ["I have lived in Verona since I was born.", "I live in Verona since I was born."], ans: 0, exp: "Never use Present Continuous with 'since' — use Present Perfect ('have lived')." },
+      { wrong: "Have you understand the difference now?", opts: ["Do you understand the difference now?", "Are you understanding the difference now?"], ans: 0, exp: "Stative verb question in the present → 'Do you understand?'" },
+      { wrong: "We don't finish the calculations yet.", opts: ["We haven't finished the calculations yet.", "We aren't finish the calculations yet."], ans: 0, exp: "With 'yet', use Present Perfect ('haven't finished'), not 'don't'." },
+      { wrong: "The team was in the park for certificate the ride.", opts: ["The team was in the park to certify the ride.", "The team was in the park for certify the ride."], ans: 0, exp: "Purpose uses 'to + verb' ('to certify')." },
+      { wrong: "I'm going to vacation with my friends.", opts: ["I'm going on vacation with my friends.", "I'm going in vacation with my friends."], ans: 0, exp: "Say 'go ON vacation' (and 'go TO a city/country')." },
+      { wrong: "I am wanting to improve my English.", opts: ["I want to improve my English.", "I wanting to improve my English."], ans: 0, exp: "'Want' is a stative verb — no '-ing'!" }
+    ];
+    let trapSolved = new Set();
+    function renderTraps() {
+      const c = document.getElementById('trap-container');
+      c.innerHTML = TRAP_ITEMS.map((item, i) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2">
+          <p class="text-xs text-autumn-800 font-medium">❌ <s>${item.wrong}</s></p>
+          <div class="flex flex-col gap-1.5">
+            ${item.opts.map((o, oi) => `<button onclick="checkTrap(${i}, ${oi}, this)" class="text-left px-3 py-1.5 rounded-lg bg-parchment-100 hover:bg-sage-100 border border-[#dfd0b5] text-xs font-semibold text-slatewarm-900 transition">${o}</button>`).join('')}
+          </div>
+          <p id="trap-exp-${i}" class="hidden text-xs pt-1"></p>
+        </div>
+      `).join('');
+    }
+    function checkTrap(qi, oi, btn) {
+      const item = TRAP_ITEMS[qi];
+      const exp = document.getElementById(`trap-exp-${qi}`);
+      exp.classList.remove('hidden');
+      if (oi === item.ans) {
+        btn.className = 'text-left px-3 py-1.5 rounded-lg bg-sage-700 text-white text-xs font-semibold';
+        exp.className = 'text-xs pt-1 text-sage-800 font-medium';
+        exp.textContent = `✅ ${item.exp}`;
+        if (!trapSolved.has(qi)) {
+          trapSolved.add(qi);
+          document.getElementById('trap-score').textContent = `${trapSolved.size} / ${TRAP_ITEMS.length}`;
+          refreshPreplyPreview();
+          if (trapSolved.size === TRAP_ITEMS.length && typeof confetti === 'function') confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
+        }
+      } else {
+        btn.className = 'text-left px-3 py-1.5 rounded-lg bg-autumn-100 text-autumn-900 border border-autumn-300 text-xs font-semibold';
+        exp.className = 'text-xs pt-1 text-autumn-800';
+        exp.textContent = `💡 Not quite—try the other option!`;
+      }
+    }
+
+    const IPM_PAIRS = [
+      { base: "currently", pp: "attualmente" },
+      { base: "deadline", pp: "scadenza" },
+      { base: "schedule", pp: "programma" },
+      { base: "so far", pp: "finora" },
+      { base: "delayed", pp: "in ritardo" },
+      { base: "confident", pp: "sicuro di sé" },
+      { base: "certify", pp: "certificare" },
+      { base: "easy to get around", pp: "facile spostarsi" }
+    ];
+    let ipmSelected = null, ipmMoves = 0, ipmMatched = new Set();
+    function initIrregularMatch() {
+      ipmSelected = null; ipmMoves = 0; ipmMatched = new Set();
+      document.getElementById('ipm-moves').textContent = 'Moves: 0';
+      document.getElementById('ipm-status').textContent = '';
+      const cards = [];
+      IPM_PAIRS.forEach((p, idx) => {
+        cards.push({ id: idx, type: 'base', label: p.base });
+        cards.push({ id: idx, type: 'pp', label: p.pp });
+      });
+      const shuffled = sbShuffle(cards);
+      document.getElementById('ipm-grid').innerHTML = shuffled.map((card, cIdx) => `
+        <button id="ipm-card-${cIdx}" onclick="pickIpm(${cIdx}, ${card.id}, '${card.type}', '${card.label.replace(/'/g, "\\'")}')"
+          class="p-3 rounded-xl border text-xs sm:text-sm font-semibold transition text-center ${card.type === 'base' ? 'bg-sage-50 border-sage-200 text-sage-900' : 'bg-autumn-50 border-autumn-200 text-autumn-900'} hover:shadow-sm">
+          ${card.label}
+        </button>
+      `).join('');
+    }
+    function pickIpm(cIdx, pairId, type, label) {
+      if (ipmMatched.has(pairId)) return;
+      const btn = document.getElementById(`ipm-card-${cIdx}`);
+      if (!ipmSelected) {
+        ipmSelected = { cIdx, pairId, type, btn };
+        btn.classList.add('ring-2', 'ring-sage-700');
+        return;
+      }
+      if (ipmSelected.cIdx === cIdx) return;
+      ipmMoves++;
+      document.getElementById('ipm-moves').textContent = `Moves: ${ipmMoves}`;
+      if (ipmSelected.pairId === pairId && ipmSelected.type !== type) {
+        ipmMatched.add(pairId);
+        ipmSelected.btn.className = 'p-3 rounded-xl border text-xs sm:text-sm font-semibold text-center bg-sage-700 text-white border-sage-700 opacity-80 cursor-default';
+        btn.className = 'p-3 rounded-xl border text-xs sm:text-sm font-semibold text-center bg-sage-700 text-white border-sage-700 opacity-80 cursor-default';
+        if (type === 'base') speakText(label);
+        ipmSelected = null;
+        if (ipmMatched.size === IPM_PAIRS.length) {
+          document.getElementById('ipm-status').textContent = `🎉 All ${IPM_PAIRS.length} vocabulary pairs matched in ${ipmMoves} moves!`;
+          if (typeof confetti === 'function') confetti({ particleCount: 60, spread: 65, origin: { y: 0.7 } });
+        }
+      } else {
+        const prevBtn = ipmSelected.btn;
+        prevBtn.classList.remove('ring-2', 'ring-sage-700');
+        ipmSelected = null;
+      }
+    }
+
+    function buildPreplyReport() {
+      const now = new Date().toLocaleString();
+      const note = (document.getElementById('preply-student-note')?.value || '').trim();
+      const lines = [
+        '🍂 MATTIA M. — LESSON 02 PRESENT CONTINUOUS REPORT (Preply)',
+        '===========================================================',
+        `👤 Student: ${LESSON_CONFIG.studentName}`,
+        `📅 Completed: ${now}`,
+        `📘 Lesson: ${LESSON_CONFIG.lessonNumber} (${LESSON_CONFIG.lessonDate})`,
+        '',
+        '📊 Activity Scores:',
+        `• Activity 1 (Sentence Builder): ${sbSolved.size} / ${SB_ITEMS.length}`,
+        `• Activity 2 (Continuous, Stative or Perfect): ${ppdSolved.size} / ${PPD_ITEMS.length}`,
+        `• Activity 3 (Spot & Fix the Trap): ${trapSolved.size} / ${TRAP_ITEMS.length}`,
+        `• Activity 4 (EN-IT Vocab Match): ${ipmMatched.size} / ${IPM_PAIRS.length} (Moves: ${ipmMoves})`,
+        `• Tab 5 (Lesson 02 Quiz): ${quizAnswered.size} / ${QUIZ_QUESTIONS.length}`
+      ];
+      if (note) {
+        lines.push('', `💬 Note / Homework Sentences for Louie: ${note}`);
+      }
+      return lines.join('\n');
+    }
+
+    function refreshPreplyPreview() {
+      const ta = document.getElementById('preply-report-preview');
+      if (ta) ta.value = buildPreplyReport();
+    }
+
+    async function copyAndOpenPreply() {
+      refreshPreplyPreview();
+      const text = buildPreplyReport();
+      const toast = document.getElementById('preply-toast');
+      try {
+        await navigator.clipboard.writeText(text);
+        if (toast) toast.textContent = '✅ Copied! Paste in Preply chat (Ctrl+V).';
+      } catch (e) {
+        const ta = document.getElementById('preply-report-preview');
+        if (ta) { ta.select(); document.execCommand('copy'); }
+        if (toast) toast.textContent = '✅ Report selected & copied! Paste in Preply.';
+      }
+      window.open('https://preply.com/en/messages', '_blank', 'noopener');
+    }
+
+    function downloadPreplyReport() {
+      refreshPreplyPreview();
+      const text = buildPreplyReport();
+      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Mattia_Lesson02_Present_Continuous_Report.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initHeaderAndHero();
+      renderTranscript();
+      renderVocabGrid();
+      renderFixesAndPlaces();
+      renderFlashcard();
+      renderQuiz();
+      sbLoad();
+      renderPpd();
+      renderTraps();
+      initIrregularMatch();
+      refreshPreplyPreview();
+      if (LESSON_CONFIG.defaultSpotlightKey) inspectVocab(LESSON_CONFIG.defaultSpotlightKey);
+      rebuildLeaves();
+      animateLeaves();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
