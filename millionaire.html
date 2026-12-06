@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who Wants to Win €56,000,000? • Mattia M. Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #050816;
+      --bg-mid: #0c1638;
+      --pod-bg: #0c193d;
+      --pod-border: #38bdf8;
+      --gold: #fbbf24;
+      --amber: #f59e0b;
+      --green: #10b981;
+      --red: #ef4444;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 38% 18%, rgba(37, 99, 235, 0.32) 0%, transparent 52%),
+        radial-gradient(circle at 75% 80%, rgba(124, 58, 237, 0.22) 0%, transparent 48%),
+        linear-gradient(180deg, var(--bg-mid) 0%, var(--bg-deep) 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 22px;
+      background: rgba(5, 8, 22, 0.82);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.28);
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .coin {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #fde68a, #d97706);
+      color: #050816;
+      font-weight: 900;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.45);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .brand span {
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .top-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn, select.ctrl-select {
+      background: rgba(15, 29, 68, 0.9);
+      color: var(--text);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .ctrl-btn:hover { border-color: var(--gold); }
+
+    .layout {
+      flex: 1;
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 940px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+
+    /* STAGE */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .lifelines-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(12, 25, 61, 0.72);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 18px;
+      padding: 14px 18px;
+    }
+
+    .lifelines-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .lifeline-btn {
+      background: linear-gradient(180deg, #172b63 0%, #0b1636 100%);
+      color: #fff;
+      border: 2px solid var(--pod-border);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.22);
+      transition: all 0.16s ease;
+    }
+
+    .lifeline-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .lifeline-btn:disabled {
+      opacity: 0.35;
+      text-decoration: line-through;
+      border-color: #475569;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .prize-banner {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    /* QUESTION POD */
+    .question-pod {
+      background: linear-gradient(180deg, #10204d 0%, #091330 100%);
+      border: 2px solid var(--pod-border);
+      border-radius: 22px;
+      padding: 26px 28px;
+      box-shadow: 0 0 30px rgba(56, 189, 248, 0.18), inset 0 0 24px rgba(56, 189, 248, 0.08);
+      position: relative;
+    }
+
+    .q-category {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .q-text {
+      font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.45;
+      white-space: pre-line;
+    }
+
+    .hint-box {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fde68a;
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .hint-box.show { display: block; }
+
+    /* ANSWERS GRID */
+    .answers-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 680px) {
+      .answers-grid { grid-template-columns: 1fr; }
+    }
+
+    .ans-btn {
+      background: linear-gradient(180deg, #10204d 0%, #091330 100%);
+      border: 2px solid var(--pod-border);
+      border-radius: 999px;
+      padding: 16px 22px;
+      color: var(--text);
+      font-size: 17px;
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.15s ease;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+    }
+
+    .ans-btn:hover:not(:disabled) {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, #193170 0%, #0e1e4a 100%);
+    }
+
+    .ans-letter {
+      color: var(--gold);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      font-size: 17px;
+    }
+
+    .ans-btn.selected {
+      background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+      border-color: #fde68a;
+      color: #050816;
+      box-shadow: 0 0 24px rgba(245, 158, 11, 0.55);
+    }
+
+    .ans-btn.selected .ans-letter { color: #050816; }
+
+    .ans-btn.correct {
+      background: linear-gradient(180deg, #10b981 0%, #047857 100%);
+      border-color: #a7f3d0;
+      color: #fff;
+      box-shadow: 0 0 28px rgba(16, 185, 129, 0.65);
+    }
+
+    .ans-btn.correct .ans-letter { color: #fef08a; }
+
+    .ans-btn.wrong {
+      background: linear-gradient(180deg, #ef4444 0%, #991b1b 100%);
+      border-color: #fecaca;
+      color: #fff;
+    }
+
+    .ans-btn.eliminated {
+      opacity: 0.22;
+      pointer-events: none;
+      filter: grayscale(1);
+    }
+
+    /* ACTION BAR */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 58px;
+    }
+
+    .big-btn {
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.14s ease;
+    }
+
+    .big-btn:hover { transform: scale(1.03); }
+
+    .btn-lock {
+      background: linear-gradient(135deg, #fbbf24, #d97706);
+      color: #050816;
+      box-shadow: 0 0 22px rgba(251, 191, 36, 0.45);
+    }
+
+    .btn-next {
+      background: linear-gradient(135deg, #34d399, #059669);
+      color: #042f2e;
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.45);
+    }
+
+    .explain-card {
+      display: none;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      border-radius: 16px;
+      padding: 16px 20px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .explain-card.wrong-exp {
+      background: rgba(239, 68, 68, 0.15);
+      border-color: rgba(248, 113, 113, 0.55);
+    }
+
+    .explain-card.show { display: block; }
+
+    /* MONEY LADDER */
+    .ladder-card {
+      background: rgba(9, 19, 48, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 20px;
+      padding: 16px 14px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .ladder-title {
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .ladder-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 4px;
+    }
+
+    .ladder-step {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: #cbd5e1;
+    }
+
+    .ladder-step.safe {
+      color: #fff;
+      border: 1px dashed rgba(251, 191, 36, 0.35);
+    }
+
+    .ladder-step.passed {
+      color: #34d399;
+      opacity: 0.75;
+    }
+
+    .ladder-step.current {
+      background: linear-gradient(90deg, #f59e0b, #d97706);
+      color: #050816;
+      font-weight: 900;
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.45);
+    }
+
+    /* VICTORY / END OVERLAY */
+    .end-banner {
+      display: none;
+      text-align: center;
+      background: linear-gradient(180deg, #132863 0%, #091330 100%);
+      border: 2px solid var(--gold);
+      border-radius: 24px;
+      padding: 36px 24px;
+    }
+
+    .end-banner.show { display: block; }
+    .end-banner h2 {
+      font-size: 34px;
+      margin: 0 0 10px;
+      color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="coin">€</div>
+    <div>
+      <h1>Who Wants to Win €56,000,000?</h1>
+      <span>Mattia M. Solo Challenge • EuroMillions Edition 🇮🇹🇬🇧</span>
+    </div>
+  </div>
+
+  <div class="top-controls">
+    <a href="Lesson_12-06-2026_Studio.html" class="ctrl-btn">← Future Studio</a>
+    <select id="deckSelect" class="ctrl-select" onchange="changeDeck(this.value)">
+      <option value="main">Game 1: Lesson 03 Recap + Future + UK Trivia</option>
+      <option value="future">Game 2: Pure Future Forms Ladder (Today!)</option>
+    </select>
+    <button class="ctrl-btn" id="sfxBtn" onclick="toggleSfx()">🔊 SFX On</button>
+    <button class="ctrl-btn" onclick="speakCurrent()">🗣️ Read Aloud</button>
+    <button class="ctrl-btn" onclick="restartGame()">↺ Restart</button>
+  </div>
+</header>
+
+<div class="layout">
+  <div class="stage">
+    <!-- Lifelines -->
+    <div class="lifelines-bar">
+      <div class="lifelines-group">
+        <button class="lifeline-btn" id="ll50" onclick="use5050()">✂️ 50 : 50</button>
+        <button class="lifeline-btn" id="llIt" onclick="useItalianHint()">🇮🇹 Italian Hint</button>
+        <button class="lifeline-btn" id="llSwap" onclick="useSwap()">🔄 Swap Question</button>
+      </div>
+      <div class="prize-banner" id="statusBanner">Question 1 of 12 • Playing for €500</div>
+    </div>
+
+    <!-- Active Game Area -->
+    <div id="gameArea">
+      <div class="question-pod">
+        <div class="q-category" id="qCat">Category</div>
+        <div class="q-text" id="qText">Loading...</div>
+        <div class="hint-box" id="hintBox"></div>
+      </div>
+
+      <div class="answers-grid" id="answersGrid" style="margin-top:18px;"></div>
+
+      <div class="explain-card" id="explainCard" style="margin-top:16px;"></div>
+
+      <div class="action-bar" style="margin-top:16px;">
+        <button class="ctrl-btn" onclick="walkAway()">💼 Walk Away with Current Winnings</button>
+        <div>
+          <button class="big-btn btn-lock" id="lockBtn" style="display:none;" onclick="revealAnswer()">🔒 Final Answer! (Space)</button>
+          <button class="big-btn btn-next" id="nextBtn" style="display:none;" onclick="nextQuestion()">Next Question → (Space)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- End Screen -->
+    <div class="end-banner" id="endBanner">
+      <h2 id="endTitle">🎉 €56,000,000 CHAMPION!</h2>
+      <p id="endSub" style="font-size:18px; color:#e2e8f0; margin-bottom:24px;"></p>
+      <button class="big-btn btn-lock" onclick="restartGame()">▶ Play Again</button>
+    </div>
+  </div>
+
+  <!-- Prize Ladder -->
+  <aside class="ladder-card">
+    <div class="ladder-title">EuroMillions Ladder</div>
+    <ul class="ladder-list" id="ladderList"></ul>
+  </aside>
+</div>
+
+<script>
+  const PRIZES = [
+    { label: "€500", safe: false },
+    { label: "€1,000", safe: false },
+    { label: "€2,500", safe: false },
+    { label: "€5,000 ★", safe: true },
+    { label: "€15,000", safe: false },
+    { label: "€50,000", safe: false },
+    { label: "€150,000", safe: false },
+    { label: "€500,000 ★", safe: true },
+    { label: "€1,500,000", safe: false },
+    { label: "€5,000,000", safe: false },
+    { label: "€20,000,000", safe: false },
+    { label: "€56,000,000 🏆", safe: true }
+  ];
+
+  const DECKS = {
+    main: [
+      {
+        cat: "UK Trivia • €500",
+        q: "What is the classic British takeaway dish made with fried fish and fried potatoes?",
+        opts: ["Shepherd's pie", "Fish and chips", "Roast beef", "Bangers and mash"],
+        ans: 1,
+        it: "Il piatto britannico famoso che hai mangiato in gita scolastica!",
+        exp: "Fish and chips! And remember: people drive on the LEFT side of the road in the UK."
+      },
+      {
+        cat: "If Clauses (Type 1) • €1,000",
+        q: "Complete the sentence:\n\"If it _____ tomorrow, I will stay at home.\"",
+        opts: ["will rain", "rains", "rained", "raining"],
+        ans: 1,
+        it: "Regola dei magneti: mai mettere 'will' nella metà con 'if'!",
+        exp: "\"If it RAINS tomorrow, I will stay at home.\" ('If' and 'will' never go in the same half.)"
+      },
+      {
+        cat: "Fix the Mistake • €2,500",
+        q: "Choose the correct sentence:",
+        opts: [
+          "If the ride don't pass, it won't open.",
+          "If the ride doesn't pass, it won't open.",
+          "If the ride not pass, it won't open.",
+          "If the ride isn't pass, it won't open."
+        ],
+        ans: 1,
+        it: "'The ride' = terza persona singolare (it) → usa 'doesn't'!",
+        exp: "\"If the ride DOESN'T pass, it won't open.\" ('The ride' = singular 'it'.)"
+      },
+      {
+        cat: "Irregular Verbs • €5,000 (SAFE HAVEN)",
+        q: "Fix the verb after WILL:\n\"If I bend this pen too far, it will _____.\"",
+        opts: ["broke", "broken", "break", "breaking"],
+        ans: 2,
+        it: "Dopo 'will' va sempre il verbo base (V1): break – broke – broken.",
+        exp: "\"It will BREAK.\" After will / won't / would / didn't, always use the base verb (V1)!"
+      },
+      {
+        cat: "UK Trivia • €15,000",
+        q: "People call the famous clock tower in London \"Big Ben\" — what is Big Ben actually?",
+        opts: ["The giant bell inside", "The clock hands", "The bridge next to it", "The King's office"],
+        ans: 0,
+        it: "Il nome della torre è Elizabeth Tower; Big Ben è all'interno!",
+        exp: "Big Ben is actually the nickname of the giant 13-ton BELL inside the Elizabeth Tower!"
+      },
+      {
+        cat: "If Clauses (Type 2 Advice) • €50,000",
+        q: "Complete the advice sentence:\n\"If I _____ you, I would buy a roller coaster!\"",
+        opts: ["am", "will be", "were", "have been"],
+        ans: 2,
+        it: "Come l'italiano 'Se fossi in te': si usa sempre 'If I WERE you'!",
+        exp: "\"If I WERE you, I would buy a roller coaster!\""
+      },
+      {
+        cat: "Prepositions & False Friends • €150,000",
+        q: "Which sentence is 100% natural English?",
+        opts: [
+          "Dislike America, Italy has fewer thrill parks.",
+          "It depends from the weather.",
+          "Next summer, I want to go to holiday.",
+          "Unlike America, Italy has fewer thrill parks."
+        ],
+        ans: 3,
+        it: "'A differenza di' = UNLIKE • 'dipendere da' = depend ON • 'in vacanza' = ON holiday.",
+        exp: "\"UNLIKE America...\" (Also remember: depend ON, and go ON holiday!)"
+      },
+      {
+        cat: "The Future (Evidence Now) • €500,000 (SAFE HAVEN)",
+        q: "You see black clouds in the sky right now!\n\"Look at the sky! It _____!\"",
+        opts: ["rains", "is going to rain", "rained", "going rain"],
+        ans: 1,
+        it: "Quando vedi già le prove davanti agli occhi adesso, usa 'be going to'!",
+        exp: "\"It IS GOING TO rain!\" Use 'be going to' when you can see the evidence right now."
+      },
+      {
+        cat: "Italian False Friend • €1,500,000",
+        q: "In Paris, you worked with the acceleration numbers on your laptop. What is the natural English verb?",
+        opts: [
+          "I elaborated the data.",
+          "I analyzed / processed the data.",
+          "I fabricated the data.",
+          "I confronted the data."
+        ],
+        ans: 1,
+        it: "Falso amico! 'Elaborare i dati' in inglese è 'analyze data' o 'process data'.",
+        exp: "\"I ANALYZED / PROCESSED the data.\" ('Elaborate' means talk at greater length, not process numbers!)"
+      },
+      {
+        cat: "UK Trivia • €5,000,000",
+        q: "Which 4 countries make up the United Kingdom (UK)?",
+        opts: [
+          "England, Scotland, Wales, Ireland",
+          "England, Scotland, Wales, Northern Ireland",
+          "England, Scotland, London, Wales",
+          "England, Ireland, Cornwall, Scotland"
+        ],
+        ans: 1,
+        it: "Attenzione alla differenza tra Repubblica d'Irlanda e Irlanda del Nord!",
+        exp: "England, Scotland, Wales, and Northern Ireland!"
+      },
+      {
+        cat: "The Future (Word Order) • €20,000,000",
+        q: "Where do we put PROBABLY in a negative future sentence?",
+        opts: [
+          "I won't probably go abroad.",
+          "I don't probably will go abroad.",
+          "I probably won't go abroad.",
+          "Probably I not will go abroad."
+        ],
+        ans: 2,
+        it: "Al negativo, 'probably' va sempre PRIMA di 'won't'!",
+        exp: "\"I PROBABLY WON'T go abroad.\" (+) will probably, (-) probably won't!"
+      },
+      {
+        cat: "€56,000,000 JACKPOT QUESTION!",
+        q: "Combine BOTH rules (Time Clause + Type 3 Past):\nWhich pair is 100% correct?",
+        opts: [
+          "When I will finish the report, I'll send it.",
+          "When I finish the report, I'll send it — and if I hadn't gone to Paris, the ride wouldn't have passed!",
+          "When I finish the report, I'll send it — and if I didn't go to Paris, the ride wouldn't pass!",
+          "As soon as I will finish, the ride opens."
+        ],
+        ans: 1,
+        it: "1) Niente 'will' dopo 'when'.  2) Passato di Parigi = Tipo 3 (hadn't gone / wouldn't have passed)!",
+        exp: "CHAMPION! Present Simple after 'when' ('When I finish, I'll send it') + Type 3 for Paris ('hadn't gone / wouldn't have passed')!"
+      }
+    ],
+
+    future: [
+      {
+        cat: "Spontaneous Decision • €500",
+        q: "You are ordering at a bar right now.\n\"_____ a gin and tonic, please.\"",
+        opts: ["I have", "I'll have", "I having", "I going to have"],
+        ans: 1,
+        it: "Decisione presa al momento al bar → 'I'll have' (will).",
+        exp: "\"I'LL HAVE a gin and tonic, please.\" (Spontaneous decision right now.)"
+      },
+      {
+        cat: "Official Timetable • €1,000",
+        q: "\"Hurry up! Our train from Verona to Milan _____ at 9:20.\"",
+        opts: ["will leaving", "leaves", "going to leave", "leave"],
+        ans: 1,
+        it: "Orario ferroviario ufficiale → Present Simple ('leaves').",
+        exp: "\"Our train LEAVES at 9:20.\" (Present Simple for official timetables.)"
+      },
+      {
+        cat: "Fixed Calendar Arrangement • €2,500",
+        q: "Everything is booked with your friends:\n\"On Sunday, I _____ to Milan to watch Inter.\"",
+        opts: ["go", "am going", "went", "will going"],
+        ans: 1,
+        it: "Appuntamento già fissato in agenda → Present Continuous ('am going').",
+        exp: "\"On Sunday, I AM GOING to Milan.\""
+      },
+      {
+        cat: "Personal Intention • €5,000 (SAFE HAVEN)",
+        q: "You decided last month:\n\"Next year, I _____ buy a new road bike.\"",
+        opts: ["am going to", "going to", "will to", "am go to"],
+        ans: 0,
+        it: "Intenzione personale già decisa → 'am going to + verbo'.",
+        exp: "\"I AM GOING TO buy a new road bike.\""
+      },
+      {
+        cat: "Negative Form • €15,000",
+        q: "Choose the correct negative of BE GOING TO:",
+        opts: [
+          "We don't going to change the design.",
+          "We aren't going to change the design.",
+          "We not going to change the design.",
+          "We doesn't going to change the design."
+        ],
+        ans: 1,
+        it: "C'è già 'are', quindi basta 'aren't going to' (mai 'don't')!",
+        exp: "\"We AREN'T going to change the design.\""
+      },
+      {
+        cat: "Opinion Prediction • €50,000",
+        q: "\"In my opinion, I think Inter _____ win tonight.\"",
+        opts: ["is winning", "will", "going to", "wins"],
+        ans: 1,
+        it: "Opinione personale dopo 'I think' → 'will'.",
+        exp: "\"I think Inter WILL win tonight.\""
+      },
+      {
+        cat: "Live Sensor Data • €150,000",
+        q: "\"Look at the monitor! The pressure is way too high — the alarm _____!\"",
+        opts: ["goes off", "is going to go off", "went off", "will going off"],
+        ans: 1,
+        it: "Vedi il dato sul monitor proprio ora → 'is going to go off'!",
+        exp: "\"The alarm IS GOING TO go off!\" (Present sensor evidence right now.)"
+      },
+      {
+        cat: "Word Order • €500,000 (SAFE HAVEN)",
+        q: "Put PROBABLY in the right place (positive + negative):",
+        opts: [
+          "We probably will test / I won't probably go",
+          "We will probably test / I probably won't go",
+          "We will test probably / I probably not go",
+          "Probably we test / I won't go probably"
+        ],
+        ans: 1,
+        it: "(+) will probably • (-) probably won't!",
+        exp: "(+) \"We WILL PROBABLY test\" and (-) \"I PROBABLY WON'T go\"!"
+      },
+      {
+        cat: "Time Clause (As Soon As) • €1,500,000",
+        q: "\"As soon as we _____ the yard test, we will ship the ride to England.\"",
+        opts: ["will finish", "finish", "finished", "are finishing to"],
+        ans: 1,
+        it: "Mai mettere 'will' dopo 'as soon as' → usa il Present Simple!",
+        exp: "\"As soon as we FINISH...\" (Magnet Rule: no 'will' after as soon as / when / until.)"
+      },
+      {
+        cat: "Time Clause (Until + 3rd Person) • €5,000,000",
+        q: "\"The new Paris ride won't open in April until it _____ every check.\"",
+        opts: ["will pass", "pass", "passes", "passed"],
+        ans: 2,
+        it: "Present Simple dopo 'until' + '-es' per la terza persona 'it'!",
+        exp: "\"...until it PASSES every check.\""
+      },
+      {
+        cat: "Wish vs. Plan • €20,000,000",
+        q: "You have no tickets or budget yet — just a dream:\n\"One day, I _____ visit Japan!\"",
+        opts: ["am visiting", "would like to", "open to", "going to"],
+        ans: 1,
+        it: "Un desiderio ('vorrei') → 'I would like to visit'.",
+        exp: "\"One day, I WOULD LIKE TO visit Japan!\""
+      },
+      {
+        cat: "€56,000,000 JACKPOT!",
+        q: "UK Trivia Finale: At the Tower of London, six black birds are always kept there because of an old legend. What birds are they?",
+        opts: ["Eagles", "Ravens", "Pelicans", "Owls"],
+        ans: 1,
+        it: "I famosi corvi imperiali della Torre di Londra!",
+        exp: "RAVENS! Legend says if the ravens ever leave the Tower, the kingdom will fall."
+      }
+    ]
+  };
+
+  const SWAP_QUESTION = {
+    cat: "🔄 Swapped Bonus Question • UK Trivia",
+    q: "On which side of the road do people drive in the United Kingdom?",
+    opts: ["The right side", "The left side", "Both sides", "Only buses drive on the left"],
+    ans: 1,
+    it: "Nel Regno Unito si guida al contrario rispetto all'Italia!",
+    exp: "The LEFT side!"
+  };
+
+  let currentDeckKey = "main";
+  let questions = [];
+  let qIdx = 0;
+  let selectedOpt = null;
+  let revealed = false;
+  let sfxOn = true;
+  let used50 = false;
+  let usedIt = false;
+  let usedSwap = false;
+
+  // Simple WebAudio Synthesizer for Millionaire Feel
+  let audioCtx = null;
+  function tone(freqs, dur = 0.14, type = "triangle") {
+    if (!sfxOn) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      let now = audioCtx.currentTime;
+      freqs.forEach((f, i) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.value = f;
+        gain.gain.setValueAtTime(0.14, now + i * dur);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + (i + 1) * dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now + i * dur);
+        osc.stop(now + (i + 1) * dur);
+      });
+    } catch (_) {}
+  }
+
+  function renderLadder() {
+    const list = document.getElementById("ladderList");
+    list.innerHTML = "";
+    PRIZES.forEach((p, idx) => {
+      const li = document.createElement("li");
+      let cls = "ladder-step";
+      if (p.safe) cls += " safe";
+      if (idx < qIdx) cls += " passed";
+      if (idx === qIdx) cls += " current";
+      li.className = cls;
+      li.innerHTML = `<span>${idx + 1}</span><span>${p.label}</span>`;
+      list.appendChild(li);
+    });
+  }
+
+  function renderQuestion() {
+    selectedOpt = null;
+    revealed = false;
+    document.getElementById("gameArea").style.display = "block";
+    document.getElementById("endBanner").classList.remove("show");
+    document.getElementById("lockBtn").style.display = "none";
+    document.getElementById("nextBtn").style.display = "none";
+    document.getElementById("hintBox").classList.remove("show");
+    const exp = document.getElementById("explainCard");
+    exp.classList.remove("show", "wrong-exp");
+
+    const item = questions[qIdx];
+    document.getElementById("statusBanner").textContent = `Question ${qIdx + 1} of 12 • Playing for ${PRIZES[qIdx].label}`;
+    document.getElementById("qCat").textContent = item.cat;
+    document.getElementById("qText").textContent = item.q;
+
+    const letters = ["A", "B", "C", "D"];
+    const grid = document.getElementById("answersGrid");
+    grid.innerHTML = "";
+    item.opts.forEach((optText, i) => {
+      const btn = document.createElement("button");
+      btn.className = "ans-btn";
+      btn.id = `opt-${i}`;
+      btn.innerHTML = `<span class="ans-letter">${letters[i]}:</span> <span>${optText}</span>`;
+      btn.onclick = () => selectOption(i);
+      grid.appendChild(btn);
+    });
+
+    renderLadder();
+  }
+
+  function selectOption(i) {
+    if (revealed) return;
+    selectedOpt = i;
+    tone([440], 0.1, "sine");
+    document.querySelectorAll(".ans-btn").forEach((b, idx) => {
+      b.classList.toggle("selected", idx === i);
+    });
+    document.getElementById("lockBtn").style.display = "inline-block";
+  }
+
+  function revealAnswer() {
+    if (selectedOpt === null || revealed) return;
+    revealed = true;
+    document.getElementById("lockBtn").style.display = "none";
+
+    const item = questions[qIdx];
+    const chosenBtn = document.getElementById(`opt-${selectedOpt}`);
+    const rightBtn = document.getElementById(`opt-${item.ans}`);
+    chosenBtn.classList.remove("selected");
+    rightBtn.classList.add("correct");
+
+    const exp = document.getElementById("explainCard");
+
+    if (selectedOpt === item.ans) {
+      tone([523.25, 659.25, 783.99, 1046.5], 0.13, "triangle");
+      exp.innerHTML = `✅ <strong>Correct!</strong> ${item.exp}`;
+      exp.classList.add("show");
+      if (qIdx === 11) {
+        setTimeout(() => showEnd("🏆 €56,000,000 JACKPOT WINNER!", "Mattia conquered all 12 rungs of the EuroMillions Ladder! Buy that roller coaster! 🎢"), 900);
+      } else {
+        document.getElementById("nextBtn").style.display = "inline-block";
+      }
+    } else {
+      chosenBtn.classList.add("wrong");
+      tone([311.13, 233.08], 0.25, "sawtooth");
+      const safePrize = qIdx >= 8 ? "€500,000" : qIdx >= 4 ? "€5,000" : "€0";
+      exp.innerHTML = `❌ <strong>Not quite!</strong> ${item.exp} <br><br>Safe Haven Winnings: <strong>${safePrize}</strong> — or click <em>Next Question</em> to keep practicing!`;
+      exp.classList.add("show", "wrong-exp");
+      if (qIdx < 11) {
+        document.getElementById("nextBtn").style.display = "inline-block";
+      }
+    }
+  }
+
+  function nextQuestion() {
+    if (qIdx < 11) {
+      qIdx++;
+      renderQuestion();
+    }
+  }
+
+  function use5050() {
+    if (used50 || revealed) return;
+    used50 = true;
+    document.getElementById("ll50").disabled = true;
+    tone([660, 440], 0.1, "triangle");
+    const item = questions[qIdx];
+    const wrongIndices = [0, 1, 2, 3].filter(i => i !== item.ans);
+    wrongIndices.sort(() => Math.random() - 0.5);
+    wrongIndices.slice(0, 2).forEach(i => {
+      document.getElementById(`opt-${i}`).classList.add("eliminated");
+    });
+  }
+
+  function useItalianHint() {
+    if (usedIt || revealed) return;
+    usedIt = true;
+    document.getElementById("llIt").disabled = true;
+    tone([587.33, 783.99], 0.1, "sine");
+    const hb = document.getElementById("hintBox");
+    hb.textContent = "🇮🇹 Suggerimento: " + questions[qIdx].it;
+    hb.classList.add("show");
+  }
+
+  function useSwap() {
+    if (usedSwap || revealed) return;
+    usedSwap = true;
+    document.getElementById("llSwap").disabled = true;
+    tone([440, 554.37, 659.25], 0.1, "triangle");
+    questions[qIdx] = structuredClone(SWAP_QUESTION);
+    renderQuestion();
+  }
+
+  function walkAway() {
+    const won = qIdx === 0 ? "€0" : PRIZES[qIdx - 1].label;
+    showEnd(`💼 Walked Away with ${won}!`, `Smart engineering risk management on Question ${qIdx + 1}!`);
+  }
+
+  function showEnd(title, sub) {
+    document.getElementById("gameArea").style.display = "none";
+    document.getElementById("endTitle").textContent = title;
+    document.getElementById("endSub").textContent = sub;
+    document.getElementById("endBanner").classList.add("show");
+  }
+
+  function changeDeck(key) {
+    currentDeckKey = key;
+    restartGame();
+  }
+
+  function restartGame() {
+    questions = structuredClone(DECKS[currentDeckKey]);
+    qIdx = 0;
+    used50 = false;
+    usedIt = false;
+    usedSwap = false;
+    document.getElementById("ll50").disabled = false;
+    document.getElementById("llIt").disabled = false;
+    document.getElementById("llSwap").disabled = false;
+    renderQuestion();
+  }
+
+  function toggleSfx() {
+    sfxOn = !sfxOn;
+    document.getElementById("sfxBtn").textContent = sfxOn ? "🔊 SFX On" : "🔇 SFX Off";
+  }
+
+  function speakCurrent() {
+    if (!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    const item = questions[qIdx];
+    const u = new SpeechSynthesisUtterance(item.q);
+    u.lang = "en-GB";
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.code === "Space") {
+      e.preventDefault();
+      if (!revealed && selectedOpt !== null) revealAnswer();
+      else if (revealed && qIdx < 11) nextQuestion();
+    }
+  });
+
+  restartGame();
+</script>
+</body>
+</html>

@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mattia M. • Lesson 04 Live Studio — Future Forms &amp; Jeopardy Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f5ee;
+      --card: #fffdf9;
+      --sub: #f3ede2;
+      --border: #e2d8c5;
+      --text: #242b28;
+      --muted: #5c6660;
+      --sage: #3f6a58;
+      --sage-light: #e6f0eb;
+      --amber: #b8642b;
+      --amber-light: #fbeee3;
+      --navy: #243b55;
+      --navy-light: #e7eef6;
+      --red: #b93838;
+      --red-light: #fdeaea;
+      --gold: #d99b26;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #efe6d5 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 253, 249, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-pill {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--sage), #2c4c3e);
+      color: #fff;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(63, 106, 88, 0.25);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 23px;
+      line-height: 1.1;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 9px 15px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--sage);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(63, 106, 88, 0.22);
+    }
+
+    .score-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--amber-light);
+      color: var(--amber);
+      border: 1px solid #eccbb2;
+    }
+
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; animation: fadeIn 0.22s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-banner {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 6px 20px rgba(36, 43, 40, 0.04);
+    }
+
+    .hero-banner h2 {
+      margin: 0 0 6px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+    }
+
+    .hero-banner p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 740px;
+    }
+
+    .roadmap-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .step-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--sub);
+      color: var(--muted);
+    }
+
+    .step-chip.done {
+      background: var(--sage-light);
+      border-color: #b7d4c6;
+      color: var(--sage);
+    }
+
+    .step-chip.now {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #fff;
+    }
+
+    /* JEOPARDY GRID */
+    .jeopardy-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .jeopardy-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .j-cat {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 10px;
+      border-radius: 14px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      min-height: 62px;
+      display: grid;
+      place-items: center;
+    }
+
+    .j-tile {
+      background: linear-gradient(145deg, #2d4a6a, #1e334a);
+      color: #ffd670;
+      border: 2px solid #3f6187;
+      border-radius: 14px;
+      padding: 22px 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 26px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      text-align: center;
+    }
+
+    .j-tile:hover:not(.used) {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(30, 51, 74, 0.28);
+      border-color: #ffd670;
+    }
+
+    .j-tile.used {
+      background: #e9e3d7;
+      border-color: #d6cdbc;
+      color: #9e9689;
+      text-decoration: line-through;
+      cursor: default;
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 30, 28, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      place-items: center;
+      z-index: 60;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open { display: grid; }
+
+    .modal-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      max-width: 680px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--navy-light);
+      color: var(--navy);
+    }
+
+    .clue-box {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.45;
+      padding: 18px;
+      background: var(--sub);
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+
+    .answer-box {
+      display: none;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: var(--sage-light);
+      border: 1px solid #b6d5c6;
+      margin-bottom: 16px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .answer-box.visible { display: block; }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn.primary {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #fff;
+    }
+
+    .btn.amber {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #fff;
+    }
+
+    /* FUTURE MATRIX CARDS */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 820px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .tool-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+    }
+
+    .tool-card h3 {
+      margin: 8px 0 6px;
+      font-size: 19px;
+    }
+
+    .formula-bar {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      background: var(--sub);
+      padding: 8px 12px;
+      border-radius: 9px;
+      margin: 10px 0;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .ex-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .equal-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--amber);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .equal-card h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--amber);
+    }
+
+    .compare-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 720px) {
+      .compare-pair { grid-template-columns: 1fr; }
+    }
+
+    .compare-box {
+      background: var(--sub);
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    /* PRACTICE ITEMS */
+    .quiz-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .quiz-prompt {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .quiz-context {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--amber);
+      margin-bottom: 4px;
+    }
+
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .opt-btn {
+      border: 1px solid var(--border);
+      background: var(--sub);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .opt-btn:hover { border-color: var(--sage); }
+
+    .opt-btn.correct {
+      background: var(--sage-light);
+      border-color: var(--sage);
+      color: var(--sage);
+      font-weight: 800;
+    }
+
+    .opt-btn.wrong {
+      background: var(--red-light);
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .quiz-explain {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: var(--sage-light);
+      font-size: 13.5px;
+      color: #214034;
+    }
+
+    .quiz-explain.show { display: block; }
+
+    /* SPEAKING & VOCAB */
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .vocab-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .vocab-en {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .vocab-it {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--sage);
+    }
+
+    .timer-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: var(--sub);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo-pill">M</div>
+    <div>
+      <h1>Mattia's Live Lesson Studio • Lesson 04</h1>
+      <p>Sunday, Dec 6, 2026 • The 4 Future Forms, Time Clauses &amp; Coaster Engineering</p>
+    </div>
+  </div>
+
+  <nav class="nav-tabs">
+    <button class="tab-btn active" onclick="switchPanel('jeopardy', this)">1. €56M Millionaire</button>
+    <button class="tab-btn" onclick="switchPanel('matrix', this)">2. The 4 Future Tools</button>
+    <button class="tab-btn" onclick="switchPanel('practice', this)">3. 10-Item Decision Lab</button>
+    <button class="tab-btn" onclick="switchPanel('speaking', this)">4. Speaking &amp; Italiano Vocab</button>
+  </nav>
+
+  <div class="score-pill">Score: <span id="scoreDisplay">0</span> pts</div>
+</header>
+
+<main>
+  <!-- PANEL 1: MILLIONAIRE -->
+  <section id="panel-jeopardy" class="panel active">
+    <div class="hero-banner">
+      <div>
+        <h2>Who Wants to Win €56,000,000? (Solo EuroMillions Edition)</h2>
+        <p>12 rungs from <strong>€500 → €56,000,000</strong> with <strong>✂️ 50:50</strong>, <strong>🇮🇹 Italian Hint</strong>, and <strong>🔄 Swap Question</strong> lifelines — plus 2 full games in the top dropdown!</p>
+      </div>
+      <a href="millionaire.html" target="_blank" class="btn amber" style="text-decoration:none;">↗ Open Fullscreen Millionaire</a>
+    </div>
+
+    <iframe src="millionaire.html" title="Mattia's Millionaire Game" style="width:100%; height:78vh; min-height:680px; border:2px solid var(--border); border-radius:18px; background:#050816; box-shadow:0 12px 32px rgba(0,0,0,0.18);"></iframe>
+  </section>
+
+  <!-- PANEL 2: FUTURE MATRIX -->
+  <section id="panel-matrix" class="panel">
+    <div class="hero-banner">
+      <div>
+        <h2>The 4 Future Tools in English</h2>
+        <p>In Italian, <em>futuro semplice</em> or <em>presente</em> can cover almost everything. In English, we choose the tool based on <strong>when we decided</strong> and <strong>how fixed the event is</strong>.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="tool-card">
+        <span class="badge">Tool 1 • Spontaneous / Opinion</span>
+        <h3>WILL + Base Verb (V1)</h3>
+        <div class="formula-bar">(+) will + V1 &nbsp;|&nbsp; (-) won't + V1 &nbsp;|&nbsp; (?) Will you + V1?</div>
+        <ul class="ex-list">
+          <li><strong>Decided RIGHT NOW (0 sec ago):</strong> <em>"Wait — I <strong>will send</strong> you the PDF report right now."</em></li>
+          <li><strong>At a bar / restaurant:</strong> <em>"I<strong>'ll have</strong> a gin and tonic, please."</em></li>
+          <li><strong>Opinion / Belief (think, probably):</strong> <em>"I think Inter <strong>will win</strong> tonight."</em></li>
+        </ul>
+      </div>
+
+      <div class="tool-card">
+        <span class="badge" style="background:var(--amber-light); color:var(--amber);">Tool 2 • Intention / Sensor Evidence</span>
+        <h3>BE GOING TO + Base Verb (V1)</h3>
+        <div class="formula-bar">am / is / are + (not) + going to + V1</div>
+        <ul class="ex-list">
+          <li><strong>Personal Intention (decided before now):</strong> <em>"Next year, I<strong>'m going to buy</strong> a new road bike."</em></li>
+          <li><strong>Visible Evidence / Data RIGHT NOW:</strong> <em>"Look at the sensor graph — the pressure <strong>is going to exceed</strong> the limit!"</em></li>
+          <li><strong>Shortcut:</strong> Instead of <em>going to go</em>, say <em>"I'm going to Milan"</em>!</li>
+        </ul>
+      </div>
+
+      <div class="tool-card">
+        <span class="badge" style="background:var(--sage-light); color:var(--sage);">Tool 3 • 100% Fixed on Calendar</span>
+        <h3>PRESENT CONTINUOUS</h3>
+        <div class="formula-bar">am / is / are + (not) + verb-ing</div>
+        <ul class="ex-list">
+          <li><strong>Fixed Arrangement (time, place, tickets, or people set):</strong></li>
+          <li><em>"Next weekend, I<strong>'m going</strong> to Milan with my friends for the match."</em></li>
+          <li><em>"On Tuesday morning, we <strong>are testing</strong> the UK attraction in our yard."</em></li>
+        </ul>
+      </div>
+
+      <div class="tool-card">
+        <span class="badge">Tool 4 • Official Timetable</span>
+        <h3>PRESENT SIMPLE</h3>
+        <div class="formula-bar">verb / verb-s (leaves, opens, starts, arrives)</div>
+        <ul class="ex-list">
+          <li><strong>Public Schedule (set by an airline, railway, stadium, or park):</strong></li>
+          <li><em>"Our train from Verona to Milan <strong>leaves</strong> at 09:20."</em></li>
+          <li><em>"The new Paris attraction <strong>opens</strong> in April after Easter."</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Cormorant Garamond',serif; font-size:26px; margin:24px 0 12px;">Mattia's Boundary Check: "Are They Equal?"</h3>
+
+    <div class="equal-card">
+      <h4>1. Plans: Present Continuous vs. Be Going To — Are they equal?</h4>
+      <div class="compare-pair">
+        <div class="compare-box">
+          <strong>Present Continuous = Arranged on Calendar</strong><br>
+          <em>"I<strong>'m meeting</strong> Luca at 8:00 p.m. at the bar."</em><br>
+          <span style="color:var(--muted);">(Luca knows! Time &amp; place are fixed.)</span>
+        </div>
+        <div class="compare-box">
+          <strong>Be Going To = Personal Intention in Your Head</strong><br>
+          <em>"Over Christmas, I<strong>'m going to relax</strong> and wash my car."</em><br>
+          <span style="color:var(--muted);">(Decided in your mind, no appointment needed.)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="equal-card">
+      <h4>2. Predictions: WILL vs. BE GOING TO — Are they equal?</h4>
+      <div class="compare-pair">
+        <div class="compare-box">
+          <strong>WILL = Opinion / Theory (I think / probably)</strong><br>
+          <em>"I think Universal Studios UK <strong>will be</strong> amazing."</em><br>
+          <span style="color:var(--muted);">(Personal belief about the future.)</span>
+        </div>
+        <div class="compare-box">
+          <strong>BE GOING TO = Present Sensor Data / Evidence</strong><br>
+          <em>"Look at those black clouds — it <strong>is going to rain</strong>!"</em><br>
+          <span style="color:var(--muted);">(You can see the cause right now!)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="equal-card" style="border-left-color: var(--sage);">
+      <h4 style="color: var(--sage);">3. Future Time Clauses + Word Order of PROBABLY</h4>
+      <div class="compare-pair">
+        <div class="compare-box">
+          <strong>Magnet Rule Returns (NO "will" after time words!):</strong><br>
+          After <code>when, as soon as, after, before, until</code> → use <strong>Present Simple</strong>!<br>
+          ✅ <em>"<strong>As soon as</strong> I <strong>finish</strong> the report, I <strong>will send</strong> it."</em><br>
+          ❌ <em>"As soon as I will finish..."</em>
+        </div>
+        <div class="compare-box">
+          <strong>Where does PROBABLY go?</strong><br>
+          (+) After <code>will</code>: <em>"We <strong>will probably</strong> test in February."</em><br>
+          (-) <strong>Before</strong> <code>won't</code>: <em>"I <strong>probably won't</strong> go to England."</em><br>
+          • <code>Maybe</code> = start of sentence: <em>"<strong>Maybe</strong> we'll go."</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PANEL 3: 10-ITEM DECISION LAB -->
+  <section id="panel-practice" class="panel">
+    <div class="hero-banner">
+      <div>
+        <h2>10-Item Engineering &amp; Holiday Decision Lab</h2>
+        <p>Read the boundary condition, explain <strong>WHY</strong> aloud first, and click the exact right form!</p>
+      </div>
+      <div class="score-pill">Solved: <span id="quizSolved">0</span> / 10</div>
+    </div>
+
+    <div id="quizContainer"></div>
+  </section>
+
+  <!-- PANEL 4: SPEAKING & VOCAB -->
+  <section id="panel-speaking" class="panel">
+    <div class="hero-banner">
+      <div>
+        <h2>Speaking Arena &amp; English–Italian Vocabulary</h2>
+        <p>Put all 4 future tools + time clauses into natural, confident conversation about your holidays and 2027 rides.</p>
+      </div>
+      <div class="timer-bar">
+        <span>⏱️ <span id="speakTimer">01:00</span></span>
+        <button class="btn primary" onclick="startSpeakTimer(60)">60s</button>
+        <button class="btn" onclick="startSpeakTimer(90)">90s</button>
+        <button class="btn" onclick="stopSpeakTimer()">Stop</button>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="tool-card">
+        <span class="badge" style="background:var(--amber-light); color:var(--amber);">Mission 1 • Verona &amp; Milan</span>
+        <h3>Your Pre-Christmas &amp; 2-Week Holiday Plan</h3>
+        <p style="font-size:14px; color:var(--muted);">Contrast all 3 personal future levels using real examples from your December:</p>
+        <ul class="ex-list">
+          <li><strong>2 Fixed Arrangements (Present Continuous):</strong> e.g., Milan match, family lunch at Grandma's.</li>
+          <li><strong>2 Personal Intentions (going to):</strong> things you decided to do during your 2 weeks off.</li>
+          <li><strong>2 Open / Day-by-Day Ideas (will probably / probably won't / maybe):</strong> deciding with friends!</li>
+        </ul>
+      </div>
+
+      <div class="tool-card">
+        <span class="badge" style="background:var(--sage-light); color:var(--sage);">Mission 2 • Company Testing Yard</span>
+        <h3>Universal Studios UK Ride Lifecycle</h3>
+        <p style="font-size:14px; color:var(--muted);">Walk Lewis through how your team will test &amp; ship the UK attraction using <strong>Time Clauses</strong> (no <code>will</code> after the time word!):</p>
+        <ul class="ex-list">
+          <li><em>"<strong>When</strong> the mechanical team installs it in our yard, we..."</em></li>
+          <li><em>"<strong>As soon as</strong> we process the acceleration data, we..."</em></li>
+          <li><em>"Look at the sensor graph — the force <strong>is going to</strong>... Wait, I<strong>'ll</strong>..."</em></li>
+          <li><em>"The attraction won't open <strong>until</strong>..."</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Cormorant Garamond',serif; font-size:26px; margin:20px 0 6px;">Today's Vocabulary &amp; False-Friend Upgrades (EN / IT)</h3>
+    <p style="font-size:13.5px; color:var(--muted); margin-top:0;">Click 🔊 on any card to hear clear English pronunciation.</p>
+    <div class="vocab-grid" id="vocabGrid"></div>
+  </section>
+</main>
+
+<!-- JEOPARDY MODAL -->
+<div class="modal-backdrop" id="jModal">
+  <div class="modal-card">
+    <div class="modal-top">
+      <span class="badge" id="mCat">Category</span>
+      <span class="score-pill" id="mPts">100 pts</span>
+    </div>
+    <div class="clue-box" id="mClue"></div>
+    <div class="answer-box" id="mAns"></div>
+    <div class="btn-row">
+      <button class="btn" onclick="revealJAnswer()">👁️ Show Answer</button>
+      <button class="btn primary" onclick="awardJPoints()">✅ Mattia Got It! (+Pts)</button>
+      <button class="btn" onclick="closeJModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  let score = 0;
+  let activeTile = null;
+
+  const JEOPARDY_DATA = [
+    {
+      cat: "If Clauses (0, 1, 2, 3)",
+      items: [
+        {
+          pts: 100,
+          clue: "Complete this Type 1 sentence (50/50 real future): 'If the weather _____ (be) nice tomorrow, I _____ (go) cycling near Verona.'",
+          ans: "✅ 'If the weather IS nice tomorrow, I WILL GO cycling.' — Golden Rule: 'if' and 'will' repel each other!"
+        },
+        {
+          pts: 300,
+          clue: "Give Lewis advice using Type 2: 'Hey Mattia, I'm visiting Verona for the first time! Where should I go?' ('If I _____ you...')",
+          ans: "✅ 'If I WERE you, I WOULD visit...' (Remember: always 'If I were you', never 'If I am you'!)"
+        },
+        {
+          pts: 500,
+          clue: "Change past history in Paris (Type 3): 'If I _____ (not / lower) the cylinder pressure, the ride _____ (not / pass) inspection.'",
+          ans: "✅ 'If I HADN'T LOWERED the cylinder pressure, the ride WOULDN'T HAVE PASSED inspection.' (had + V3 / would have + V3)"
+        }
+      ]
+    },
+    {
+      cat: "Irregular Verbs (V1/V2/V3)",
+      items: [
+        {
+          pts: 100,
+          clue: "Fix the verb form from last week: 'If I bend this pen too far, it will BROKE!'",
+          ans: "✅ '...it will BREAK!' — After will / won't / would / didn't, always use V1 (break – broke – broken)."
+        },
+        {
+          pts: 300,
+          clue: "Say all 3 forms (V1 – V2 – V3) of: 1) CHOOSE  and  2) SPEAK",
+          ans: "✅ 1) choose – chose – chosen (scelgo/scelsi/scelto) • 2) speak – spoke – spoken"
+        },
+        {
+          pts: 500,
+          clue: "Complete both: Type 2: 'If I _____ (win) €56M, I _____ (buy) a coaster.' → Now turn it into Type 3 (last week's lottery)!",
+          ans: "✅ Type 2: 'If I WON €56M, I WOULD BUY...' • Type 3: 'If I HAD WON €56M, I WOULD HAVE BOUGHT...'"
+        }
+      ]
+    },
+    {
+      cat: "Polish the Slip (Nov 28)",
+      items: [
+        {
+          pts: 100,
+          clue: "Fix the two 3rd-person slips from Lesson 03: 1) 'If Inter WIN the Champions League...'  2) 'If the ride DON'T pass...'",
+          ans: "✅ 1) 'If Inter WINS...'  2) 'If the ride DOESN'T pass...' (he / she / it / Inter / the ride = singular!)"
+        },
+        {
+          pts: 300,
+          clue: "Italian False Friend Alert! Fix: 'In Paris, I ELABORATED the acceleration data.' + 'DISLIKE America, Italy has fewer thrill parks.'",
+          ans: "✅ 'I PROCESSED / ANALYZED the acceleration data.' (elaborare i dati = process/analyze) • 'UNLIKE America...' (a differenza di = unlike!)"
+        },
+        {
+          pts: 500,
+          clue: "Fix both prepositions: 1) 'I would go TO holiday.'  2) 'Now I'm working TO a project for Universal Studios.'",
+          ans: "✅ 1) 'go ON holiday' (andare in vacanza) • 2) 'working ON a project FOR Universal Studios'"
+        }
+      ]
+    },
+    {
+      cat: "Coaster & UK Trivia",
+      items: [
+        {
+          pts: 100,
+          clue: "Why does the LAST ROW of Raptor at Gardaland give you more adrenaline than the front row?",
+          ans: "✅ Because the front of the train has already gone over the drop and WHIPS / PULLS you fast over the top!"
+        },
+        {
+          pts: 300,
+          clue: "Which Swiss manufacturer did Mattia name as the #1 roller-coaster maker in the world—and why can't rides at Chessington go super high?",
+          ans: "✅ B&M (Bolliger & Mabillard) in Switzerland! And at Chessington (UK), rides cannot be built higher than the TREES by law."
+        },
+        {
+          pts: 500,
+          clue: "Mattia's company designed rides for a park in Ho Chi Minh City. What does the name 'Ho Chi Minh' mean in English?",
+          ans: "✅ 'Bringer of Light'!"
+        }
+      ]
+    }
+  ];
+
+  const QUIZ_ITEMS = [
+    {
+      ctx: "1. Deciding Right Now",
+      q: "The phone is ringing! \"Don't worry, I _____ it!\"",
+      opts: ["will answer", "am answering", "answer"],
+      ans: 0,
+      exp: "You decided right now in the moment → 'will answer'."
+    },
+    {
+      ctx: "2. Official Train Timetable",
+      q: "\"My train from Verona to Milan _____ at 9:20 tomorrow.\"",
+      opts: ["is going to leaving", "leaves", "will leaving"],
+      ans: 1,
+      exp: "Official train/flight schedule → Present Simple ('leaves')."
+    },
+    {
+      ctx: "3. Visible Evidence Right Now",
+      q: "\"Look at those black clouds! It _____ in five minutes!\"",
+      opts: ["rains", "is going to rain", "rained"],
+      ans: 1,
+      exp: "You can see the black clouds right now → 'is going to rain'."
+    },
+    {
+      ctx: "4. Fixed Plan on Calendar",
+      q: "\"Everything is booked: on Saturday at 8:00, I _____ dinner with my friends.\"",
+      opts: ["have", "will have", "am having"],
+      ans: 2,
+      exp: "Already booked on your calendar → Present Continuous ('am having')."
+    },
+    {
+      ctx: "5. Personal Goal for Next Year",
+      q: "\"Next year, I _____ buy a new bicycle.\"",
+      opts: ["am going to", "going to", "will to"],
+      ans: 0,
+      exp: "Personal intention decided before now → 'am going to buy'."
+    },
+    {
+      ctx: "6. Personal Opinion (I think)",
+      q: "\"I think Inter _____ win the match tonight.\"",
+      opts: ["is winning", "will", "going to"],
+      ans: 1,
+      exp: "After 'I think / I believe', use 'will'."
+    },
+    {
+      ctx: "7. Word Order with PROBABLY",
+      q: "\"For Christmas, I _____ go abroad — I'll stay in Italy.\"",
+      opts: ["won't probably", "don't going to", "probably won't"],
+      ans: 2,
+      exp: "'Probably' always comes BEFORE 'won't': 'I probably won't go'."
+    },
+    {
+      ctx: "8. Time Clause (When)",
+      q: "\"When I _____ the report, I will send it to you.\"",
+      opts: ["will finish", "finish", "finished"],
+      ans: 1,
+      exp: "Never put 'will' after 'when' or 'as soon as' → 'When I finish'."
+    },
+    {
+      ctx: "9. Time Clause (Until)",
+      q: "\"The ride won't open in April until it _____ the test.\"",
+      opts: ["passes", "will pass", "pass"],
+      ans: 0,
+      exp: "Present Simple after 'until' + '-es' for 'it': 'until it passes'."
+    },
+    {
+      ctx: "10. A Dream / Wish",
+      q: "\"I don't have plans yet, just a dream: one day, I _____ visit Japan!\"",
+      opts: ["am visiting", "would like to", "leave to"],
+      ans: 1,
+      exp: "A polite wish or dream → 'I would like to visit'."
+    }
+  ];
+
+  const VOCAB_ITEMS = [
+    { en: "process / analyze data", it: "elaborare i dati", ex: "In Paris, I processed the acceleration data. (Never 'elaborate'!)" },
+    { en: "unlike (+ noun)", it: "a differenza di", ex: "Unlike America, Italy has fewer thrill-ride fans. (Never 'dislike'!)" },
+    { en: "go on holiday", it: "andare in vacanza", ex: "Next summer, I'm going to go on holiday with my friends." },
+    { en: "work on (a project)", it: "lavorare a (un progetto)", ex: "Right now, I'm working on an attraction for Universal Studios." },
+    { en: "as soon as", it: "non appena", ex: "As soon as I finish the report, I'll send it." },
+    { en: "day by day", it: "giorno per giorno", ex: "Over Christmas, we'll decide our plans day by day." },
+    { en: "testing yard / site", it: "area di collaudo / cantiere", ex: "We are going to test the ride in our company testing yard." },
+    { en: "ship (a ride)", it: "spedire / trasportare", ex: "After testing, we will ship the attraction to the UK." },
+    { en: "go off (alarm)", it: "suonare / scattare (allarme)", ex: "Look at the pressure — the alarm is going to go off!" },
+    { en: "ahead of schedule", it: "in anticipo sul programma", ex: "Good news — the installation is ahead of schedule!" }
+  ];
+
+  function switchPanel(id, btn) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('panel-' + id).classList.add('active');
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  function addScore(pts) {
+    score += pts;
+    document.getElementById('scoreDisplay').textContent = score;
+  }
+
+  function renderJeopardy() {
+    const grid = document.getElementById('jeopardyGrid');
+    grid.innerHTML = '';
+    JEOPARDY_DATA.forEach(col => {
+      const catEl = document.createElement('div');
+      catEl.className = 'j-cat';
+      catEl.textContent = col.cat;
+      grid.appendChild(catEl);
+    });
+    for (let row = 0; row < 3; row++) {
+      JEOPARDY_DATA.forEach((col, colIdx) => {
+        const item = col.items[row];
+        const btn = document.createElement('button');
+        btn.className = 'j-tile';
+        btn.textContent = item.pts;
+        btn.onclick = () => openJModal(col.cat, item, btn);
+        grid.appendChild(btn);
+      });
+    }
+  }
+
+  function openJModal(cat, item, btn) {
+    if (btn.classList.contains('used')) return;
+    activeTile = { item, btn };
+    document.getElementById('mCat').textContent = cat;
+    document.getElementById('mPts').textContent = item.pts + ' pts';
+    document.getElementById('mClue').textContent = item.clue;
+    const ansEl = document.getElementById('mAns');
+    ansEl.textContent = item.ans;
+    ansEl.classList.remove('visible');
+    document.getElementById('jModal').classList.add('open');
+  }
+
+  function revealJAnswer() {
+    document.getElementById('mAns').classList.add('visible');
+  }
+
+  function awardJPoints() {
+    if (activeTile && !activeTile.btn.classList.contains('used')) {
+      activeTile.btn.classList.add('used');
+      addScore(activeTile.item.pts);
+    }
+    closeJModal();
+  }
+
+  function closeJModal() {
+    if (activeTile && document.getElementById('mAns').classList.contains('visible')) {
+      activeTile.btn.classList.add('used');
+    }
+    document.getElementById('jModal').classList.remove('open');
+  }
+
+  function resetJeopardy() {
+    renderJeopardy();
+  }
+
+  let solvedSet = new Set();
+  function renderQuiz() {
+    const wrap = document.getElementById('quizContainer');
+    wrap.innerHTML = '';
+    QUIZ_ITEMS.forEach((item, idx) => {
+      const card = document.createElement('div');
+      card.className = 'quiz-item';
+      card.innerHTML = `
+        <div class="quiz-context">${item.ctx}</div>
+        <div class="quiz-prompt">${item.q}</div>
+        <div class="opt-row" id="opts-${idx}"></div>
+        <div class="quiz-explain" id="exp-${idx}"><strong>Why:</strong> ${item.exp}</div>
+      `;
+      wrap.appendChild(card);
+      const optRow = card.querySelector(`#opts-${idx}`);
+      item.opts.forEach((optText, oIdx) => {
+        const b = document.createElement('button');
+        b.className = 'opt-btn';
+        b.textContent = optText;
+        b.onclick = () => {
+          if (oIdx === item.ans) {
+            b.classList.add('correct');
+            document.getElementById(`exp-${idx}`).classList.add('show');
+            if (!solvedSet.has(idx)) {
+              solvedSet.add(idx);
+              document.getElementById('quizSolved').textContent = solvedSet.size;
+              addScore(50);
+            }
+          } else {
+            b.classList.add('wrong');
+          }
+        };
+        optRow.appendChild(b);
+      });
+    });
+  }
+
+  function renderVocab() {
+    const grid = document.getElementById('vocabGrid');
+    grid.innerHTML = '';
+    VOCAB_ITEMS.forEach(v => {
+      const card = document.createElement('div');
+      card.className = 'vocab-card';
+      card.innerHTML = `
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="vocab-en">${v.en}</span>
+            <button class="btn" style="padding:4px 9px; font-size:12px;" onclick="speakText('${v.en.replace(/\s*\(.*?\)/g, '')}')">🔊</button>
+          </div>
+          <div class="vocab-it">🇮🇹 ${v.it}</div>
+        </div>
+        <div style="font-size:13px; color:var(--muted); line-height:1.4;">${v.ex}</div>
+      `;
+      grid.appendChild(card);
+    });
+  }
+
+  function speakText(text) {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-GB';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  let timerInt = null;
+  function startSpeakTimer(sec) {
+    stopSpeakTimer();
+    let rem = sec;
+    updateTimerText(rem);
+    timerInt = setInterval(() => {
+      rem--;
+      updateTimerText(rem);
+      if (rem <= 0) stopSpeakTimer();
+    }, 1000);
+  }
+
+  function stopSpeakTimer() {
+    if (timerInt) clearInterval(timerInt);
+    timerInt = null;
+  }
+
+  function updateTimerText(sec) {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    document.getElementById('speakTimer').textContent = `${m}:${s}`;
+  }
+
+  renderQuiz();
+  renderVocab();
+</script>
+</body>
+</html>

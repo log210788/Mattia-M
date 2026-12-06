@@ -1,0 +1,2612 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Mattia's Peaceful English Sanctuary | Lesson 03 Transcript, Class Notes & If Clauses (Conditionals)</title>
+
+  <!-- Google Fonts: Cormorant Garamond (Literary Serif), Plus Jakarta Sans (Soft Modern UI), JetBrains Mono (Timestamps & IPA) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            parchment: {
+              50: '#fbf9f5',
+              100: '#f6f1e7',
+              200: '#ede3d1',
+              300: '#dfd0b5',
+              400: '#cbb38e',
+              500: '#b6966b',
+            },
+            autumn: {
+              50: '#fcf6f0',
+              100: '#f7e9db',
+              200: '#eed0b5',
+              300: '#e2b086',
+              400: '#d38c57',
+              500: '#be6f38',
+              600: '#a3582b',
+              700: '#854524',
+              800: '#6c3921',
+            },
+            sage: {
+              50: '#f4f7f5',
+              100: '#e4ece7',
+              200: '#cadad1',
+              300: '#a5bfb1',
+              400: '#7b9f8d',
+              500: '#5b826f',
+              600: '#476858',
+              700: '#3a5448',
+              800: '#30443b',
+            },
+            slatewarm: {
+              700: '#3d4441',
+              800: '#2b312e',
+              900: '#1e2321',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP for Gentle Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Popper & Tippy.js for Interactive Vocabulary Explanations -->
+  <script src="https://unpkg.com/@popperjs/core@2"></script>
+  <script src="https://unpkg.com/tippy.js@6"></script>
+  <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/shift-away.css" />
+
+  <!-- Canvas Confetti for Gentle Practice Encouragement -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <style>
+    :root {
+      --bg-base: #f9f6f0;
+      --bg-card: rgba(255, 253, 249, 0.90);
+      --bg-subcard: rgba(255, 255, 255, 0.94);
+      --border-soft: #e6decb;
+      --border-accent: #d9c8b0;
+      --text-main: #2b312e;
+      --text-muted: #5c6660;
+      --grad-1: rgba(238, 208, 181, 0.42);
+      --grad-2: rgba(202, 218, 209, 0.48);
+      --grad-3: rgba(246, 241, 231, 0.70);
+    }
+
+    body[data-theme="winchester"] {
+      --bg-base: #f3f6f5;
+      --bg-card: rgba(252, 254, 253, 0.91);
+      --bg-subcard: rgba(255, 255, 255, 0.95);
+      --border-soft: #d7e2dc;
+      --border-accent: #b8ccc2;
+      --text-main: #26312d;
+      --text-muted: #52635c;
+      --grad-1: rgba(202, 218, 209, 0.50);
+      --grad-2: rgba(219, 228, 238, 0.48);
+      --grad-3: rgba(244, 240, 230, 0.55);
+    }
+
+    body[data-theme="twilight"] {
+      --bg-base: #f5efe6;
+      --bg-card: rgba(253, 249, 242, 0.92);
+      --bg-subcard: rgba(255, 252, 247, 0.96);
+      --border-soft: #e2d2be;
+      --border-accent: #cfaea0;
+      --text-main: #2d2622;
+      --text-muted: #665850;
+      --grad-1: rgba(226, 176, 134, 0.36);
+      --grad-2: rgba(214, 196, 176, 0.42);
+      --grad-3: rgba(235, 220, 202, 0.55);
+    }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(at 8% 5%, var(--grad-1) 0px, transparent 52%),
+        radial-gradient(at 92% 18%, var(--grad-2) 0px, transparent 52%),
+        radial-gradient(at 50% 88%, var(--grad-3) 0px, transparent 58%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      transition: background-color 0.5s ease, color 0.4s ease;
+      overflow-x: hidden;
+    }
+
+    .sanctuary-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 36px -10px rgba(91, 130, 111, 0.08), 0 4px 14px -3px rgba(43, 49, 46, 0.04);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sanctuary-subcard {
+      background: var(--bg-subcard);
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 4px 14px -4px rgba(43, 49, 46, 0.04);
+      transition: all 0.25s ease;
+    }
+
+    /* Inline Vocabulary Highlight in Transcript */
+    .vocab-mark {
+      display: inline-block;
+      background: linear-gradient(120deg, rgba(226, 176, 134, 0.25) 0%, rgba(165, 191, 177, 0.28) 100%);
+      border-bottom: 2px dashed #a3582b;
+      color: #5b3216;
+      font-weight: 600;
+      padding: 0px 5px;
+      margin: 0 1px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .vocab-mark:hover, .vocab-mark.active-vocab {
+      background: linear-gradient(120deg, rgba(190, 111, 56, 0.25) 0%, rgba(91, 130, 111, 0.32) 100%);
+      border-bottom-style: solid;
+      border-bottom-color: #476858;
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px rgba(163, 88, 43, 0.14);
+    }
+
+    body.hide-vocab-highlights .vocab-mark {
+      background: transparent !important;
+      border-bottom: none !important;
+      color: inherit !important;
+      font-weight: inherit !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+    }
+
+    /* Note-taker fix badge */
+    .asr-fix-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #f4f7f5;
+      color: #476858;
+      border: 1px solid #cadad1;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    body.hide-asr-fixes .asr-fix-pill {
+      display: none !important;
+    }
+
+    /* Custom Tippy Tooltip Theme: Peaceful Autumn */
+    .tippy-box[data-theme~='autumn-sanctuary'] {
+      background-color: #fffdf9;
+      color: #2b312e;
+      border: 1px solid #dfd0b5;
+      border-radius: 1rem;
+      box-shadow: 0 20px 38px -8px rgba(61, 68, 65, 0.16), 0 6px 16px -4px rgba(163, 88, 43, 0.08);
+      padding: 0.35rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='top'] > .tippy-arrow::before {
+      border-top-color: #dfd0b5;
+    }
+    .tippy-box[data-theme~='autumn-sanctuary'][data-placement^='bottom'] > .tippy-arrow::before {
+      border-bottom-color: #dfd0b5;
+    }
+
+    /* Highlight pulse when jumping to a transcript line */
+    @keyframes gentleGlow {
+      0% { background-color: rgba(226, 176, 134, 0.45); transform: scale(1.005); }
+      50% { background-color: rgba(165, 191, 177, 0.38); }
+      100% { background-color: transparent; transform: scale(1); }
+    }
+    .turn-highlight-flash {
+      animation: gentleGlow 2.8s ease-out;
+    }
+
+    @media print {
+      .no-print, #autumn-breeze-canvas { display: none !important; }
+      body { background: #fff !important; }
+      .sanctuary-card, .sanctuary-subcard { box-shadow: none !important; border: 1px solid #ccc !important; }
+    }
+  </style>
+</head>
+<body data-theme="kensington" class="font-sans antialiased min-h-screen selection:bg-autumn-200 selection:text-slatewarm-900 relative">
+
+  <!-- CALMING AUTUMN BREEZE CANVAS OVERLAY -->
+  <canvas id="autumn-breeze-canvas" class="fixed inset-0 pointer-events-none z-20 opacity-80"></canvas>
+
+  <!-- STICKY PEACEFUL NAVIGATION & ATMOSPHERE BAR -->
+  <header class="sticky top-0 z-40 border-b border-[#e6decb]/90 bg-[#fbf9f5]/85 backdrop-blur-md no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div id="brand-initial" class="w-10 h-10 rounded-2xl bg-gradient-to-br from-sage-600 via-sage-500 to-autumn-500 flex items-center justify-center text-white font-serif text-xl font-bold shadow-sm">
+          M
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="brand-title" class="font-serif font-bold text-lg sm:text-xl tracking-tight text-slatewarm-900">Mattia's Peaceful English Sanctuary</span>
+            <span id="brand-badge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-0.5 text-[11px] font-medium rounded-full bg-sage-100 text-sage-800 border border-sage-200">
+              Lesson 03 • If Clauses (Conditionals 0, 1, 2, 3) & Roller-Coaster Physics
+            </span>
+          </div>
+          <p id="brand-subtitle" class="text-[11px] text-stone-500 hidden md:block">A calm, tidy space with your corrected lesson transcript, timestamps, and flagged vocabulary</p>
+        </div>
+      </div>
+
+      <!-- Calming Atmosphere Controls -->
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="flex items-center gap-1.5 bg-white/90 border border-[#dfd0b5] rounded-xl px-2.5 py-1 shadow-sm">
+          <button id="soundscape-btn" onclick="toggleSoundscape()" class="flex items-center gap-1.5 text-xs font-semibold text-sage-700 hover:text-sage-900 transition px-1.5 py-0.5 rounded-lg">
+            <i data-lucide="wind" class="w-3.5 h-3.5 text-autumn-600"></i>
+            <span id="soundscape-label">London Breeze Audio: Off</span>
+          </button>
+          <select id="soundscape-preset" onchange="changeSoundscapePreset(this.value)" class="text-[11px] bg-parchment-50 border border-parchment-200 rounded-lg px-1.5 py-0.5 text-stone-700 focus:outline-none">
+            <option value="breeze">🍂 Kensington Breeze</option>
+            <option value="rain">🌧️ Soft London Rain</option>
+            <option value="study">🕯️ Warm Study Hearth</option>
+          </select>
+          <input id="soundscape-volume" type="range" min="0.05" max="0.6" step="0.05" value="0.22" oninput="updateSoundscapeVolume(this.value)" class="w-14 accent-sage-600 cursor-pointer hidden sm:block" />
+        </div>
+
+        <button id="leaves-toggle-btn" onclick="cycleLeafBreeze()" class="px-2.5 py-1.5 rounded-xl bg-white/90 hover:bg-autumn-50 border border-[#dfd0b5] text-xs font-medium text-stone-700 flex items-center gap-1.5 shadow-sm transition">
+          <i data-lucide="leaf" class="w-3.5 h-3.5 text-autumn-600"></i>
+          <span id="leaves-label" class="hidden sm:inline">Leaves: Gentle</span>
+        </button>
+
+        <div class="flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl px-2 py-1 shadow-sm text-xs">
+          <i data-lucide="volume-2" class="w-3.5 h-3.5 text-sage-600"></i>
+          <button onclick="setVoiceRate(0.85)" id="rate-slow" class="px-1.5 py-0.5 rounded-md text-[11px] text-stone-600 hover:bg-parchment-100 transition">0.85×</button>
+          <button onclick="setVoiceRate(1.0)" id="rate-normal" class="px-1.5 py-0.5 rounded-md text-[11px] bg-sage-600 text-white font-semibold transition">UK 1×</button>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-1 bg-white/90 border border-[#dfd0b5] rounded-xl p-1 text-[11px] shadow-sm">
+          <button onclick="setThemeMood('kensington')" id="theme-kensington" class="px-2 py-0.5 rounded-lg bg-autumn-100 text-autumn-800 font-semibold transition">Bath Stone</button>
+          <button onclick="setThemeMood('winchester')" id="theme-winchester" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Winchester Mist</button>
+          <button onclick="setThemeMood('twilight')" id="theme-twilight" class="px-2 py-0.5 rounded-lg text-stone-600 hover:text-stone-900 transition">Warm Study</button>
+        </div>
+      </div>
+    </div>
+    <!-- LESSON SWITCHER BAR -->
+    <div class="bg-[#f4efe4]/95 border-t border-[#e6decb] py-1.5 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-mono uppercase tracking-wider text-stone-600 font-semibold">📚 Select Lesson:</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="./index.html" class="px-3 py-1 rounded-full bg-sage-700 text-white font-semibold shadow-sm">
+            ✨ Lesson 03 (Nov 28 PM) • If Clauses (0, 1, 2, 3) (Viewing)
+          </a>
+          <a href="./lesson-02.html" class="px-3 py-1 rounded-full bg-white hover:bg-autumn-100 text-slatewarm-900 border border-[#dfd0b5] font-semibold transition shadow-xs">
+            🌿 Lesson 02 (Nov 28 AM) • Present Continuous
+          </a>
+          <a href="./lesson-01.html" class="px-3 py-1 rounded-full bg-white hover:bg-autumn-100 text-slatewarm-900 border border-[#dfd0b5] font-semibold transition shadow-xs">
+            📘 Lesson 01 (Nov 15) • Present Perfect
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7 relative z-10">
+
+    <!-- HERO BANNER -->
+    <section class="sanctuary-card rounded-3xl p-6 sm:p-9 relative overflow-hidden">
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+        <div class="lg:col-span-8 space-y-3.5">
+          <div id="hero-meta-pill" class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-sage-100/90 border border-sage-200 text-sage-800 text-xs font-medium"></div>
+          <h1 id="hero-heading" class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-slatewarm-900 leading-[1.16]"></h1>
+          <p id="hero-intro" class="text-stone-600 text-sm sm:text-base leading-relaxed max-w-3xl"></p>
+        </div>
+
+        <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+          <div onclick="switchTab('transcript')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-duration">Full Dialogue Log</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Full Transcript</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Every turn tidied with inline vocab & timestamps</p>
+          </div>
+          <div onclick="switchTab('vocab')" class="cursor-pointer p-4 rounded-2xl bg-sage-50/95 border border-sage-200 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700" id="stat-vocab-count">52 Items</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Vocabulary & Idioms</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">B2–C2 words, UK audio & Italian equivalents</p>
+          </div>
+          <div onclick="switchTab('fixes')" class="cursor-pointer p-4 rounded-2xl bg-autumn-50/95 border border-autumn-200 hover:border-autumn-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-autumn-700" id="stat-fixes-count">12 Fixes</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Note-Taker Fixes</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Sorted speech-to-text errors & 6 phrasing polishes</p>
+          </div>
+          <div onclick="switchTab('places')" class="cursor-pointer p-4 rounded-2xl bg-parchment-50/95 border border-parchment-300 hover:border-sage-400 transition shadow-sm">
+            <div class="text-[11px] font-mono font-semibold uppercase text-sage-700">Masterclass</div>
+            <div class="font-serif font-bold text-slatewarm-900 text-lg mt-0.5">Topics & Practice</div>
+            <p class="text-[11px] text-stone-600 mt-0.5">Stage breakdowns, flashcards & quiz</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-TAB NAVIGATION BAR -->
+    <nav class="sanctuary-card rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2 no-print">
+      <div class="flex flex-wrap items-center gap-1.5 w-full sm:w-auto">
+        <button onclick="switchTab('transcript')" id="tab-btn-transcript" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm">
+          <i data-lucide="message-square-quote" class="w-4 h-4"></i>
+          <span>1. Lesson Transcript & Inline Vocab</span>
+        </button>
+        <button onclick="switchTab('vocab')" id="tab-btn-vocab" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="book-marked" class="w-4 h-4 text-autumn-600"></i>
+          <span>2. Vocabulary Dictionary</span>
+        </button>
+        <button onclick="switchTab('fixes')" id="tab-btn-fixes" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="sparkles" class="w-4 h-4 text-sage-600"></i>
+          <span>3. Note-Taker Fixes & Natural Strengths</span>
+        </button>
+        <button onclick="switchTab('places')" id="tab-btn-places" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="landmark" class="w-4 h-4 text-autumn-600"></i>
+          <span>4. Masterclass Topics & Strategy</span>
+        </button>
+        <button onclick="switchTab('practice')" id="tab-btn-practice" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="coffee" class="w-4 h-4 text-sage-600"></i>
+          <span>5. Peaceful Practice</span>
+        </button>
+        <button onclick="switchTab('grammar')" id="tab-btn-grammar" class="tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100">
+          <i data-lucide="book-open-check" class="w-4 h-4 text-autumn-600"></i>
+          <span>6. If Clauses &amp; 5 Practice Games</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- TAB 1: FULL LESSON TRANSCRIPT -->
+    <section id="tab-panel-transcript" class="tab-panel space-y-6">
+
+      <!-- COMPLETE STUDENT LESSON 03 WHITEBOARD NOTES (VISIBLE IMMEDIATELY) -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6 border-t-4 border-t-sage-700">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#e6decb] pb-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">📘 Lesson 03 Student Handout • Whiteboard Notes</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">
+              If Clauses (Conditionals 0, 1, 2 &amp; 3): Complete Class Notes &amp; Rules
+            </h2>
+            <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+              Everything from today's session in one tidy engineering reference — the 4-level probability map, why <em>if</em> and <em>will</em> repel, answering your Type 0 vs. Type 1 question, and the V1/V2/V3 verb table.
+            </p>
+          </div>
+          <button onclick="document.getElementById('whiteboard-notes-body').classList.toggle('hidden'); this.textContent = document.getElementById('whiteboard-notes-body').classList.contains('hidden') ? '📖 Show Class Notes' : '🔼 Hide Class Notes';" class="px-3.5 py-2 rounded-xl bg-parchment-100 hover:bg-autumn-100 border border-[#dfd0b5] text-xs font-semibold text-slatewarm-900 transition shrink-0">
+            🔼 Hide Class Notes
+          </button>
+        </div>
+
+        <div id="whiteboard-notes-body" class="space-y-5">
+          <!-- Master 4-Row Map -->
+          <div class="overflow-x-auto rounded-2xl border border-[#dfd0b5] bg-white/90">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead class="bg-sage-100/90 text-sage-900 font-mono text-[11px] uppercase">
+                <tr>
+                  <th class="p-3">Type</th>
+                  <th class="p-3">Probability &amp; Meaning</th>
+                  <th class="p-3">IF Half (Condition)</th>
+                  <th class="p-3">Result Half</th>
+                  <th class="p-3">Our Lesson Example</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#e6decb] text-stone-800">
+                <tr>
+                  <td class="p-3 font-bold text-sage-800">Type 0</td>
+                  <td class="p-3"><strong>100% True</strong> (physics &amp; laws)</td>
+                  <td class="p-3 font-mono text-xs">If / When + Present Simple</td>
+                  <td class="p-3 font-mono text-xs">Present Simple <em>(no will!)</em></td>
+                  <td class="p-3"><em>"If you <strong>increase</strong> the load, the steel <strong>bends</strong>."</em></td>
+                </tr>
+                <tr class="bg-parchment-50/60">
+                  <td class="p-3 font-bold text-autumn-700">Type 1</td>
+                  <td class="p-3"><strong>50/50 Real Future</strong></td>
+                  <td class="p-3 font-mono text-xs">If + Present Simple</td>
+                  <td class="p-3 font-mono text-xs">will / won't + base verb (V1)</td>
+                  <td class="p-3"><em>"If the weather <strong>is</strong> nice tomorrow, I <strong>will go</strong> cycling."</em></td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-sage-800">Type 2</td>
+                  <td class="p-3"><strong>~5% Imaginary</strong> (now / dream)</td>
+                  <td class="p-3 font-mono text-xs">If + Past Simple (V2)</td>
+                  <td class="p-3 font-mono text-xs">would / wouldn't + base (V1)</td>
+                  <td class="p-3"><em>"If I <strong>won</strong> €56M, I <strong>would buy</strong> a roller coaster!"</em></td>
+                </tr>
+                <tr class="bg-parchment-50/60">
+                  <td class="p-3 font-bold text-autumn-700">Type 3</td>
+                  <td class="p-3"><strong>0% Past History</strong> (finished)</td>
+                  <td class="p-3 font-mono text-xs">If + had / hadn't + V3</td>
+                  <td class="p-3 font-mono text-xs">would / wouldn't have + V3</td>
+                  <td class="p-3"><em>"If I <strong>hadn't gone</strong> to Paris, the ride <strong>wouldn't have passed</strong>."</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 4 Key Rules Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs sm:text-sm">
+
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">1. Golden Rule: <em>If</em> &amp; <em>Will</em> Repel Each Other!</h3>
+              <p class="text-stone-600">Never put <strong>will</strong> or <strong>would</strong> inside the <em>if</em>-part — keep the future helper in the result half only:</p>
+              <p class="text-sage-800 font-medium">✅ <em>"If it <strong>rains</strong> tomorrow, I <strong>will stay</strong> at home."</em></p>
+              <p class="text-autumn-800">❌ <s>"If it will rain tomorrow, I will stay at home."</s></p>
+              <p class="text-stone-600 pt-1"><strong>3rd-Person Singular Reminder (<em>he / she / it / Inter / the ride</em>):</strong><br>
+              ✅ <em>"If Inter <strong>wins</strong>..."</em> • ✅ <em>"If the ride <strong>doesn't pass</strong>..."</em> <span class="text-autumn-800">(❌ <s>don't pass</s>)</span></p>
+            </div>
+
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-600">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">2. Your Question Answered: Pure Type 0 vs. Type 1</h3>
+              <p class="text-stone-600">At <code>44:08</code> you asked if Type 0 and Type 1 use the same verbs. Here is the exact boundary:</p>
+              <p class="text-sage-800">• <strong>Pure Type 0 (General Law — Always True):</strong> <em>Present + Present</em> (no <em>will</em>)<br>
+              <em>"When you <strong>decrease</strong> cylinder pressure, acceleration <strong>goes</strong> down."</em></p>
+              <p class="text-autumn-800">• <strong>Type 1 (One Specific Future Test — 50/50):</strong> <em>Present + will</em><br>
+              <em>"If I <strong>bend</strong> <u>this</u> pen too far right now, it <strong>will break</strong>."</em></p>
+            </div>
+
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-600">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">3. Type 2 Clean Rule: Past Simple = Imaginary Now!</h3>
+              <p class="text-stone-600">When imagining right now or a dream future, use <strong>Past Simple (V2)</strong> directly (no <em>have/had</em>), and use <strong>were</strong> for advice:</p>
+              <p class="text-sage-800">✅ <em>"If I <strong>lived</strong> in England right now, I <strong>would choose</strong> Oxford over London."</em></p>
+              <p class="text-sage-800">✅ <em>"If I <strong>were</strong> you, I <strong>would eat</strong> at an Italian restaurant."</em> <span class="text-autumn-800">(❌ <s>If I am you</s>)</span></p>
+              <p class="text-sage-800">✅ <em>"If I <strong>didn't have</strong> work on Monday, I <strong>would go</strong> to Milan."</em></p>
+            </div>
+
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">4. <em>If</em> vs. <em>When</em> &amp; <em>Unless</em></h3>
+              <p class="text-stone-700">• <strong>WHEN</strong> = 100% certain: <em>"<strong>When</strong> I finish work on Monday, I <strong>will go</strong> to the gym."</em></p>
+              <p class="text-stone-700">• <strong>IF</strong> = 50/50 uncertain: <em>"<strong>If</strong> the ride passes Tuesday's test, we <strong>will celebrate</strong>."</em></p>
+              <p class="text-stone-700">• <strong>UNLESS</strong> = <em>if ... not</em> (use a positive verb!): <em>"<strong>Unless</strong> we finish the report, we can't certify the ride."</em></p>
+            </div>
+
+          </div>
+
+          <!-- Completed Whiteboard Exercises 1-8 (Clean Final Key) -->
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5">
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">✍️ Today's 8 Whiteboard Sentences — Clean Reference Key</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs text-stone-700">
+              <div>1. If you <strong>increase</strong> the load, the steel <strong>bends</strong>. <em>(Pure Type 0 physics law)</em></div>
+              <div>2. If the weather <strong>is</strong> nice tomorrow, I <strong>will go</strong> cycling. <em>(Type 1 — 50/50 future)</em></div>
+              <div>3. If the ride <strong>doesn't pass</strong> the test, the park <strong>won't open</strong> it. <em>(Type 1 negative — 3rd person)</em></div>
+              <div>4. <strong>When</strong> I finish work on Monday, I <strong>will go</strong> to the gym. <em>(100% certain → When + will)</em></div>
+              <div>5. If I <strong>lived</strong> in England, I <strong>would choose</strong> Oxford over London. <em>(Type 2 — imaginary now)</em></div>
+              <div>6. If I <strong>were</strong> you, I <strong>would eat</strong> at an Italian restaurant! <em>(Type 2 advice — If I were you)</em></div>
+              <div>7. If I <strong>didn't have</strong> work on Monday, I <strong>would go</strong> to Milan. <em>(Type 2 negative — imaginary Monday)</em></div>
+              <div>8. If I <strong>hadn't changed</strong> the pressure last week, the ride <strong>wouldn't have passed</strong> inspection. <em>(Type 3 past)</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sanctuary-card rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-4">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-sage-700 font-semibold">Interactive Conversation Transcript</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-0.5">
+              Our Speaking Workshop — With Vocabulary Explained Right In Context
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <input id="transcript-search" type="text" oninput="filterTranscript()" placeholder="Search transcript or time..." class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 focus:outline-none w-48" />
+            <select id="speaker-filter" onchange="filterTranscript()" class="px-3 py-1.5 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">Both Speakers</option>
+              <option value="Mattia" id="opt-student-speaker">Mattia's Turns Only</option>
+              <option value="Louie">Louie Only</option>
+            </select>
+            <button onclick="toggleVocabHighlights()" id="btn-toggle-highlights" class="px-3 py-1.5 rounded-xl bg-autumn-100 text-autumn-800 border border-autumn-300 text-xs font-semibold">
+              <span>Vocab Highlights: On</span>
+            </button>
+            <button onclick="toggleAsrBadges()" id="btn-toggle-asr" class="px-3 py-1.5 rounded-xl bg-sage-100 text-sage-800 border border-sage-300 text-xs font-semibold">
+              <span>Note-Taker Fixes: Visible</span>
+            </button>
+            <button onclick="toggleItalianTranslations()" id="btn-toggle-it" class="px-3 py-1.5 rounded-xl bg-autumn-100 text-autumn-800 border border-autumn-300 text-xs font-semibold">
+              <span>🇮🇹 Italian: On</span>
+            </button>
+          </div>
+        </div>
+        <div id="chapter-pills-bar" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 space-y-4" id="transcript-stream-container"></div>
+        <aside class="lg:col-span-4 lg:sticky lg:top-20 space-y-4">
+          <div class="sanctuary-card rounded-3xl p-5 sm:p-6 border-t-4 border-t-autumn-500 space-y-4 shadow-sm" id="vocab-inspector-card">
+            <div class="flex items-center justify-between gap-2 border-b border-[#e6decb] pb-3">
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold flex items-center gap-1.5">
+                <i data-lucide="sparkle" class="w-3.5 h-3.5"></i>
+                Vocabulary Spotlight
+              </span>
+              <span id="insp-time" class="px-2.5 py-0.5 rounded-full bg-parchment-100 border border-parchment-300 font-mono text-xs text-stone-700">🕒 00:00</span>
+            </div>
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 id="insp-word" class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Select a word</h3>
+                <button id="insp-audio-btn" onclick="speakWord('Welcome')" class="p-2.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-sage-800 transition shrink-0">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 mt-1.5">
+                <span id="insp-ipa" class="text-xs font-mono text-stone-500"></span>
+                <span id="insp-pos" class="px-2 py-0.5 text-[11px] rounded-md bg-parchment-100 text-stone-700 font-medium"></span>
+                <span id="insp-level" class="px-2 py-0.5 text-[11px] rounded-md bg-autumn-100 text-autumn-800 font-mono font-semibold"></span>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-parchment-50 border border-parchment-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-stone-500">Meaning & Nuance</div>
+              <p id="insp-def" class="text-xs sm:text-sm text-slatewarm-800 leading-relaxed"></p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-sage-50/80 border border-sage-200 space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-sage-700">How It Was Used in Our Lesson</div>
+              <p id="insp-quote" class="text-xs italic text-stone-700 leading-relaxed"></p>
+            </div>
+            <div class="flex items-center justify-between pt-1 text-xs border-t border-[#e6decb]">
+              <span class="text-stone-500" id="insp-l1-label">🇪🇸 Conexión en español:</span>
+              <span id="insp-l1" class="font-semibold text-sage-800"></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: VOCABULARY DICTIONARY -->
+    <section id="tab-panel-vocab" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#e6decb] pb-5">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">Timestamped Lexicon</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">Vocabulary, Idioms & Expressions</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="vocab-search" type="text" oninput="renderVocabGrid()" placeholder="Search word, meaning, time..." class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs text-stone-800 w-52" />
+            <select id="vocab-level-filter" onchange="renderVocabGrid()" class="px-3 py-2 rounded-xl bg-white border border-[#dfd0b5] text-xs font-medium text-stone-700">
+              <option value="all">All Levels (B2–C2)</option>
+              <option value="C2">C2 Mastery</option>
+              <option value="C1">C1 Advanced</option>
+              <option value="B2">B2 Upper-Intermediate</option>
+            </select>
+          </div>
+        </div>
+        <div id="vocab-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: NOTE-TAKER FIXES & GENTLE NOTES -->
+    <section id="tab-panel-fixes" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Your Natural Strengths & Gentle Phrasing Polishes</h2>
+        <div class="p-5 rounded-2xl bg-sage-50/90 border border-sage-200 space-y-3">
+          <div class="font-serif font-bold text-xl text-sage-800">Expressions You Used Naturally & Accurately Today</div>
+          <div id="student-strengths-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="gentle-polishes-grid"></div>
+      </div>
+
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">How We Sorted Out the Automated Note-Taker's Spelling Mistakes</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="asr-fixes-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: MASTERCLASS TOPICS -->
+    <section id="tab-panel-places" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900">Masterclass Frameworks & Strategic Breakdowns</h2>
+        <div id="cultural-places-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: PEACEFUL PRACTICE -->
+    <section id="tab-panel-practice" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5 flex flex-col justify-between">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Gentle Vocabulary Flashcards</h3>
+            <span id="fc-counter" class="text-xs font-mono text-stone-500">Card 1</span>
+          </div>
+          <div onclick="flipFlashcard()" class="cursor-pointer sanctuary-subcard rounded-2xl p-7 min-h-[240px] flex flex-col items-center justify-center text-center space-y-3 border-2 border-[#dfd0b5] hover:border-autumn-400 transition select-none">
+            <span id="fc-badge" class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-mono"></span>
+            <h4 id="fc-front-title" class="font-serif text-3xl font-bold text-slatewarm-900"></h4>
+            <p id="fc-sub" class="text-xs sm:text-sm text-stone-600 max-w-md leading-relaxed"></p>
+            <div id="fc-back-details" class="hidden space-y-2 pt-2 border-t border-parchment-200 w-full">
+              <p id="fc-quote" class="text-xs italic text-sage-800"></p>
+              <p id="fc-l1" class="text-xs font-semibold text-autumn-700"></p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-2">
+            <button onclick="prevFlashcard()" class="px-4 py-2 rounded-xl bg-parchment-100 hover:bg-parchment-200 text-xs font-semibold text-stone-700 transition">← Previous</button>
+            <button onclick="speakCurrentFlashcard()" class="px-4 py-2 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">🔊 Listen (UK)</button>
+            <button onclick="nextFlashcard()" class="px-4 py-2 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs font-semibold text-white transition">Next →</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Match the Concept to Our Lesson</h3>
+            <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">0 Completed</span>
+          </div>
+          <div id="quiz-container" class="space-y-4 max-h-[420px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+
+      <!-- 3 Recommended Next Steps & Speaking Prompts for Mattia -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+        <div class="flex items-center gap-2 text-autumn-800 font-serif font-bold text-2xl">
+          <i data-lucide="compass" class="w-5 h-5 text-autumn-600"></i>
+          <span>What To Do Before Lesson 04 (Next Topic: The Future &amp; Full Tense Mastery!)</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Step 01 • 4 Personal Conditionals (5 Mins)</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Write 1 Sentence Per Type (0, 1, 2, 3)</h4>
+            <p class="text-stone-600 leading-relaxed">
+              In the Preply Homework box at the bottom of <strong>Tab 6</strong>, write 4 sentences about your life: <strong>Type 0</strong> (a roller-coaster physics rule), <strong>Type 1</strong> (this week at work), <strong>Type 2</strong> (dream park or €56M), and <strong>Type 3</strong> (last week in Paris or Inter Milan).
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-autumn-500">
+            <span class="text-[11px] font-mono uppercase text-autumn-700 font-semibold">Step 02 • Master the V1 / V2 / V3 Table</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">No More "Would Bought" or "Speaked"!</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Click the 🔊 buttons on the <strong>10 Irregular Conditional Verbs</strong> in Tab 6 (<em>buy/bought/bought, speak/spoke/spoken, break/broke/broken, become/became/become</em>) so V1 after <em>will/would</em> and V3 after <em>had / would have</em> become automatic.
+            </p>
+          </div>
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2 border-l-4 border-l-sage-500">
+            <span class="text-[11px] font-mono uppercase text-sage-700 font-semibold">Step 03 • Cumulative Boss Challenge</span>
+            <h4 class="font-serif font-bold text-lg text-slatewarm-900">Combine Lessons 01 + 02 + 03</h4>
+            <p class="text-stone-600 leading-relaxed">
+              Complete <strong>Activity 5 (Boss-Level &amp; Cumulative Mix)</strong> in Tab 6 — testing <em>Present Perfect</em>, <em>Present Continuous</em>, <em>Unless / In Case</em>, and <em>Mixed Conditionals</em> ahead of our next module on <strong>The Future</strong>!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: IF CLAUSES GRAMMAR, V1/V2/V3 VERBS & 5 INTERACTIVE GAMES -->
+    <section id="tab-panel-grammar" class="tab-panel hidden space-y-6">
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="border-b border-[#e6decb] pb-4">
+          <span class="text-xs font-mono uppercase tracking-widest text-autumn-700 font-semibold">Lesson 03 Grammar Reference &amp; Practice Lab • Conditionals</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slatewarm-900 mt-1">
+            If Clauses (Types 0, 1, 2 &amp; 3) + Irregular Verb Audio Table
+          </h2>
+          <p class="text-sm text-stone-600 mt-1">
+            Review the 4 conditional formulas, listen to the 10 key irregular verbs in UK English, and test yourself across all 5 interactive challenges below!
+          </p>
+        </div>
+
+        <!-- 4 Conditional Formula Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-t-4 border-t-sage-600">
+            <span class="px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-800 text-[11px] font-mono font-semibold">TYPE 0 • 100% FACT</span>
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">If + Present, Present</h3>
+            <p class="text-xs text-stone-600">Physics, pneumatic laws, and habits that happen 100% of the time. <em>If = When</em> here!</p>
+            <div class="text-xs text-slatewarm-800 bg-parchment-50 p-2.5 rounded-xl border border-[#e6decb] flex items-start justify-between gap-2">
+              <span>"If you <strong>sit</strong> in the last row, the train <strong>pulls</strong> you faster."</span>
+              <button onclick="speakText('If you sit in the last row, the train pulls you faster.')" class="text-sage-700 shrink-0">🔊</button>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-t-4 border-t-autumn-500">
+            <span class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-mono font-semibold">TYPE 1 • 50/50 FUTURE</span>
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">If + Present, WILL + V1</h3>
+            <p class="text-xs text-stone-600">Real future possibility. Never put <em>will</em> inside the <em>if</em>-part! Watch 3rd-person <em>-s / doesn't</em>.</p>
+            <div class="text-xs text-slatewarm-800 bg-parchment-50 p-2.5 rounded-xl border border-[#e6decb] flex items-start justify-between gap-2">
+              <span>"If the ride <strong>doesn't pass</strong>, the park <strong>won't open</strong> it."</span>
+              <button onclick="speakText('If the ride does not pass, the park will not open it.')" class="text-sage-700 shrink-0">🔊</button>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-t-4 border-t-sage-700">
+            <span class="px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-800 text-[11px] font-mono font-semibold">TYPE 2 • IMAGINARY</span>
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">If + Past (V2), WOULD + V1</h3>
+            <p class="text-xs text-stone-600">Imaginary now or dream future. Past Simple = imaginary distance! Use <em>If I were you</em>.</p>
+            <div class="text-xs text-slatewarm-800 bg-parchment-50 p-2.5 rounded-xl border border-[#e6decb] flex items-start justify-between gap-2">
+              <span>"If I <strong>were</strong> you, I <strong>would buy</strong> a roller coaster!"</span>
+              <button onclick="speakText('If I were you, I would buy a roller coaster!')" class="text-sage-700 shrink-0">🔊</button>
+            </div>
+          </div>
+
+          <div class="sanctuary-subcard rounded-2xl p-5 space-y-2.5 border-t-4 border-t-slatewarm-700">
+            <span class="px-2.5 py-0.5 rounded-full bg-stone-200 text-stone-800 text-[11px] font-mono font-semibold">TYPE 3 • PAST HISTORY</span>
+            <h3 class="font-serif text-lg font-bold text-slatewarm-900">If + had + V3, WOULD HAVE + V3</h3>
+            <p class="text-xs text-stone-600">Rewriting finished past history (Paris test, WWII, Japan katsu curry).</p>
+            <div class="text-xs text-slatewarm-800 bg-parchment-50 p-2.5 rounded-xl border border-[#e6decb] flex items-start justify-between gap-2">
+              <span>"If I <strong>had moved</strong> to Japan, I <strong>would have eaten</strong> katsu curry."</span>
+              <button onclick="speakText('If I had moved to Japan, I would have eaten katsu curry.')" class="text-sage-700 shrink-0">🔊</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- V1 / V2 / V3 Conditional Verb Table -->
+        <div class="sanctuary-subcard rounded-2xl p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-wider text-autumn-700 font-semibold">Essential Verb Columns for Conditionals</span>
+              <h3 class="font-serif text-xl font-bold text-slatewarm-900">10 Irregular Verbs from Today (Click 🔊 to Hear All 3 Forms)</h3>
+            </div>
+            <span class="text-xs text-stone-600"><strong>Rule:</strong> <em>will / would / didn't</em> + <strong>V1</strong> • Type 2 <em>if</em> + <strong>V2</strong> • Type 3 <em>had / would have</em> + <strong>V3</strong></span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+            <button onclick="speakText('buy, bought, bought')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">buy → bought → bought 🔊</div>
+              <div class="text-stone-500">🇮🇹 comprare (would buy!)</div>
+            </button>
+            <button onclick="speakText('break, broke, broken')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">break → broke → broken 🔊</div>
+              <div class="text-stone-500">🇮🇹 rompere (will break!)</div>
+            </button>
+            <button onclick="speakText('speak, spoke, spoken')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">speak → spoke → spoken 🔊</div>
+              <div class="text-stone-500">🇮🇹 parlare (would have spoken!)</div>
+            </button>
+            <button onclick="speakText('become, became, become')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">become → became → become 🔊</div>
+              <div class="text-stone-500">🇮🇹 diventare (have become!)</div>
+            </button>
+            <button onclick="speakText('give, gave, given')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">give → gave → given 🔊</div>
+              <div class="text-stone-500">🇮🇹 dare (hadn't given birth!)</div>
+            </button>
+            <button onclick="speakText('choose, chose, chosen')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">choose → chose → chosen 🔊</div>
+              <div class="text-stone-500">🇮🇹 scegliere (would choose)</div>
+            </button>
+            <button onclick="speakText('eat, ate, eaten')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">eat → ate → eaten 🔊</div>
+              <div class="text-stone-500">🇮🇹 mangiare (would have eaten)</div>
+            </button>
+            <button onclick="speakText('win, won, won')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">win → won → won 🔊</div>
+              <div class="text-stone-500">🇮🇹 vincere (if I won €56M)</div>
+            </button>
+            <button onclick="speakText('go, went, gone')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">go → went → gone / been 🔊</div>
+              <div class="text-stone-500">🇮🇹 andare (hadn't gone)</div>
+            </button>
+            <button onclick="speakText('know, knew, known')" class="p-2.5 rounded-xl bg-parchment-50 hover:bg-sage-50 border border-[#dfd0b5] text-left transition">
+              <div class="font-bold text-slatewarm-900">know → knew → known 🔊</div>
+              <div class="text-stone-500">🇮🇹 sapere (if I knew)</div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 INTERACTIVE CONDITIONAL GAMES & BOSS CHALLENGE -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- GAME 1: SENTENCE BUILDER -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Activity 1 • Word Order</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">If-Clause Sentence Builder</h3>
+            </div>
+            <span id="sb-progress" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">1 / 6</span>
+          </div>
+          <p id="sb-hint" class="text-xs sm:text-sm text-stone-600 italic"></p>
+          <div id="sb-answer-zone" class="min-h-[56px] p-3 rounded-2xl bg-parchment-50 border-2 border-dashed border-[#d8cbb0] flex flex-wrap gap-2 items-center"></div>
+          <div id="sb-bank-zone" class="flex flex-wrap gap-2 pt-1"></div>
+          <div id="sb-feedback" class="hidden text-xs sm:text-sm rounded-xl p-3"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+            <div class="flex gap-2">
+              <button onclick="sbReset()" class="px-3 py-1.5 rounded-xl bg-parchment-100 hover:bg-parchment-200 text-xs font-semibold text-stone-700 transition">↺ Reset</button>
+              <button onclick="sbCheck()" class="px-4 py-1.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs font-semibold text-white transition">✓ Check</button>
+              <button onclick="sbSpeak()" class="px-3 py-1.5 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">🔊 Listen</button>
+            </div>
+            <button onclick="sbNext()" class="px-3 py-1.5 rounded-xl bg-autumn-100 hover:bg-autumn-200 text-xs font-semibold text-autumn-800 transition">Next →</button>
+          </div>
+        </div>
+
+        <!-- GAME 2: TYPE 0, 1, 2 OR 3 PRECISION DRILL -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold">Activity 2 • Core Drill</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Type 0, 1, 2 or 3 Precision Check</h3>
+            </div>
+            <span id="ppd-score" class="px-3 py-1 rounded-full bg-autumn-100 text-autumn-800 text-xs font-mono font-semibold">0 / 10</span>
+          </div>
+          <div id="ppd-container" class="space-y-3 max-h-[380px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- GAME 3: SPOT & FIX TODAY'S REAL TRAPS -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold">Activity 3 • Lesson 03 Trap Buster</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Fix the Mistake from Today's Class</h3>
+            </div>
+            <span id="trap-score" class="px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-mono font-semibold">0 / 8</span>
+          </div>
+          <div id="trap-container" class="space-y-3 max-h-[380px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- GAME 4: VOCABULARY EN-IT MATCH-UP -->
+        <div class="lg:col-span-6 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Activity 4 • Memory Match</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Engineering &amp; Conditional EN ↔ IT Match</h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="ipm-moves" class="px-3 py-1 rounded-full bg-parchment-100 text-stone-700 text-xs font-mono font-semibold">Moves: 0</span>
+              <button onclick="initIrregularMatch()" class="px-3 py-1 rounded-xl bg-sage-100 hover:bg-sage-200 text-xs font-semibold text-sage-800 transition">↻ Restart</button>
+            </div>
+          </div>
+          <p class="text-xs text-stone-600">Match each English term (sage) with its Italian equivalent (amber).</p>
+          <div id="ipm-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+          <p id="ipm-status" class="text-xs font-semibold text-sage-800"></p>
+        </div>
+
+        <!-- GAME 5: BOSS-LEVEL & CUMULATIVE CHALLENGE (LESSONS 01 + 02 + 03!) -->
+        <div class="lg:col-span-12 sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4 border-t-4 border-t-autumn-600">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-mono uppercase tracking-widest text-autumn-700 font-semibold">Activity 5 • Extra Engineer Challenge (Lessons 01 + 02 + 03 Combined!)</span>
+              <h3 class="font-serif text-2xl font-bold text-slatewarm-900">🔥 Boss Level: Unless, In Case, Had Had, Mixed Conditionals &amp; Tense Review</h3>
+              <p class="text-xs text-stone-600 mt-0.5">Read the time clues carefully — no hints in brackets! Combines Present Perfect, Present Continuous, and advanced If-Clauses.</p>
+            </div>
+            <span id="boss-score" class="px-3.5 py-1.5 rounded-full bg-autumn-100 text-autumn-900 text-xs font-mono font-bold">0 / 10</span>
+          </div>
+          <div id="boss-container" class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1"></div>
+        </div>
+
+      </div>
+
+      <!-- SEND RESULTS TO LOUIE VIA PREPLY -->
+      <div class="sanctuary-card rounded-3xl p-6 sm:p-8 space-y-4 border-t-4 border-t-sage-600">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-widest text-sage-700 font-semibold">Homework Submission</span>
+            <h3 class="font-serif text-2xl font-bold text-slatewarm-900">Send Your Lesson 03 Results &amp; 4 If-Sentences to Louie via Preply</h3>
+            <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+              Write 1 sentence each for Type 0, Type 1, Type 2, and Type 3 below, then click to copy your report and paste (<kbd class="px-1.5 py-0.5 rounded bg-parchment-100 border border-[#dfd0b5] text-[10px]">Ctrl+V</kbd>) in Preply!
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 shrink-0">
+            <button onclick="copyAndOpenPreply()" class="px-4 py-2.5 rounded-xl bg-sage-700 hover:bg-sage-800 text-xs sm:text-sm font-semibold text-white shadow-sm transition flex items-center gap-2">
+              <span>📋 Copy Report &amp; Open Preply</span>
+            </button>
+            <button onclick="downloadPreplyReport()" class="px-3 py-2.5 rounded-xl bg-parchment-100 hover:bg-parchment-200 border border-[#dfd0b5] text-xs font-semibold text-stone-800 transition">
+              ⬇️ Download .txt
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div class="lg:col-span-5 space-y-2">
+            <label for="preply-student-note" class="block text-xs font-semibold text-stone-700">Your 4 Homework Sentences (Type 0, Type 1, Type 2, Type 3):</label>
+            <textarea id="preply-student-note" rows="5" oninput="refreshPreplyPreview()" placeholder="Ciao Louie!&#10;Type 0: If the pressure decreases, ...&#10;Type 1: If it is sunny this weekend, I will ...&#10;Type 2: If I won €56M, I would ...&#10;Type 3: If I hadn't ..., I wouldn't have ..." class="w-full rounded-xl bg-white border border-[#dfd0b5] p-3 text-xs text-stone-800 focus:outline-none"></textarea>
+          </div>
+          <div class="lg:col-span-7 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-stone-700">Preply Report Preview:</span>
+              <span id="preply-toast" class="text-xs font-semibold text-sage-800"></span>
+            </div>
+            <textarea id="preply-report-preview" rows="6" readonly class="w-full rounded-xl bg-parchment-50 border border-[#e6decb] p-3 font-mono text-[11px] text-stone-700 focus:outline-none"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script>
+
+    const LESSON_CONFIG = {
+      "studentName": "Mattia",
+      "lessonNumber": "Lesson 03",
+      "lessonDate": "November 28, 2026 (17:30)",
+      "lessonSubtitle": "If Clauses (Types 0, 1, 2, 3), Irregular Verbs & Coaster Physics • 65 Min • 20 Key Vocab Items",
+      "l1FlagAndLabel": "🇮🇹 In italiano:",
+      "heroHeadingHtml": "Bravo, Mattia — Lesson 03: <span class=\"text-autumn-700 italic font-semibold\">If Clauses (0, 1, 2 &amp; 3) &amp; Coaster Physics</span>",
+      "heroIntroText": "Welcome to your Lesson 03 Sanctuary! Explore your complete 4-Conditional reference handout, our full 65-minute interactive transcript (from EuroMillions and katsu curry to Gardaland's Raptor back-row physics and pneumatic cylinder calibration), V1/V2/V3 audio verbs, and 5 interactive challenges in Tab 6.",
+      "defaultSpotlightKey": "pneumatic"
+};
+
+    const VOCAB_DB = {
+      "katsu-curry": {
+            "word": "katsu curry",
+            "ipa": "/ˈkæt.suː ˈkʌr.i/",
+            "pos": "noun",
+            "level": "B1",
+            "def": "A comforting Japanese dish of crispy breaded pork or chicken cutlet served with warm curry sauce, rice, carrots, and potatoes.",
+            "quote": "Mattia (30:37): \"If I had moved to Japan, I would have eaten katsu curry!\"",
+            "l1": "🇮🇹 curry giapponese con cotoletta panata",
+            "turnId": "turn-62",
+            "time": "01:08"
+      },
+      "bend": {
+            "word": "bend (flex)",
+            "ipa": "/bend/",
+            "pos": "verb (bend → bent → bent)",
+            "level": "B1",
+            "def": "To curve or flex under load or force without snapping or breaking into pieces.",
+            "quote": "Mattia (31:51): \"If you increase the load, the steel bends.\"",
+            "l1": "🇮🇹 piegarsi / flettersi",
+            "turnId": "turn-64",
+            "time": "31:51"
+      },
+      "load": {
+            "word": "load",
+            "ipa": "/ləʊd/",
+            "pos": "noun",
+            "level": "B2",
+            "def": "The weight, force, or mechanical stress applied to a structure or steel component.",
+            "quote": "Lewis (09:25): \"If you increase the load, the steel bends.\"",
+            "l1": "🇮🇹 carico (strutturale)",
+            "turnId": "turn-31",
+            "time": "09:25"
+      },
+      "reinvest": {
+            "word": "reinvest",
+            "ipa": "/ˌriː.ɪnˈvest/",
+            "pos": "verb",
+            "level": "B2",
+            "def": "To put money or profits back into investments so it grows for the future rather than spending it all.",
+            "quote": "Mattia (16:20): \"Part of the money I would save and reinvest for the future!\"",
+            "l1": "🇮🇹 reinvestire",
+            "turnId": "turn-42",
+            "time": "16:20"
+      },
+      "go-on-holiday": {
+            "word": "go on holiday",
+            "ipa": "/ɡəʊ ɒn ˈhɒl.ə.deɪ/",
+            "pos": "collocation",
+            "level": "B1",
+            "def": "British English phrase for taking a vacation trip (always use the preposition 'on', never 'go to holiday').",
+            "quote": "Mattia (19:54): \"If I were you, I would go on holiday — and buy a roller coaster!\"",
+            "l1": "🇮🇹 andare in vacanza",
+            "turnId": "turn-49",
+            "time": "19:54"
+      },
+      "economist": {
+            "word": "economist",
+            "ipa": "/ɪˈkɒn.ə.mɪst/",
+            "pos": "noun",
+            "level": "B1",
+            "def": "A specialist in economics, finance, and markets.",
+            "quote": "Mattia (18:37): \"If I didn't become an engineer, I would become an economist, maybe!\"",
+            "l1": "🇮🇹 economista",
+            "turnId": "turn-44",
+            "time": "18:37"
+      },
+      "hypothesis": {
+            "word": "hypothesis",
+            "ipa": "/haɪˈpɒθ.ə.sɪs/",
+            "pos": "noun",
+            "level": "B2",
+            "def": "An imagined or theoretical scenario ('what if...') used to explore consequences.",
+            "quote": "Mattia (21:59): \"Type 2 is used when an action is a hypothesis or imagination.\"",
+            "l1": "🇮🇹 ipotesi",
+            "turnId": "turn-51",
+            "time": "21:59"
+      },
+      "give-birth": {
+            "word": "give birth (be born)",
+            "ipa": "/ɡɪv bɜːθ/",
+            "pos": "verb phrase (give → gave → given)",
+            "level": "B1",
+            "def": "When a mother brings a baby into the world ('My mother gave birth to me' / 'I was born in Verona').",
+            "quote": "Mattia (26:23): \"If my mother hadn't given birth to me, I wouldn't have become an engineer!\"",
+            "l1": "🇮🇹 dare alla luce / partorire (be born = nascere)",
+            "turnId": "turn-57",
+            "time": "26:23"
+      },
+      "cuisine": {
+            "word": "cuisine",
+            "ipa": "/kwɪˈziːn/",
+            "pos": "noun",
+            "level": "B1",
+            "def": "A country or region's characteristic style of cooking (e.g., Italian cuisine, Spanish cuisine, Japanese cuisine).",
+            "quote": "Mattia (38:40): \"After Italian, my favorite cuisine is probably Spanish cuisine — paella.\"",
+            "l1": "🇮🇹 cucina (tradizione gastronomica)",
+            "turnId": "turn-74",
+            "time": "38:40"
+      },
+      "last-row": {
+            "word": "last row / front row",
+            "ipa": "/lɑːst rəʊ/",
+            "pos": "noun phrase",
+            "level": "B1",
+            "def": "The very back line of seats vs. the very front line of seats on a roller-coaster train.",
+            "quote": "Mattia (51:35): \"If you sit in the last row on Raptor, the adrenaline is much greater than in the front row!\"",
+            "l1": "🇮🇹 ultima fila / prima fila",
+            "turnId": "turn-89",
+            "time": "51:35"
+      },
+      "unlike": {
+            "word": "unlike",
+            "ipa": "/ʌnˈlaɪk/",
+            "pos": "preposition",
+            "level": "B2",
+            "def": "Different from; in contrast to ('Unlike America, Italy has a smaller theme-park tradition' — careful: 'dislike' is a verb meaning 'non piacere'!).",
+            "quote": "Mattia (55:45): \"Unlike America, Italy doesn't have as huge a thrill-park fan culture.\"",
+            "l1": "🇮🇹 a differenza di",
+            "turnId": "turn-93",
+            "time": "55:45"
+      },
+      "competition": {
+            "word": "competition",
+            "ipa": "/ˌkɒm.pəˈtɪʃ.ən/",
+            "pos": "noun",
+            "level": "B2",
+            "def": "Rivalry between companies in the same market trying to win contracts and build better products.",
+            "quote": "Mattia (57:12): \"There is a lot of competition in Europe — the best roller-coaster maker is B&M in Switzerland.\"",
+            "l1": "🇮🇹 concorrenza / competizione",
+            "turnId": "turn-95",
+            "time": "57:12"
+      },
+      "calibrate": {
+            "word": "calibrate / regulate",
+            "ipa": "/ˈkæl.ɪ.breɪt/",
+            "pos": "verb",
+            "level": "C1",
+            "def": "To test and fine-tune technical settings (such as air pressure) so a machine operates accurately within target limits.",
+            "quote": "Mattia (62:59): \"There is a pneumatic cylinder, so you have to regulate the pressure for the acceleration.\"",
+            "l1": "🇮🇹 calibrare / regolare",
+            "turnId": "turn-99",
+            "time": "60:10"
+      },
+      "tolerance": {
+            "word": "tolerance / design range",
+            "ipa": "/ˈtɒl.ər.əns/",
+            "pos": "noun",
+            "level": "C1",
+            "def": "The allowable safe engineering range of variation (e.g., keeping vehicle acceleration below the design limit).",
+            "quote": "Lewis (62:30): \"How often is a ride outside of tolerance when you test it?\"",
+            "l1": "🇮🇹 tolleranza / range di progetto",
+            "turnId": "turn-98",
+            "time": "62:30"
+      },
+      "pneumatic": {
+            "word": "pneumatic cylinder",
+            "ipa": "/njuːˈmæt.ɪk ˈsɪl.ɪn.dər/",
+            "pos": "noun phrase",
+            "level": "C1",
+            "def": "A mechanical actuator powered by compressed air (note the silent 'p' in English pronunciation: /njuːˈmæt.ɪk/!).",
+            "quote": "Mattia (62:59): \"This ride is special because it uses a pneumatic cylinder.\"",
+            "l1": "🇮🇹 cilindro pneumatico ('p' muta in inglese!)",
+            "turnId": "turn-99",
+            "time": "62:59"
+      },
+      "shut-down": {
+            "word": "shut down",
+            "ipa": "/ʃʌt daʊn/",
+            "pos": "phrasal verb",
+            "level": "B2",
+            "def": "To temporarily close or stop a ride, factory, or machine for maintenance or testing.",
+            "quote": "Lewis (64:15): \"How long does the park have to shut down the ride while you test it?\"",
+            "l1": "🇮🇹 chiudere / fermare (un impianto)",
+            "turnId": "turn-100",
+            "time": "64:15"
+      },
+      "new-installation": {
+            "word": "new installation",
+            "ipa": "/njuː ˌɪn.stəˈleɪ.ʃən/",
+            "pos": "noun phrase",
+            "level": "B2",
+            "def": "A brand-new ride or system being built and commissioned on site before opening to the public.",
+            "quote": "Mattia (64:29): \"It wasn't shut down — it's a brand-new installation! It will open in April after Easter.\"",
+            "l1": "🇮🇹 nuova installazione / nuovo impianto",
+            "turnId": "turn-101",
+            "time": "64:29"
+      },
+      "unless": {
+            "word": "unless",
+            "ipa": "/ənˈles/",
+            "pos": "conjunction",
+            "level": "B2",
+            "def": "Means 'if ... not'. Because 'not' is already inside 'unless', always use a positive verb right after it!",
+            "quote": "Whiteboard Note: \"Unless we finish the report, we can't certify the ride.\"",
+            "l1": "🇮🇹 a meno che non",
+            "turnId": "turn-79",
+            "time": "45:15"
+      },
+      "provided-that": {
+            "word": "provided that",
+            "ipa": "/prəˈvaɪ.dɪd ðæt/",
+            "pos": "conjunction",
+            "level": "C1",
+            "def": "Formal engineering connector meaning 'if and only on condition that' — ideal for technical inspection reports.",
+            "quote": "Whiteboard Note: \"The ride is safe provided that cylinder pressure stays low.\"",
+            "l1": "🇮🇹 purché / a condizione che",
+            "turnId": "turn-79",
+            "time": "45:15"
+      },
+      "depend-on": {
+            "word": "depend on",
+            "ipa": "/dɪˈpend ɒn/",
+            "pos": "phrasal verb",
+            "level": "B1",
+            "def": "To be determined by something (always use 'depend ON' in English, never 'depend from'!).",
+            "quote": "Mattia (15:11): \"It depends on how much I win!\"",
+            "l1": "🇮🇹 dipendere da (in inglese sempre ON!)",
+            "turnId": "turn-42",
+            "time": "15:11"
+      }
+};
+
+    const TRANSCRIPT_TURNS = [
+      {
+            "id": "turn-1",
+            "chapterId": "chap-1",
+            "chapterTitle": "Chapter I • Breakfast, Japanese Katsu Curry & Jeopardy Grammar Recap (00:19)",
+            "speaker": "Louie",
+            "time": "00:19",
+            "html": "Good to see you, Mattia! How are you doing today — and what did you do this morning?",
+            "it": "Che piacere vederti, Mattia! Come stai oggi — e cosa hai fatto stamattina?"
+      },
+      {
+            "id": "turn-2",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "00:42",
+            "html": "Good day! Nothing much — I <strong>slept</strong>, I <strong>had breakfast</strong>, and now I'm here for the <strong>lesson</strong>. <span class=\"asr-fix-pill\" title=\"Past morning actions use Past Simple ('slept', 'had breakfast' — no 'a'), and Italian 'lezione' = 'lesson'.\">✨ Past: \"slept / had breakfast / lesson\"</span> I had coffee with some biscuits and a yogurt.",
+            "it": "Buongiorno! Niente di particolare — ho dormito, ho fatto colazione e ora sono qui per la lezione. Ho preso caffè con dei biscotti e uno yogurt."
+      },
+      {
+            "id": "turn-3",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "01:08",
+            "html": "Very nice! For lunch today I had <span class=\"vocab-mark\" data-vkey=\"katsu-curry\" onclick=\"inspectVocab('katsu-curry')\">katsu curry</span> — a warm Japanese dish with crispy pork, potatoes, carrots, curry sauce, and rice. A married Japanese couple here in Hanoi run a tiny restaurant that only makes this one dish. I highly recommend it!",
+            "it": "Ottimo! Oggi a pranzo ho mangiato il katsu curry — un piatto caldo giapponese con maiale panato, patate, carote, salsa al curry e riso. Una coppia giapponese qui ad Hanoi ha un piccolo ristorante che prepara solo questo piatto. Te lo consiglio vivamente!"
+      },
+      {
+            "id": "turn-4",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "02:31",
+            "html": "Let's kick off with a quick Jeopardy quiz to recap Lesson 02! Categories: <em>Right Now</em>, <em>Future Plans for Christmas</em>, <em>Stative Verbs</em>, <em>Fix the Simple Mistake</em>, and <em>Fun France Trivia</em>. Which category and points would you like?",
+            "it": "Iniziamo con un rapido quiz in stile Jeopardy per ripassare la Lezione 02! Quale categoria e punteggio scegli?"
+      },
+      {
+            "id": "turn-5",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "03:30",
+            "html": "The second category — Christmas — and <strong>I'll play for</strong> 300, right in the middle!",
+            "it": "La seconda categoria — Natale — e gioco per 300 punti, proprio nel mezzo!"
+      },
+      {
+            "id": "turn-6",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "03:47",
+            "html": "Make this sentence negative: <em>\"We [not / go] to the office tomorrow — it's Saturday.\"</em>",
+            "it": "Rendi negativa questa frase: \"Domani non andiamo in ufficio — è sabato.\""
+      },
+      {
+            "id": "turn-7",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "03:55",
+            "html": "<em>\"We aren't going to the office tomorrow.\"</em>",
+            "it": "\"Domani non andiamo in ufficio.\""
+      },
+      {
+            "id": "turn-8",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "04:29",
+            "html": "Spot on! Next: <em>Stative Verbs</em> for 300 — choose the right one: <em>\"I know the answer\"</em> or <em>\"I'm knowing the answer\"</em>?",
+            "it": "Perfetto! Poi: Verbi di stato per 300 — quale forma è corretta: \"I know the answer\" o \"I'm knowing the answer\"?"
+      },
+      {
+            "id": "turn-9",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "05:10",
+            "html": "<em>\"I know the answer!\"</em> And next, <em>Right Now</em> for 500: <em>\"At the moment, I'm checking the numbers for a new ride.\"</em>",
+            "it": "\"I know the answer!\" E poi, \"Right Now\" per 500: \"Al momento sto controllando i numeri per una nuova attrazione.\""
+      },
+      {
+            "id": "turn-10",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "06:02",
+            "html": "Awesome! Now <em>Fun France Trivia</em> for 500: what famous river flows right through the middle of Paris — and for 500 in <em>Fix the Mistake</em>, what's wrong with <em>\"I am writting an email to the client right now\"</em>?",
+            "it": "Fantastico! Ora Curiosità sulla Francia per 500: quale fiume famoso attraversa Parigi — e per 500 in Correggi l'errore, cosa c'è di sbagliato in \"I am writting an email\"?"
+      },
+      {
+            "id": "turn-11",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "06:14",
+            "html": "The river is <strong>the Seine</strong> (in Italian, <em>la Senna</em>)! And in <em>\"writting\"</em> there is an extra <em>t</em> — the spelling is <strong>W-R-I-T-I-N-G</strong>.",
+            "it": "Il fiume è la Senna (the Seine)! E in \"writting\" c'è una \"t\" di troppo: si scrive W-R-I-T-I-N-G."
+      },
+      {
+            "id": "turn-30",
+            "chapterId": "chap-2",
+            "chapterTitle": "Chapter II • Type 0 (100% Physics) & Type 1 (50/50 Real Future) (07:45)",
+            "speaker": "Louie",
+            "time": "07:45",
+            "html": "Clean sweep on Jeopardy! Today we're mastering <strong>If Clauses (Conditionals)</strong>. Looking at our 4-level overview map, what do you already know about If Clauses?",
+            "it": "Percorso netto a Jeopardy! Oggi padroneggiamo le If Clauses (il periodo ipotetico). Guardando la mappa dei 4 tipi, cosa sai già?"
+      },
+      {
+            "id": "turn-31",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "08:29",
+            "html": "I know there are different forms with different verb tenses. In the first form, we pair Present Simple with the future — for example, <em>\"If it <strong>doesn't rain</strong></em> <span class=\"asr-fix-pill\" title=\"'Rain' is a verb, so negative Present Simple uses 'doesn't rain' (not 'isn't rain').\">✨ Verb: \"doesn't rain\"</span><em>, I will wash my car.\"</em> For the second and third forms, I need a recap!",
+            "it": "So che ci sono diverse forme con tempi verbali diversi. Nella prima usiamo il Present Simple con il futuro — ad esempio: \"Se non piove, laverò la macchina\". Sulla seconda e terza forma ho bisogno di un ripasso!"
+      },
+      {
+            "id": "turn-32",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "09:25",
+            "html": "Let's build them step by step! <strong>Type 0</strong> is 100% certain cause-and-effect in physics or engineering: <em>If + Present Simple, Present Simple</em> — for example, if you increase the <span class=\"vocab-mark\" data-vkey=\"load\" onclick=\"inspectVocab('load')\">load</span>, the steel bends. <strong>Type 1</strong> is a 50/50 real future possibility: <em>If + Present Simple, will + base verb</em>. Can you give me a 50/50 Type 1 sentence?",
+            "it": "Costruiamole passo dopo passo! Il Tipo 0 è causa-effetto certa al 100% in fisica o ingegneria (Present + Present). Il Tipo 1 è una possibilità futura reale al 50/50 (If + Present, will + verbo base). Mi fai un esempio di Tipo 1?"
+      },
+      {
+            "id": "turn-33",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "11:51",
+            "html": "<em>\"If Inter <strong>wins</strong></em> <span class=\"asr-fix-pill\" title=\"'Inter' is singular (it) -> 'If Inter wins'.\">✨ 3rd person: \"wins\"</span> <em>the Champions League, I will be happy!\"</em>",
+            "it": "\"Se l'Inter vince la Champions League, sarò felice!\""
+      },
+      {
+            "id": "turn-34",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "12:07",
+            "html": "Great one! And at work: <em>\"If the ride passes Tuesday's test, we will celebrate.\"</em> Did you celebrate in Paris when your ride passed?",
+            "it": "Bella! E al lavoro: \"Se la giostra supera il test di martedì, festeggeremo.\" Avete festeggiato a Parigi quando l'attrazione ha superato i test?"
+      },
+      {
+            "id": "turn-35",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "12:36",
+            "html": "Haha, no — passing is normal routine! It's only a problem when the opposite happens.",
+            "it": "Haha, no — passare il test è normale routine! È un problema solo nel caso opposto."
+      },
+      {
+            "id": "turn-36",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "12:40",
+            "html": "Haha, true engineer answer! And remember the Golden Rule: <strong>if</strong> and <strong>will</strong> repel each other — never put <em>will</em> inside the <em>if</em>-clause! Keep <em>if</em> in Present Simple and put <em>will</em> in the second half.",
+            "it": "Haha, vera risposta da ingegnere! E ricorda la Regola d'Oro: \"if\" e \"will\" si respingono — non mettere mai \"will\" nella frase con \"if\"!"
+      },
+      {
+            "id": "turn-40",
+            "chapterId": "chap-3",
+            "chapterTitle": "Chapter III • Type 2: €56M EuroMillions, Economist & Buying a Coaster (13:37)",
+            "speaker": "Louie",
+            "time": "13:37",
+            "html": "Now <strong>Type 2</strong> is for imagination and daydreaming about now or the future: <em>If + Past Simple (V2), would + base verb (V1)</em>. I just checked the EuroMillions jackpot — this week it's <strong>56 million euros</strong>! If you won 56 million euros, what would you do?",
+            "it": "Ora il Tipo 2 serve per l'immaginazione nel presente o futuro: If + Past Simple, would + verbo base. Ho appena controllato il jackpot dell'EuroMillions: questa settimana è di 56 milioni di euro! Se vincessi 56 milioni, cosa faresti?"
+      },
+      {
+            "id": "turn-42",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "16:20",
+            "html": "It <span class=\"vocab-mark\" data-vkey=\"depend-on\" onclick=\"inspectVocab('depend-on')\">depends on</span> how much I win — if I won 56 million euros, I <strong>would buy</strong> <span class=\"asr-fix-pill\" title=\"After 'would', always use the base verb V1 ('would buy', never 'would bought').\">✨ Base verb: \"would buy\"</span> a new house with a swimming pool and a new car, I would <span class=\"vocab-mark\" data-vkey=\"go-on-holiday\" onclick=\"inspectVocab('go-on-holiday')\">go on holiday</span>, and part of the money I would save and <span class=\"vocab-mark\" data-vkey=\"reinvest\" onclick=\"inspectVocab('reinvest')\">reinvest</span> for the future!",
+            "it": "Dipende da quanto vinco: se vincessi 56 milioni di euro, comprerei una casa nuova con piscina e un'auto nuova, andrei in vacanza e una parte dei soldi la risparmierei e reinvestirei per il futuro!"
+      },
+      {
+            "id": "turn-43",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "18:14",
+            "html": "Love 'save and reinvest'! Now try a negative Type 2: if you didn't become an engineer, what job would you do?",
+            "it": "Ottimo \"save and reinvest\"! Ora prova il Tipo 2 negativo: se non fossi diventato ingegnere, che lavoro faresti?"
+      },
+      {
+            "id": "turn-44",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "18:37",
+            "html": "If I didn't <strong>become</strong> an engineer, I would <strong>become</strong> an <span class=\"vocab-mark\" data-vkey=\"economist\" onclick=\"inspectVocab('economist')\">economist</span>, maybe!",
+            "it": "Se non facessi l'ingegnere, farei forse l'economista!"
+      },
+      {
+            "id": "turn-47",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "19:20",
+            "html": "Now imagine <em>I</em> won 56 million euros and asked you: <em>\"Mattia, what do you think I should do?\"</em> How do you give advice using Type 2?",
+            "it": "Ora immagina che sia stato IO a vincere 56 milioni e ti chieda: \"Mattia, cosa dovrei fare?\" Come dai un consiglio col Tipo 2?"
+      },
+      {
+            "id": "turn-48",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "19:41",
+            "html": "Can I say <em>\"If I am you\"</em>?",
+            "it": "Posso dire \"If I am you\"?"
+      },
+      {
+            "id": "turn-49",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "19:49",
+            "html": "Use <strong>were</strong> (just like Italian <em>se io fossi in te</em>): <em>\"If I were you...\"</em>",
+            "it": "Usa \"were\" (proprio come il congiuntivo italiano \"se io fossi in te\"): \"If I were you...\""
+      },
+      {
+            "id": "turn-50",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "19:54",
+            "html": "Got it! <em>\"If I were you, I would go on holiday — and if I were you, I would buy a roller coaster!\"</em>",
+            "it": "Capito! \"Se fossi in te, andrei in vacanza — e se fossi in te, comprerei una montagna russa!\""
+      },
+      {
+            "id": "turn-51",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "21:59",
+            "html": "So Type 2 is used when an action is a <span class=\"vocab-mark\" data-vkey=\"hypothesis\" onclick=\"inspectVocab('hypothesis')\">hypothesis</span> or imagination — for example: <em>\"If it started to rain, I wouldn't wash my car.\"</em>",
+            "it": "Quindi il Tipo 2 si usa quando un'azione è un'ipotesi o immaginazione — ad esempio: \"Se iniziasse a piovere, non laverei la macchina.\""
+      },
+      {
+            "id": "turn-54",
+            "chapterId": "chap-4",
+            "chapterTitle": "Chapter IV • Type 3: Rewriting History (Paris, WWII, Starlink & Japan) (22:37)",
+            "speaker": "Louie",
+            "time": "22:37",
+            "html": "Spot on! Now <strong>Type 3</strong> is the only conditional about <strong>changing finished past history</strong> (like time travel in <em>Avengers: Endgame</em>): <em>If + had / hadn't + V3, would / wouldn't have + V3</em>. What would have happened last week if you hadn't gone to Paris?",
+            "it": "Esatto! Ora il Tipo 3 è l'unico condizionale che serve a cambiare il passato ormai concluso: If + had / hadn't + participio passato (V3), would / wouldn't have + V3. Cosa sarebbe successo la settimana scorsa se non fossi andato a Parigi?"
+      },
+      {
+            "id": "turn-55",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "24:49",
+            "html": "<em>\"If I hadn't gone to Paris, the ride wouldn't have passed the inspection!\"</em>",
+            "it": "\"Se non fossi andato a Parigi, l'attrazione non avrebbe superato l'ispezione!\""
+      },
+      {
+            "id": "turn-57",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "26:23",
+            "html": "And with <span class=\"vocab-mark\" data-vkey=\"give-birth\" onclick=\"inspectVocab('give-birth')\">give birth</span>: <em>\"If my mother hadn't <strong>given</strong> birth to me, I wouldn't have <strong>become</strong> an engineer — I wouldn't have <strong>been</strong> here!\"</em> Just to confirm: Type 3 always refers to an action already finished in the past?",
+            "it": "E con \"give birth\": \"Se mia madre non mi avesse dato alla luce, non sarei diventato ingegnere — non sarei stato qui!\" Solo per confermare: il Tipo 3 si riferisce sempre a un'azione già conclusa nel passato?"
+      },
+      {
+            "id": "turn-58",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "27:15",
+            "html": "100% — changing finished history! Let's test three rapid-fire Type 3 sentences: (1) What if Germany had won World War II? (2) What if Elon Musk hadn't invented Starlink? (3) What if you had moved to Japan?",
+            "it": "Al 100%! Proviamo tre frasi rapide di Tipo 3: (1) Se la Germania avesse vinto la Seconda Guerra Mondiale? (2) Se Elon Musk non avesse inventato Starlink? (3) Se ti fossi trasferito in Giappone?"
+      },
+      {
+            "id": "turn-62",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "27:50",
+            "html": "1) <em>\"If Germany had won World War II, we would have <strong>spoken</strong> German\"</em> (speak → spoke → spoken!).<br>2) <em>\"If Elon Musk hadn't invented Starlink, we wouldn't have gone to space.\"</em><br>3) <em>\"If I had moved to Japan, I would have eaten <strong>katsu curry</strong>!\"</em>",
+            "it": "1) \"Se la Germania avesse vinto la Seconda Guerra Mondiale, avremmo parlato tedesco.\"<br>2) \"Se Elon Musk non avesse inventato Starlink, non saremmo andati nello spazio.\"<br>3) \"Se mi fossi trasferito in Giappone, avrei mangiato il katsu curry!\""
+      },
+      {
+            "id": "turn-64",
+            "chapterId": "chap-5",
+            "chapterTitle": "Chapter V • Whiteboard Drills (1–8) & Type 0 vs. Type 1 Deep Question (31:51)",
+            "speaker": "Mattia",
+            "time": "31:51",
+            "html": "Let's type the 8 exercises! 1) <em>\"If you increase the load, the steel <span class=\"vocab-mark\" data-vkey=\"bend\" onclick=\"inspectVocab('bend')\">bends</span>.\"</em> Wait — does <em>bend</em> mean broken or cracked? Ah, flexing!<br>2) <em>\"If the weather is nice tomorrow, I will go cycling.\"</em><br>3) <em>\"If the ride <strong>doesn't pass</strong></em> <span class=\"asr-fix-pill\" title=\"3rd-person singular ('the ride' = it) -> 'doesn't pass'.\">✨ \"doesn't pass\"</span> <em>the test, the park will not open it.\"</em><br>4) <em>\"<strong>When</strong> I finish work on Monday, I will go to the gym\"</em> — because it's 100% certain, not a 50/50 possibility!",
+            "it": "Scriviamo gli 8 esercizi! 1) \"Se aumenti il carico, l'acciaio si flette (bends).\" 2) \"Se domani è bel tempo, andrò in bici.\" 3) \"Se la giostra non supera il test, il parco non la aprirà.\" 4) \"Quando (When) finirò il lavoro lunedì, andrò in palestra\" — perché è sicuro al 100%!"
+      },
+      {
+            "id": "turn-72",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "36:51",
+            "html": "5) Imaginary now: <em>\"If I <strong>lived</strong></em> <span class=\"asr-fix-pill\" title=\"Clean Type 2 rule: for imaginary NOW, use Past Simple 'lived' (no 'have/had').\">✨ Type 2: \"lived\"</span> <em>in England, I would choose Oxford over London.\"</em><br>6) Advice: <em>\"If I were you, I would eat at an Italian restaurant!\"</em>",
+            "it": "5) Immaginario presente: \"Se vivessi in Inghilterra, sceglierei Oxford invece di Londra.\"<br>6) Consiglio: \"Se fossi in te, mangerei in un ristorante italiano!\""
+      },
+      {
+            "id": "turn-74",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "38:40",
+            "html": "On my school trip to England I ate fish and chips and it was very good! Still, my favorite <span class=\"vocab-mark\" data-vkey=\"cuisine\" onclick=\"inspectVocab('cuisine')\">cuisine</span> after Italian is probably Spanish cuisine — paella.",
+            "it": "Durante la gita scolastica in Inghilterra ho mangiato fish and chips ed era buonissimo! Comunque la mia cucina preferita dopo quella italiana è probabilmente quella spagnola — la paella."
+      },
+      {
+            "id": "turn-76",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "39:33",
+            "html": "In Number 7, Monday is in the future, so I use Type 2 (not Type 3): <em>\"If I didn't have work on Monday, I would go to Milan.\"</em> And Number 8 (last week in Paris = Type 3): <em>\"If I hadn't changed the pressure last week, the ride wouldn't have passed inspection.\"</em>",
+            "it": "Nella 7 lunedì è nel futuro, quindi uso il Tipo 2: \"Se non lavorassi lunedì, andrei a Milano.\" E nella 8 (settimana scorsa a Parigi = Tipo 3): \"Se non avessi cambiato la pressione, la giostra non avrebbe superato l'ispezione.\""
+      },
+      {
+            "id": "turn-78",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "44:08",
+            "html": "One question: if we say <em>\"If I bend this pen, it breaks / it will break\"</em>, are the verb forms in Type 0 and Type 1 equal?",
+            "it": "Una domanda: se diciamo \"Se piego questa penna, si rompe / si romperà\", le forme verbali nel Tipo 0 e nel Tipo 1 sono uguali?"
+      },
+      {
+            "id": "turn-79",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "45:15",
+            "html": "Sharp engineering catch! In <strong>pure Type 0</strong> (a general law that happens every time), both sides stay in <strong>Present Simple</strong> with NO <em>will</em>: <em>\"When you increase the load, the steel bends.\"</em> In <strong>Type 1</strong> (one specific 50/50 test or moment), we add <strong>will</strong> in the result: <em>\"If I bend this pen right now, it will break.\"</em> Also remember connectors like <span class=\"vocab-mark\" data-vkey=\"unless\" onclick=\"inspectVocab('unless')\">unless</span> (<em>a meno che non</em>) and <span class=\"vocab-mark\" data-vkey=\"provided-that\" onclick=\"inspectVocab('provided-that')\">provided that</span> (<em>purché</em>)!",
+            "it": "Ottima osservazione da ingegnere! Nel Tipo 0 puro (legge generale sempre vera), entrambe le parti restano al Present Simple SENZA \"will\". Nel Tipo 1 (un singolo evento specifico al 50/50), usiamo Present Simple + \"will\"."
+      },
+      {
+            "id": "turn-84",
+            "chapterId": "chap-6",
+            "chapterTitle": "Chapter VI • Ho Chi Minh City Park, Gardaland's Raptor & Pneumatic Physics (46:33)",
+            "speaker": "Mattia",
+            "time": "46:33",
+            "html": "And for Type 2 in Vietnam: <em>\"If I <strong>went</strong> to Vietnam next summer, I would visit the most important monument in the capital!\"</em> Actually, they are building an amusement park in Ho Chi Minh City, and my company designed rides for it — I heard 'Ho Chi Minh' at work, though I didn't know who the person was!",
+            "it": "E per il Tipo 2 sul Vietnam: \"Se andassi in Vietnam la prossima estate, visiterei il monumento più importante della capitale!\" Tra l'altro a Ho Chi Minh City stanno costruendo un parco divertimenti e la mia azienda ha progettato delle attrazioni per quel parco!"
+      },
+      {
+            "id": "turn-85",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "49:23",
+            "html": "Ho Chi Minh was the leader who unified Vietnam — his name means <em>'Bringer of Light'</em>, and the city was named after him! Will you travel to Vietnam when they install the rides?",
+            "it": "Ho Chi Minh è stato il leader che ha unificato il Vietnam — il suo nome significa \"Portatore di Luce\"! Andrai in Vietnam quando installeranno le giostre?"
+      },
+      {
+            "id": "turn-89",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "50:47",
+            "html": "No, I won't go myself — our installation technicians travel to Vietnam, France, Japan, and America. My favorite coaster is <strong>Raptor</strong> at Gardaland near Verona: you climb slowly, plunge super fast, and flip through inversions! And if you sit in the <span class=\"vocab-mark\" data-vkey=\"last-row\" onclick=\"inspectVocab('last-row')\">last row</span>, the adrenaline is much greater than in the front row — because the front of the train has already dropped over the crest and pulls you violently down the drop!",
+            "it": "No, vanno i nostri tecnici trasfertisti. La mia montagna russa preferita è Raptor a Gardaland: se ti siedi nell'ultima fila, l'adrenalina è molto più forte rispetto alla prima fila, perché la testa del treno ha già superato la discesa e ti trascina giù velocissimo!"
+      },
+      {
+            "id": "turn-93",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "55:45",
+            "html": "Gardaland is full all summer, though <span class=\"vocab-mark\" data-vkey=\"unlike\" onclick=\"inspectVocab('unlike')\">unlike</span> <span class=\"asr-fix-pill\" title=\"'Unlike' = a differenza di ('dislike' is a verb meaning 'non piacere').\">✨ Preposition: \"unlike\"</span> America, Italy has a smaller thrill-ride tradition — mostly families with children.",
+            "it": "Gardaland è pienissimo tutta l'estate, ma a differenza (unlike) dell'America, in Italia la tradizione dei parchi adrenalinici è più piccola."
+      },
+      {
+            "id": "turn-95",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "57:12",
+            "html": "My company is the biggest manufacturer in Italy — we build 60 to 70 <strong>rides</strong> a year, while a smaller company near my home builds 10 to 15. Still, there is a lot of <span class=\"vocab-mark\" data-vkey=\"competition\" onclick=\"inspectVocab('competition')\">competition</span> in Europe! For me, the best roller-coaster company in the world is <strong>B&amp;M</strong> in Switzerland — they designed Raptor.",
+            "it": "La mia azienda è la più grande d'Italia — costruiamo 60–70 attrazioni all'anno. Comunque in Europa c'è molta concorrenza (competition): secondo me la migliore al mondo è la svizzera B&M, che ha progettato Raptor."
+      },
+      {
+            "id": "turn-98",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Louie",
+            "time": "60:10",
+            "html": "When you went to Paris to <span class=\"vocab-mark\" data-vkey=\"calibrate\" onclick=\"inspectVocab('calibrate')\">calibrate</span> the ride, how often is a ride outside of <span class=\"vocab-mark\" data-vkey=\"tolerance\" onclick=\"inspectVocab('tolerance')\">tolerance</span> — and how long does the park have to <span class=\"vocab-mark\" data-vkey=\"shut-down\" onclick=\"inspectVocab('shut-down')\">shut down</span> the ride?",
+            "it": "Quando sei andato a Parigi per calibrare l'attrazione, quanto spesso è fuori tolleranza — e per quanto tempo devono fermare (shut down) la giostra?"
+      },
+      {
+            "id": "turn-99",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "62:59",
+            "html": "This Paris ride is special because it uses a <span class=\"vocab-mark\" data-vkey=\"pneumatic\" onclick=\"inspectVocab('pneumatic')\">pneumatic cylinder</span>, so I filter the acceleration data on site and regulate the air pressure whenever a value is too high. Purely mechanical rides always stay inside the design range, so we don't even travel to check them!",
+            "it": "Questa giostra di Parigi è particolare perché usa un cilindro pneumatico, quindi filtro i dati di accelerazione sul posto e regolo la pressione dell'aria se il valore è troppo alto. Quelle puramente meccaniche restano sempre nel range di progetto!"
+      },
+      {
+            "id": "turn-101",
+            "chapterId": "",
+            "chapterTitle": "",
+            "speaker": "Mattia",
+            "time": "64:29",
+            "html": "And it wasn't shut down — it's a brand-<span class=\"vocab-mark\" data-vkey=\"new-installation\" onclick=\"inspectVocab('new-installation')\">new installation</span>! It will open in April after Easter. When my colleague <strong>finished</strong> installing it, I went to Paris to run the acceleration tests for the inspection group.",
+            "it": "E non è stata chiusa al pubblico — è una nuova installazione! Aprirà ad aprile dopo Pasqua. Quando il mio collega ha finito l'installazione, sono andato a Parigi per i test di accelerazione."
+      }
+];
+
+    const STUDENT_STRENGTHS = [
+      {
+            "time": "🕒 25:12",
+            "phrase": "Catching Type 3 'Wouldn't Have Passed' Live!",
+            "desc": "In 'If I hadn't gone to Paris, the ride wouldn't have passed inspection,' you immediately caught the full Type 3 'wouldn't have + V3' structure yourself!"
+      },
+      {
+            "time": "🕒 35:32 & 39:33",
+            "phrase": "Flawless Tense Logic ('When' vs. 'If' & Future Monday)",
+            "desc": "You explained why Monday's gym routine needs 'When' (100% certain) and spotted immediately that an imaginary future Monday requires Type 2 ('If I didn't have work'), not Type 3."
+      },
+      {
+            "time": "🕒 44:08",
+            "phrase": "Sharp Engineer's Eye on Type 0 vs. Type 1",
+            "desc": "You noticed right away when 'will' crept into a physics example and asked the exact right boundary question separating general physical laws (Type 0) from specific events (Type 1)."
+      },
+      {
+            "time": "🕒 51:35 & 62:59",
+            "phrase": "Explaining Coaster & Pneumatic Physics in English",
+            "desc": "Your explanations of why Raptor's back row whips riders faster over the drop and how pneumatic cylinders differ from fixed mechanical rides were clear, engaging, and vivid!"
+      }
+];
+
+    const GENTLE_POLISHES = [
+      {
+            "topic": "3rd-Person Singular in Type 1 ('wins' / 'doesn't pass')",
+            "time": "11:51 & 33:54",
+            "said": "If Inter win the Champions... / If the ride don't pass...",
+            "natural": "If Inter wins the Champions League... / If the ride doesn't pass...",
+            "why": "With 1 team or 1 thing ('Inter', 'the ride' = 'it'), Present Simple adds '-s' ('wins') and uses 'doesn't + base verb' in the negative."
+      },
+      {
+            "topic": "Base Verb (V1) After 'Will' & 'Would'",
+            "time": "16:20 & 43:35",
+            "said": "I would bought a home... / It will not broke.",
+            "natural": "I would buy a home... / It will not break.",
+            "why": "Modal helpers ('will', 'won't', 'would', 'wouldn't') ALWAYS take the base verb V1 ('buy', 'break'), never Past Simple V2!"
+      },
+      {
+            "topic": "Type 2 Imaginary Now = Past Simple Only (No 'have/had')",
+            "time": "36:51",
+            "said": "If I have lived / had lived in England right now, I would choose Oxford.",
+            "natural": "If I lived in England right now, I would choose Oxford.",
+            "why": "For an imaginary situation right now (Type 2), use Past Simple ('lived') alone. Save 'had lived' for finished past history (Type 3)!"
+      },
+      {
+            "topic": "'Unlike' (A differenza di) vs. 'Dislike' (Non piacere)",
+            "time": "55:45",
+            "said": "In Italy, dislike other country, there isn't a big tradition.",
+            "natural": "In Italy, unlike other countries, there isn't a big tradition.",
+            "why": "'Unlike' is the preposition meaning 'a differenza di' (+ plural 'other countries'). 'Dislike' is a verb meaning 'not like'."
+      },
+      {
+            "topic": "Advice Formula & Holiday Preposition",
+            "time": "19:41 & 19:54",
+            "said": "If I'm you, I would go to holiday.",
+            "natural": "If I were you, I would go on holiday.",
+            "why": "Advice in Type 2 always uses 'If I were you', and English says 'go ON holiday / go ON vacation' (go TO a city/country)."
+      },
+      {
+            "topic": "False Friend: 'Lesson' vs. Italian 'Lezione'",
+            "time": "00:42",
+            "said": "I sleep, I have a breakfast, and I'm here for the lection.",
+            "natural": "I slept, I had breakfast, and I'm here for the lesson.",
+            "why": "Use Past Simple for earlier this morning ('slept', 'had breakfast' with no 'a'), and English uses 'lesson' or 'class' for Italian 'lezione'."
+      }
+];
+
+    const ASR_FIXES = [
+      {
+            "time": "00:42",
+            "speaker": "Mattia",
+            "wrong": "lection",
+            "right": "lesson",
+            "note": "Italian false friend: 'lezione' = 'lesson' in English."
+      },
+      {
+            "time": "27:50",
+            "speaker": "Mattia",
+            "wrong": "would have speaked",
+            "right": "would have spoken",
+            "note": "Self-corrected immediately: speak → spoke → spoken!"
+      },
+      {
+            "time": "51:50",
+            "speaker": "Louie",
+            "wrong": "Rapture",
+            "right": "Raptor (Gardaland)",
+            "note": "B&M wing coaster 'Raptor' at Gardaland near Lake Garda."
+      },
+      {
+            "time": "57:35",
+            "speaker": "Mattia",
+            "wrong": "concorrenza",
+            "right": "competition",
+            "note": "Commercial rivalry in an industry = 'competition'."
+      }
+];
+
+    const CULTURAL_PLACES = [
+      {
+            "meta": "Grammar Architecture • Lesson 03",
+            "badge": "Probability Dial",
+            "title": "Stepping Back One Tense (100% → 50% → 5% → 0%)",
+            "desc": "As reality drops, English steps the verb one tense back: Type 0 (Present + Present) → Type 1 (Present + will) → Type 2 (Past + would) → Type 3 (had + V3 → would have + V3). And 'if' never shares a clause with 'will' or 'would'!",
+            "quote": "\"If I hadn't gone to Paris, the ride wouldn't have passed the inspection.\"",
+            "tags": [
+                  "conditionals",
+                  "if-clauses",
+                  "probability"
+            ]
+      },
+      {
+            "meta": "Coaster Physics • Gardaland",
+            "badge": "Raptor (B&M)",
+            "title": "Why the Back Row Gives Maximum Adrenaline",
+            "desc": "Built by Swiss legends Bolliger & Mabillard (B&M) near Verona, Raptor demonstrates pure physics: while the front row crests the drop slowly with the best view, the front cars are already accelerating downward—whipping the back row violently over the top!",
+            "quote": "\"If you sit in the last row, the adrenaline is much greater than in the front row!\"",
+            "tags": [
+                  "gardaland",
+                  "raptor",
+                  "physics"
+            ]
+      },
+      {
+            "meta": "On-Site Engineering • Parc Astérix",
+            "badge": "Pneumatic Testing",
+            "title": "Pneumatic Cylinders vs. Purely Mechanical Rides",
+            "desc": "Unlike purely mechanical attractions whose acceleration stays fixed inside the design range once built, pneumatic-cylinder rides require on-site data filtering and air-pressure calibration before opening in April after Easter.",
+            "quote": "\"If the value is too high, I decrease the pressure of the cylinder so the acceleration goes down.\"",
+            "tags": [
+                  "pneumatic",
+                  "tolerance",
+                  "paris"
+            ]
+      },
+      {
+            "meta": "Global Projects • Vietnam & Japan",
+            "badge": "Ho Chi Minh & Katsu Curry",
+            "title": "From Hanoi's Katsu Curry to Ho Chi Minh City's New Park",
+            "desc": "While Louie lives in Hanoi (enjoying authentic Japanese katsu curry), Ho Chi Minh City in southern Vietnam—named after Vietnam's unifying leader ('Bringer of Light')—is building a new amusement park featuring rides designed by Mattia's company!",
+            "quote": "\"If I went to Vietnam next summer, I would visit the capital!\"",
+            "tags": [
+                  "vietnam",
+                  "japan",
+                  "katsu-curry"
+            ]
+      }
+];
+
+    const QUIZ_QUESTIONS = [
+      {
+            "q": "1. Pure Physics Rule (Type 0): 'When you decrease the cylinder pressure, the acceleration __________.'",
+            "options": [
+                  "drops",
+                  "will dropped",
+                  "would drop"
+            ],
+            "correct": 0,
+            "explain": "100% scientific cause-and-effect uses Present Simple in both halves ('decreases ... drops')."
+      },
+      {
+            "q": "2. Real Future Test (Type 1): 'If the ride __________ Tuesday's test, the park won't open it.'",
+            "options": [
+                  "doesn't pass",
+                  "don't pass",
+                  "won't pass"
+            ],
+            "correct": 0,
+            "explain": "Never put 'won't' inside the 'if' half, and 'the ride' (it) takes 3rd-person 'doesn't pass'."
+      },
+      {
+            "q": "3. EuroMillions Daydream (Type 2): 'If I won €56 million, I __________ a roller coaster!'",
+            "options": [
+                  "would buy",
+                  "would bought",
+                  "will buy"
+            ],
+            "correct": 0,
+            "explain": "Type 2 result uses 'would + base verb V1' ('would buy')."
+      },
+      {
+            "q": "4. Imaginary Present (Type 2): 'If I __________ in England right now, I would choose Oxford over London.'",
+            "options": [
+                  "lived",
+                  "have lived",
+                  "had lived"
+            ],
+            "correct": 0,
+            "explain": "Imaginary NOW uses Past Simple ('lived') alone — save 'had lived' for the finished past!"
+      },
+      {
+            "q": "5. Changing Last Week's History (Type 3): 'If I hadn't gone to Paris, the ride __________ inspection.'",
+            "options": [
+                  "wouldn't have passed",
+                  "wouldn't pass",
+                  "hadn't passed"
+            ],
+            "correct": 0,
+            "explain": "Type 3 result uses 'wouldn't have + past participle V3' ('wouldn't have passed')."
+      },
+      {
+            "q": "6. Which preposition means 'a differenza di' ('__________ America, Italy has a smaller theme-park tradition')?",
+            "options": [
+                  "Unlike",
+                  "Dislike",
+                  "Unless"
+            ],
+            "correct": 0,
+            "explain": "'Unlike' = a differenza di ('dislike' is a verb meaning 'non piacere', and 'unless' = a meno che non)."
+      }
+];
+
+    const FLASHCARD_KEYS = Object.keys(VOCAB_DB);
+    // CORE APPLICATION ENGINE
+    let currentCardIndex = 0;
+    let isCardFlipped = false;
+    let quizAnswered = new Set();
+    let speechRate = 1.0;
+
+    function initHeaderAndHero() {
+      document.getElementById('page-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary | ${LESSON_CONFIG.lessonNumber}`;
+      document.getElementById('brand-initial').textContent = LESSON_CONFIG.studentName.charAt(0).toUpperCase();
+      document.getElementById('brand-title').textContent = `${LESSON_CONFIG.studentName}'s Peaceful English Sanctuary`;
+      document.getElementById('brand-badge').textContent = `${LESSON_CONFIG.lessonNumber} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-meta-pill').textContent = `${LESSON_CONFIG.lessonDate} • ${LESSON_CONFIG.lessonSubtitle}`;
+      document.getElementById('hero-heading').innerHTML = LESSON_CONFIG.heroHeadingHtml;
+      document.getElementById('hero-intro').textContent = LESSON_CONFIG.heroIntroText;
+      document.getElementById('opt-student-speaker').value = LESSON_CONFIG.studentName;
+      document.getElementById('opt-student-speaker').textContent = `${LESSON_CONFIG.studentName}'s Turns Only`;
+      document.getElementById('stat-vocab-count').textContent = `${Object.keys(VOCAB_DB).length} Items`;
+      document.getElementById('stat-fixes-count').textContent = `${ASR_FIXES.length} Fixes`;
+
+      const chapters = TRANSCRIPT_TURNS.filter(t => t.chapterId && t.chapterTitle);
+      document.getElementById('chapter-pills-bar').innerHTML = chapters.map(c => `
+        <button onclick="scrollToChapter('${c.chapterId}')" class="px-2.5 py-1 rounded-lg bg-parchment-100 hover:bg-autumn-100 text-stone-700 text-xs font-medium transition border border-parchment-200">
+          ${c.time} • ${c.chapterTitle.split('•')[1] || c.chapterTitle}
+        </button>
+      `).join('');
+    }
+
+    function renderTranscript() {
+      const container = document.getElementById('transcript-stream-container');
+      const searchVal = (document.getElementById('transcript-search')?.value || '').toLowerCase().trim();
+      const speakerFilter = document.getElementById('speaker-filter')?.value || 'all';
+
+      let html = '';
+      TRANSCRIPT_TURNS.forEach(turn => {
+        if (turn.chapterTitle && speakerFilter === 'all' && !searchVal) {
+          html += `
+            <div id="${turn.chapterId}" class="pt-3 pb-1">
+              <div class="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-sage-100/90 via-parchment-100 to-autumn-50 border border-sage-200 flex items-center gap-2 text-xs sm:text-sm font-serif font-bold text-sage-800 shadow-sm">
+                <span>${turn.chapterTitle}</span>
+              </div>
+            </div>
+          `;
+        }
+        if (speakerFilter !== 'all' && turn.speaker !== speakerFilter) return;
+        const plainText = turn.html.replace(/<[^>]+>/g, '').toLowerCase();
+        const itText = (turn.it || '').toLowerCase();
+        if (searchVal && !plainText.includes(searchVal) && !itText.includes(searchVal) && !turn.time.includes(searchVal)) return;
+
+        const isStudent = turn.speaker !== 'Louie';
+        const cardStyle = isStudent
+          ? 'bg-[#fffdf9] border-l-4 border-l-autumn-500 border border-[#e6decb]'
+          : 'bg-[#f8faf8] border-l-4 border-l-sage-600 border border-[#d8e4dc]';
+        const badgeStyle = isStudent
+          ? 'bg-autumn-100 text-autumn-800 border-autumn-200'
+          : 'bg-sage-100 text-sage-800 border-sage-200';
+
+        html += `
+          <article id="${turn.id}" class="rounded-2xl p-4 sm:p-5 ${cardStyle} shadow-sm transition-all duration-300 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeStyle}">
+                  ${isStudent ? '🎙️ ' + turn.speaker : '🍂 Louie'}
+                </span>
+                <span class="font-mono text-xs text-stone-500">🕒 ${turn.time}</span>
+              </div>
+              <button onclick="speakPlainTurn('${turn.id}')" class="text-stone-400 hover:text-sage-700 transition p-1 rounded-lg">
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <div class="text-sm sm:text-[15px] text-slatewarm-800 leading-relaxed">${turn.html}</div>
+            ${turn.it ? `<div class="it-translation text-xs sm:text-sm text-stone-600 italic bg-parchment-50/80 border-l-2 border-autumn-300 pl-3 py-1.5 rounded-r-lg ${italianOn ? '' : 'hidden'}">🇮🇹 ${turn.it}</div>` : ''}
+          </article>
+        `;
+      });
+
+      container.innerHTML = html;
+      lucide.createIcons();
+      initVocabTooltips();
+    }
+
+    function initVocabTooltips() {
+      document.querySelectorAll('.vocab-mark').forEach(el => {
+        const key = el.getAttribute('data-vkey');
+        const item = VOCAB_DB[key];
+        if (!item) return;
+        if (el._tippy) el._tippy.destroy();
+        tippy(el, {
+          theme: 'autumn-sanctuary',
+          allowHTML: true,
+          interactive: true,
+          animation: 'shift-away',
+          maxWidth: 320,
+          content: `
+            <div class="p-2.5 space-y-2 text-left">
+              <div class="flex items-center justify-between gap-2 border-b border-parchment-200 pb-1.5">
+                <div>
+                  <span class="font-serif font-bold text-base text-slatewarm-900">${item.word}</span>
+                  <span class="block font-mono text-[10px] text-stone-500">${item.ipa} • ${item.pos}</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <span class="px-1.5 py-0.5 rounded bg-autumn-100 text-autumn-800 font-mono text-[10px] font-bold">${item.level}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-sage-100 text-sage-800 font-mono text-[10px]">🕒 ${item.time}</span>
+                </div>
+              </div>
+              <p class="text-xs text-stone-700 leading-snug">${item.def}</p>
+              <div class="flex items-center justify-between pt-1 text-[11px] border-t border-parchment-200">
+                <span class="text-sage-800 font-semibold">${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')}</span>
+                <button onclick="speakWord('${item.word.replace(/'/g, "\\'")}')" class="px-2 py-0.5 rounded bg-sage-700 text-white text-[10px] font-semibold">🔊 Listen</button>
+              </div>
+            </div>
+          `
+        });
+      });
+    }
+
+    function inspectVocab(key) {
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('insp-time').textContent = `🕒 ${item.time}`;
+      document.getElementById('insp-word').textContent = item.word;
+      document.getElementById('insp-ipa').textContent = item.ipa;
+      document.getElementById('insp-pos').textContent = item.pos;
+      document.getElementById('insp-level').textContent = item.level;
+      document.getElementById('insp-def').textContent = item.def;
+      document.getElementById('insp-quote').textContent = item.quote;
+      document.getElementById('insp-l1-label').textContent = LESSON_CONFIG.l1FlagAndLabel;
+      document.getElementById('insp-l1').textContent = item.l1 || '';
+      document.getElementById('insp-audio-btn').setAttribute('onclick', `speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')`);
+    }
+
+    function renderVocabGrid() {
+      const grid = document.getElementById('vocab-cards-grid');
+      const search = (document.getElementById('vocab-search')?.value || '').toLowerCase().trim();
+      const levelFilter = document.getElementById('vocab-level-filter')?.value || 'all';
+
+      const entries = Object.entries(VOCAB_DB).filter(([key, item]) => {
+        if (levelFilter !== 'all' && item.level !== levelFilter) return false;
+        if (search) {
+          const hay = `${item.word} ${item.def} ${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')} ${item.time}`.toLowerCase();
+          if (!hay.includes(search)) return false;
+        }
+        return true;
+      });
+
+      grid.innerHTML = entries.map(([key, item]) => `
+        <div class="sanctuary-subcard rounded-2xl p-5 flex flex-col justify-between space-y-3 hover:border-autumn-400">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-autumn-100 text-autumn-800 font-mono text-[11px] font-bold">${item.level}</span>
+                <span class="px-2 py-0.5 rounded-md bg-parchment-100 text-stone-600 text-[11px]">${item.pos}</span>
+              </div>
+              <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="px-2.5 py-0.5 rounded-full bg-sage-100 hover:bg-sage-200 text-sage-800 font-mono text-[11px] font-semibold">
+                🕒 ${item.time} ↗
+              </button>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-slatewarm-900">${item.word}</h3>
+                <span class="text-xs font-mono text-stone-500">${item.ipa}</span>
+              </div>
+              <button onclick="speakWord('${item.word.replace(/\s*\(.*?\)/g, '').replace(/'/g, "\\'")}')" class="p-2 rounded-xl bg-parchment-100 hover:bg-sage-100 text-sage-800">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">${item.def}</p>
+            <p class="text-xs italic text-stone-500 bg-parchment-50 p-2.5 rounded-xl border border-parchment-200">${item.quote}</p>
+          </div>
+          <div class="pt-2 border-t border-parchment-200 flex items-center justify-between text-xs">
+            <span class="text-sage-800 font-medium">${item.l1 || (item.es ? '🇮🇹 ' + item.es : '')}</span>
+            <button onclick="jumpToTranscriptTurn('${item.turnId}', '${key}')" class="text-autumn-700 hover:underline font-semibold text-[11px]">See in Transcript →</button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function jumpToTranscriptTurn(turnId, vocabKey) {
+      switchTab('transcript');
+      setTimeout(() => {
+        if (vocabKey) inspectVocab(vocabKey);
+        const el = document.getElementById(turnId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.remove('turn-highlight-flash');
+          void el.offsetWidth;
+          el.classList.add('turn-highlight-flash');
+        }
+      }, 100);
+    }
+
+    function renderFixesAndPlaces() {
+      // 1. Natural Strengths
+      const strengthsContainer = document.getElementById('student-strengths-grid');
+      if (strengthsContainer && Array.isArray(STUDENT_STRENGTHS)) {
+        strengthsContainer.innerHTML = STUDENT_STRENGTHS.map(s => {
+          const time = s.time || '⭐ Observed Today';
+          const phrase = s.phrase || s.title || '';
+          const note = s.note || s.desc || s.quote || '';
+          return `
+            <div class="p-4 rounded-2xl bg-white/95 border border-sage-200/90 shadow-sm space-y-1.5 transition hover:border-sage-400">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[11px] text-sage-700 font-semibold">${time}</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-sage-100 text-sage-800 font-medium">Natural Reflex</span>
+              </div>
+              <div class="font-bold text-slatewarm-900 text-sm leading-snug">${phrase}</div>
+              <p class="text-stone-600 text-xs leading-relaxed">${note}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. Gentle Phrasing Polishes
+      const polishesContainer = document.getElementById('gentle-polishes-grid');
+      if (polishesContainer && Array.isArray(GENTLE_POLISHES)) {
+        polishesContainer.innerHTML = GENTLE_POLISHES.map(p => {
+          const topic = p.topic || 'Phrasing Polish';
+          const time = p.time || '';
+          const said = p.said || p.spoken || '';
+          const natural = p.natural || p.polished || '';
+          const why = p.why || p.note || '';
+          const safeAudio = (natural || '').replace(/'/g, "\\'");
+          return `
+            <div class="sanctuary-subcard rounded-2xl p-5 space-y-3 border-l-4 border-l-sage-500 shadow-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-semibold text-sage-800 font-serif text-sm">${topic}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-parchment-100 font-mono text-[11px] text-stone-600 border border-parchment-200">🕒 ${time}</span>
+              </div>
+              <div class="p-3 rounded-xl bg-autumn-50/70 border border-autumn-200/80 text-xs text-stone-600 space-y-1">
+                <div class="font-semibold text-autumn-800 uppercase text-[10px] tracking-wider">In the moment:</div>
+                <div class="italic text-stone-700 font-medium">"${said}"</div>
+              </div>
+              <div class="p-3 rounded-xl bg-sage-50 border border-sage-200 text-xs text-slatewarm-900 flex items-center justify-between gap-2">
+                <div>
+                  <div class="font-semibold text-sage-800 uppercase text-[10px] tracking-wider">Natural Polish:</div>
+                  <strong class="text-slatewarm-900 text-sm font-serif">"${natural}"</strong>
+                </div>
+                ${natural ? `<button onclick="speakWord('${safeAudio}')" class="p-2 rounded-xl bg-white text-sage-700 hover:bg-sage-100 border border-sage-200 transition shadow-xs" title="Listen">🔊</button>` : ''}
+              </div>
+              <p class="text-xs text-stone-600 leading-relaxed pt-0.5">${why}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 3. ASR Speech-to-Text Corrections
+      const fixesContainer = document.getElementById('asr-fixes-grid');
+      if (fixesContainer && Array.isArray(ASR_FIXES)) {
+        fixesContainer.innerHTML = ASR_FIXES.map(f => `
+          <div class="sanctuary-subcard rounded-2xl p-4 sm:p-5 space-y-2.5 border-t-4 border-t-autumn-400 shadow-sm hover:border-autumn-500 transition">
+            <div class="flex items-center justify-between text-[11px] font-mono">
+              <span class="font-semibold text-autumn-700 px-2 py-0.5 rounded-md bg-autumn-50 border border-autumn-200">${f.speaker}</span>
+              <span class="text-stone-500">🕒 ${f.time}</span>
+            </div>
+            <div class="p-2 rounded-lg bg-parchment-50 border border-parchment-200 text-xs text-stone-500 line-through">
+              Note-taker wrote: "${f.wrong}"
+            </div>
+            <div class="text-sm font-serif font-bold text-sage-800 flex items-center gap-1.5">
+              <span>✨ Said: "${f.right}"</span>
+            </div>
+            <p class="text-xs text-stone-600 leading-relaxed">${f.note}</p>
+          </div>
+        `).join('');
+      }
+
+      // 4. Masterclass Topics & Strategy
+      const placesContainer = document.getElementById('cultural-places-grid');
+      if (placesContainer && Array.isArray(CULTURAL_PLACES)) {
+        placesContainer.innerHTML = CULTURAL_PLACES.map(c => `
+          <div class="sanctuary-subcard rounded-2xl p-6 sm:p-7 space-y-4 border-l-4 border-l-autumn-500 shadow-sm hover:border-autumn-600 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-mono text-autumn-700 font-semibold px-2.5 py-0.5 rounded-full bg-autumn-50 border border-autumn-200">${c.meta}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-autumn-100 text-autumn-800 text-[11px] font-medium border border-autumn-200">${c.badge}</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-[1.65rem] font-bold text-slatewarm-900 leading-snug">${c.title}</h3>
+            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed">${c.desc}</p>
+            <div class="p-4 rounded-xl bg-parchment-50 border border-parchment-200 text-xs sm:text-sm italic text-stone-700 leading-relaxed border-l-2 border-l-autumn-400">
+              ${c.quote}
+            </div>
+            ${c.tags && c.tags.length ? `
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${c.tags.map(t => `<span class="px-2 py-0.5 rounded-md bg-sage-50 text-sage-700 text-[10px] font-mono border border-sage-200">#${t}</span>`).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderFlashcard() {
+      const key = FLASHCARD_KEYS[currentCardIndex];
+      const item = VOCAB_DB[key];
+      if (!item) return;
+      document.getElementById('fc-counter').textContent = `Card ${currentCardIndex + 1} of ${FLASHCARD_KEYS.length}`;
+      document.getElementById('fc-badge').textContent = `${item.time} • ${item.pos} (${item.level})`;
+      document.getElementById('fc-front-title').textContent = item.word;
+      const subEl = document.getElementById('fc-sub');
+      const backEl = document.getElementById('fc-back-details');
+      if (!isCardFlipped) {
+        subEl.textContent = `${item.ipa} — Click card to reveal meaning & lesson context`;
+        backEl.classList.add('hidden');
+      } else {
+        subEl.textContent = item.def;
+        document.getElementById('fc-quote').textContent = item.quote;
+        document.getElementById('fc-l1').textContent = item.l1 || '';
+        backEl.classList.remove('hidden');
+      }
+    }
+    function flipFlashcard() { isCardFlipped = !isCardFlipped; renderFlashcard(); }
+    function nextFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex + 1) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function prevFlashcard() { isCardFlipped = false; currentCardIndex = (currentCardIndex - 1 + FLASHCARD_KEYS.length) % FLASHCARD_KEYS.length; renderFlashcard(); }
+    function speakCurrentFlashcard() { const item = VOCAB_DB[FLASHCARD_KEYS[currentCardIndex]]; if (item) speakWord(item.word); }
+
+    function renderQuiz() {
+      document.getElementById('quiz-container').innerHTML = QUIZ_QUESTIONS.map((q, qIdx) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2.5">
+          <p class="text-xs sm:text-sm font-medium text-slatewarm-900">${q.q}</p>
+          <div class="flex flex-wrap gap-2">
+            ${q.options.map((opt, oIdx) => `
+              <button id="qbtn-${qIdx}-${oIdx}" onclick="answerQuiz(${qIdx}, ${oIdx})" class="px-3 py-1.5 rounded-xl border border-[#dfd0b5] bg-parchment-50 hover:bg-autumn-100 text-xs font-medium text-stone-700 transition">${opt}</button>
+            `).join('')}
+          </div>
+          <p id="qexp-${qIdx}" class="hidden text-xs text-sage-800 bg-sage-50 p-2.5 rounded-xl border border-sage-200"></p>
+        </div>
+      `).join('');
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      const q = QUIZ_QUESTIONS[qIdx];
+      const expEl = document.getElementById(`qexp-${qIdx}`);
+      q.options.forEach((_, idx) => {
+        const btn = document.getElementById(`qbtn-${qIdx}-${idx}`);
+        if (idx === q.correct) btn.className = 'px-3 py-1.5 rounded-xl border border-sage-500 bg-sage-600 text-white text-xs font-semibold';
+        else if (idx === oIdx) btn.className = 'px-3 py-1.5 rounded-xl border border-autumn-300 bg-autumn-100 text-autumn-900 text-xs';
+      });
+      expEl.textContent = `✨ ${q.explain || q.exp || ''}`;
+      expEl.classList.remove('hidden');
+      if (oIdx === q.correct && !quizAnswered.has(qIdx)) {
+        quizAnswered.add(qIdx);
+        document.getElementById('quiz-score-badge').textContent = `${quizAnswered.size} / ${QUIZ_QUESTIONS.length} Completed`;
+        if (quizAnswered.size === QUIZ_QUESTIONS.length && typeof confetti === 'function') {
+          confetti({ particleCount: 55, spread: 60, origin: { y: 0.7 } });
+        }
+      }
+    }
+
+    function switchTab(tabName) {
+      ['transcript', 'vocab', 'fixes', 'places', 'practice', 'grammar'].forEach(t => {
+        const panel = document.getElementById(`tab-panel-${t}`);
+        const btn = document.getElementById(`tab-btn-${t}`);
+        if (t === tabName) {
+          panel.classList.remove('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-sage-700 text-white shadow-sm';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-stone-700 hover:bg-parchment-100';
+        }
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterTranscript() { renderTranscript(); }
+    function scrollToChapter(chapId) {
+      document.getElementById('speaker-filter').value = 'all';
+      document.getElementById('transcript-search').value = '';
+      renderTranscript();
+      const el = document.getElementById(chapId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    let highlightsOn = true;
+    function toggleVocabHighlights() {
+      highlightsOn = !highlightsOn;
+      document.body.classList.toggle('hide-vocab-highlights', !highlightsOn);
+      document.getElementById('btn-toggle-highlights').querySelector('span').textContent = `Vocab Highlights: ${highlightsOn ? 'On' : 'Off'}`;
+    }
+
+    let italianOn = true;
+    function toggleItalianTranslations() {
+      italianOn = !italianOn;
+      document.querySelectorAll('.it-translation').forEach(el => el.classList.toggle('hidden', !italianOn));
+      const btn = document.getElementById('btn-toggle-it');
+      if (btn) btn.querySelector('span').textContent = `🇮🇹 Italian: ${italianOn ? 'On' : 'Off'}`;
+    }
+
+    let asrBadgesOn = true;
+    function toggleAsrBadges() {
+      asrBadgesOn = !asrBadgesOn;
+      document.body.classList.toggle('hide-asr-fixes', !asrBadgesOn);
+      document.getElementById('btn-toggle-asr').querySelector('span').textContent = `Note-Taker Fixes: ${asrBadgesOn ? 'Visible' : 'Hidden'}`;
+    }
+
+    function setThemeMood(mood) { document.body.setAttribute('data-theme', mood); }
+    function setVoiceRate(rate) { speechRate = rate; }
+
+    function speakText(text) { speakWord(text); }
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = speechRate;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakPlainTurn(turnId) {
+      const turn = TRANSCRIPT_TURNS.find(t => t.id === turnId);
+      if (!turn) return;
+      const temp = document.createElement('div');
+      temp.innerHTML = turn.html;
+      temp.querySelectorAll('.asr-fix-pill').forEach(el => el.remove());
+      speakWord(temp.textContent || '');
+    }
+
+    // Web Audio API Soundscape Engine
+    let audioCtx = null, soundscapePlaying = false, masterGain = null, lfoTimer = null, currentFilter = null;
+    function buildNoiseBuffer(ctx) {
+      const bufferSize = ctx.sampleRate * 4;
+      const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+      const output = buffer.getChannelData(0);
+      let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+      for (let i = 0; i < bufferSize; i++) {
+        const white = Math.random() * 2 - 1;
+        b0 = 0.99886 * b0 + white * 0.0555179;
+        b1 = 0.99332 * b1 + white * 0.0750759;
+        b2 = 0.96900 * b2 + white * 0.1538520;
+        b3 = 0.86650 * b3 + white * 0.3104856;
+        b4 = 0.55000 * b4 + white * 0.5329522;
+        b5 = -0.7616 * b5 - white * 0.0168980;
+        output[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.04;
+        b6 = white * 0.115926;
+      }
+      return buffer;
+    }
+
+    function toggleSoundscape() {
+      const label = document.getElementById('soundscape-label');
+      if (!soundscapePlaying) {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) audioCtx = new AudioContext();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const noiseSource = audioCtx.createBufferSource();
+        noiseSource.buffer = buildNoiseBuffer(audioCtx);
+        noiseSource.loop = true;
+        currentFilter = audioCtx.createBiquadFilter();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = parseFloat(document.getElementById('soundscape-volume').value || '0.22');
+        noiseSource.connect(currentFilter);
+        currentFilter.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+        noiseSource.start();
+        audioCtx._activeSource = noiseSource;
+        soundscapePlaying = true;
+        changeSoundscapePreset(document.getElementById('soundscape-preset').value);
+        label.textContent = 'London Breeze: Playing';
+      } else {
+        if (lfoTimer) clearInterval(lfoTimer);
+        if (audioCtx && audioCtx._activeSource) { try { audioCtx._activeSource.stop(); } catch (e) {} }
+        soundscapePlaying = false;
+        label.textContent = 'London Breeze Audio: Off';
+      }
+    }
+
+    function changeSoundscapePreset(preset) {
+      if (!currentFilter || !audioCtx) return;
+      if (lfoTimer) clearInterval(lfoTimer);
+      if (preset === 'breeze') {
+        currentFilter.type = 'bandpass';
+        currentFilter.frequency.value = 340;
+      } else if (preset === 'rain') {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 880;
+      } else {
+        currentFilter.type = 'lowpass';
+        currentFilter.frequency.value = 240;
+      }
+    }
+    function updateSoundscapeVolume(val) { if (masterGain && audioCtx) masterGain.gain.value = parseFloat(val); }
+
+    // Canvas Autumn Leaves Engine
+    const canvas = document.getElementById('autumn-breeze-canvas');
+    const ctx = canvas.getContext('2d');
+    let leaves = [], leafMode = 1, breezeTime = 0;
+    const LEAF_COLORS = ['rgba(190,111,56,0.42)', 'rgba(211,140,87,0.40)', 'rgba(165,191,177,0.42)', 'rgba(203,179,142,0.45)'];
+    function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+    function rebuildLeaves() {
+      const count = leafMode === 1 ? 15 : leafMode === 2 ? 30 : 0;
+      leaves = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width, y: Math.random() * canvas.height,
+        size: 6 + Math.random() * 8, speedY: 0.35 + Math.random() * 0.55, speedX: 0.25 + Math.random() * 0.45,
+        angle: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 0.014, swayOffset: Math.random() * 100,
+        color: LEAF_COLORS[Math.floor(Math.random() * LEAF_COLORS.length)]
+      }));
+    }
+    function cycleLeafBreeze() {
+      leafMode = (leafMode + 1) % 3;
+      document.getElementById('leaves-label').textContent = leafMode === 1 ? 'Leaves: Gentle' : leafMode === 2 ? 'Leaves: Breeze' : 'Leaves: Still';
+      rebuildLeaves();
+    }
+    function animateLeaves() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (leafMode !== 0) {
+        breezeTime += 0.01;
+        leaves.forEach(l => {
+          l.y += l.speedY; l.x += l.speedX + Math.sin(breezeTime + l.swayOffset) * 0.45; l.angle += l.spin;
+          if (l.y > canvas.height + 20) { l.y = -20; l.x = Math.random() * canvas.width; }
+          if (l.x > canvas.width + 20) l.x = -20;
+          ctx.save(); ctx.translate(l.x, l.y); ctx.rotate(l.angle); ctx.fillStyle = l.color;
+          ctx.beginPath(); ctx.ellipse(0, 0, l.size, l.size * 0.52, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+        });
+      }
+      requestAnimationFrame(animateLeaves);
+    }
+
+    // --- LESSON 03 IF CLAUSES & BOSS CHALLENGE INTERACTIVE GAMES ---
+    const SB_ITEMS = [
+      { target: "If you increase the load, the steel bends.", words: ["If", "you", "increase", "the", "load,", "the", "steel", "bends."], it: "🇮🇹 Tipo 0 (100% fisica): Se aumenti il carico, l'acciaio si flette." },
+      { target: "If the ride doesn't pass, the park won't open it.", words: ["If", "the", "ride", "doesn't", "pass,", "the", "park", "won't", "open", "it."], it: "🇮🇹 Tipo 1 negativo: Se la giostra non supera il test, il parco non la aprirà." },
+      { target: "When I finish work on Monday, I will go to the gym.", words: ["When", "I", "finish", "work", "on", "Monday,", "I", "will", "go", "to", "the", "gym."], it: "🇮🇹 100% sicuro nel futuro (When + Present, will): Quando finirò di lavorare lunedì, andrò in palestra." },
+      { target: "If I were you, I would buy a roller coaster!", words: ["If", "I", "were", "you,", "I", "would", "buy", "a", "roller", "coaster!"], it: "🇮🇹 Tipo 2 consiglio: Se fossi in te, comprerei una montagna russa!" },
+      { target: "If I lived in England, I would choose Oxford.", words: ["If", "I", "lived", "in", "England,", "I", "would", "choose", "Oxford."], it: "🇮🇹 Tipo 2 immaginario oggi: Se vivessi in Inghilterra, sceglierei Oxford." },
+      { target: "If I hadn't gone to Paris, the ride wouldn't have passed.", words: ["If", "I", "hadn't", "gone", "to", "Paris,", "the", "ride", "wouldn't", "have", "passed."], it: "🇮🇹 Tipo 3 passato: Se non fossi andato a Parigi, l'attrazione non avrebbe superato il test." }
+    ];
+    let sbIdx = 0, sbChosen = [], sbPool = [], sbSolved = new Set();
+    function sbShuffle(arr) { return [...arr].sort(() => Math.random() - 0.5); }
+    function sbLoad() {
+      const item = SB_ITEMS[sbIdx];
+      sbChosen = [];
+      sbPool = sbShuffle(item.words.map((w, i) => ({ w, id: i })));
+      document.getElementById('sb-progress').textContent = `${sbIdx + 1} / ${SB_ITEMS.length}`;
+      document.getElementById('sb-hint').textContent = item.it;
+      const fb = document.getElementById('sb-feedback');
+      fb.classList.add('hidden'); fb.textContent = '';
+      sbRender();
+    }
+    function sbRender() {
+      const ans = document.getElementById('sb-answer-zone');
+      const bank = document.getElementById('sb-bank-zone');
+      ans.innerHTML = sbChosen.length === 0
+        ? '<span class="text-xs text-stone-400">Click the words below in order...</span>'
+        : sbChosen.map((obj, idx) => `<button onclick="sbRemove(${idx})" class="px-3 py-1.5 rounded-xl bg-sage-700 text-white text-xs sm:text-sm font-semibold shadow-sm hover:bg-sage-800 transition">${obj.w}</button>`).join('');
+      bank.innerHTML = sbPool.map((obj, idx) => `<button onclick="sbPick(${idx})" class="px-3 py-1.5 rounded-xl bg-parchment-100 hover:bg-autumn-100 border border-[#dfd0b5] text-xs sm:text-sm font-semibold text-slatewarm-900 transition">${obj.w}</button>`).join('');
+    }
+    function sbPick(idx) { sbChosen.push(sbPool.splice(idx, 1)[0]); sbRender(); }
+    function sbRemove(idx) { sbPool.push(sbChosen.splice(idx, 1)[0]); sbRender(); }
+    function sbReset() { sbLoad(); }
+    function sbSpeak() { speakText(SB_ITEMS[sbIdx].target); }
+    function sbNext() { sbIdx = (sbIdx + 1) % SB_ITEMS.length; sbLoad(); }
+    function sbCheck() {
+      const built = sbChosen.map(o => o.w).join(' ');
+      const target = SB_ITEMS[sbIdx].target;
+      const fb = document.getElementById('sb-feedback');
+      fb.classList.remove('hidden');
+      if (built === target) {
+        sbSolved.add(sbIdx);
+        refreshPreplyPreview();
+        fb.className = 'text-xs sm:text-sm rounded-xl p-3 bg-sage-100 text-sage-900 border border-sage-300 font-semibold';
+        fb.textContent = `✅ Perfetto! "${target}"`;
+        if (typeof confetti === 'function') confetti({ particleCount: 35, spread: 50, origin: { y: 0.7 } });
+      } else {
+        fb.className = 'text-xs sm:text-sm rounded-xl p-3 bg-autumn-50 text-autumn-900 border border-autumn-200';
+        fb.textContent = `💡 Almost! Check the clause order and verb form.`;
+      }
+    }
+
+    const PPD_ITEMS = [
+      { q: "1. (Physics Fact) If you sit in the last row on Raptor, the train _____ you faster over the drop.", opts: ["pulls", "will pulled", "would pull"], ans: 0, exp: "Type 0 (100% coaster physics every ride) → Present Simple 'pulls'." },
+      { q: "2. (Tomorrow — 50/50) If it _____ tomorrow, I won't wash my car.", opts: ["rains", "will rain", "is rain"], ans: 0, exp: "Never put 'will' after 'if', and 'rain' is a verb → 'If it rains'." },
+      { q: "3. (Champions League) If Inter _____ the Champions League, I will be very happy!", opts: ["wins", "win", "will win"], ans: 0, exp: "'Inter' is 3rd-person singular (it) in Present Simple → 'wins'." },
+      { q: "4. (100% Certain Monday) _____ my colleague finishes installing the ride, I will run the acceleration test.", opts: ["When", "If", "Unless"], ans: 0, exp: "It's a scheduled 100% step, not a 50/50 guess → 'When'." },
+      { q: "5. (€56M EuroMillions) If I won 56 million euros, I _____ a house with a swimming pool.", opts: ["would buy", "would bought", "will buy"], ans: 0, exp: "Type 2 uses 'would + base verb V1' ('would buy')." },
+      { q: "6. (Career Hypothesis) If I didn't work as an engineer, I _____ an economist.", opts: ["would become", "would became", "will become"], ans: 0, exp: "'Would' always takes base verb V1 ('would become')." },
+      { q: "7. (Advice) If I _____ you, I would eat at an Italian restaurant!", opts: ["were", "am", "have been"], ans: 0, exp: "Standard Type 2 advice phrase: 'If I were you...'." },
+      { q: "8. (WWII History) If Germany had won WWII, we _____ German.", opts: ["would have spoken", "would have speaked", "would speak"], ans: 0, exp: "Type 3 past result = 'would have + V3' (speak → spoke → spoken)." },
+      { q: "9. (Japan Past) If I _____ to Japan, I would have eaten katsu curry!", opts: ["had moved", "moved", "would move"], ans: 0, exp: "Type 3 'if' clause = 'had + V3' ('had moved')." },
+      { q: "10. (Starlink) If Elon Musk hadn't invented Starlink, we wouldn't _____ to space.", opts: ["have gone", "went", "have went"], ans: 0, exp: "After 'wouldn't have', use V3 'gone' (never 'have went')." }
+    ];
+    let ppdSolved = new Set();
+    function renderPpd() {
+      const c = document.getElementById('ppd-container');
+      c.innerHTML = PPD_ITEMS.map((item, i) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2">
+          <p class="text-xs sm:text-sm font-semibold text-slatewarm-900">${item.q}</p>
+          <div class="flex flex-wrap gap-1.5">
+            ${item.opts.map((o, oi) => `<button onclick="checkPpd(${i}, ${oi}, this)" class="ppd-opt-${i} px-3 py-1 rounded-lg bg-parchment-100 hover:bg-sage-100 border border-[#dfd0b5] text-xs font-semibold text-stone-800 transition">${o}</button>`).join('')}
+          </div>
+          <p id="ppd-exp-${i}" class="hidden text-xs pt-1"></p>
+        </div>
+      `).join('');
+    }
+    function checkPpd(qi, oi, btn) {
+      const item = PPD_ITEMS[qi];
+      const exp = document.getElementById(`ppd-exp-${qi}`);
+      exp.classList.remove('hidden');
+      if (oi === item.ans) {
+        btn.className = `ppd-opt-${qi} px-3 py-1 rounded-lg bg-sage-700 text-white text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-sage-800 font-medium';
+        exp.textContent = `✅ ${item.exp}`;
+        if (!ppdSolved.has(qi)) {
+          ppdSolved.add(qi);
+          document.getElementById('ppd-score').textContent = `${ppdSolved.size} / ${PPD_ITEMS.length}`;
+          refreshPreplyPreview();
+          if (ppdSolved.size === PPD_ITEMS.length && typeof confetti === 'function') confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
+        }
+      } else {
+        btn.className = `ppd-opt-${qi} px-3 py-1 rounded-lg bg-autumn-100 text-autumn-900 border border-autumn-300 text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-autumn-800';
+        exp.textContent = `💡 Check the tense column and try again!`;
+      }
+    }
+
+    const TRAP_ITEMS = [
+      { wrong: "If the ride don't pass the test, the park won't open it.", opts: ["If the ride doesn't pass the test, the park won't open it.", "If the ride won't pass the test, the park doesn't open it."], ans: 0, exp: "'The ride' is 3rd-person singular (it) → 'doesn't pass'." },
+      { wrong: "If I won the lottery, I would bought a house with a pool.", opts: ["If I won the lottery, I would buy a house with a pool.", "If I would win the lottery, I bought a house with a pool."], ans: 0, exp: "After 'would', always use the base verb V1 ('buy', not 'bought')." },
+      { wrong: "If I'm you, I would go to holiday.", opts: ["If I were you, I would go on holiday.", "If I was you, I will go to holiday."], ans: 0, exp: "Say 'If I were you' and 'go ON holiday'!" },
+      { wrong: "If I have lived in England right now, I would choose Oxford.", opts: ["If I lived in England right now, I would choose Oxford.", "If I had lived in England right now, I will choose Oxford."], ans: 0, exp: "Imaginary NOW (Type 2) uses Past Simple 'lived' alone (no 'have/had')." },
+      { wrong: "If Germany had won WWII, we would have speaked German.", opts: ["If Germany had won WWII, we would have spoken German.", "If Germany had won WWII, we would spoke German."], ans: 0, exp: "Irregular V3 of 'speak' is 'spoken' (speak → spoke → spoken)." },
+      { wrong: "If I don't bend this pen, it will not broke.", opts: ["If I don't bend this pen, it will not break.", "If I won't bend this pen, it doesn't broke."], ans: 0, exp: "After 'will not / won't', always use V1 'break' (never 'broke')." },
+      { wrong: "In Italy, dislike America, there isn't a big theme-park tradition.", opts: ["In Italy, unlike America, there isn't a big theme-park tradition.", "In Italy, unless America, there isn't a big theme-park tradition."], ans: 0, exp: "'Unlike' = a differenza di ('dislike' is a verb!)." },
+      { wrong: "My company builds 60 ride during one year.", opts: ["My company builds 60 rides a year.", "My company build 60 ride for a year."], ans: 0, exp: "Plural '60 rides' + natural rate phrase 'a year' / 'per year'." }
+    ];
+    let trapSolved = new Set();
+    function renderTraps() {
+      const c = document.getElementById('trap-container');
+      c.innerHTML = TRAP_ITEMS.map((item, i) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2">
+          <p class="text-xs text-autumn-800 font-medium">❌ <s>${item.wrong}</s></p>
+          <div class="flex flex-col gap-1.5">
+            ${item.opts.map((o, oi) => `<button onclick="checkTrap(${i}, ${oi}, this)" class="text-left px-3 py-1.5 rounded-lg bg-parchment-100 hover:bg-sage-100 border border-[#dfd0b5] text-xs font-semibold text-slatewarm-900 transition">${o}</button>`).join('')}
+          </div>
+          <p id="trap-exp-${i}" class="hidden text-xs pt-1"></p>
+        </div>
+      `).join('');
+    }
+    function checkTrap(qi, oi, btn) {
+      const item = TRAP_ITEMS[qi];
+      const exp = document.getElementById(`trap-exp-${qi}`);
+      exp.classList.remove('hidden');
+      if (oi === item.ans) {
+        btn.className = 'text-left px-3 py-1.5 rounded-lg bg-sage-700 text-white text-xs font-semibold';
+        exp.className = 'text-xs pt-1 text-sage-800 font-medium';
+        exp.textContent = `✅ ${item.exp}`;
+        if (!trapSolved.has(qi)) {
+          trapSolved.add(qi);
+          document.getElementById('trap-score').textContent = `${trapSolved.size} / ${TRAP_ITEMS.length}`;
+          refreshPreplyPreview();
+          if (trapSolved.size === TRAP_ITEMS.length && typeof confetti === 'function') confetti({ particleCount: 50, spread: 60, origin: { y: 0.7 } });
+        }
+      } else {
+        btn.className = 'text-left px-3 py-1.5 rounded-lg bg-autumn-100 text-autumn-900 border border-autumn-300 text-xs font-semibold';
+        exp.className = 'text-xs pt-1 text-autumn-800';
+        exp.textContent = `💡 Try the other option!`;
+      }
+    }
+
+    const IPM_PAIRS = [
+      { base: "bend / flex", pp: "piegarsi / flettersi" },
+      { base: "unless", pp: "a meno che non" },
+      { base: "provided that", pp: "purché" },
+      { base: "unlike", pp: "a differenza di" },
+      { base: "competition", pp: "concorrenza" },
+      { base: "tolerance", pp: "tolleranza" },
+      { base: "shut down", pp: "fermare un impianto" },
+      { base: "reinvest", pp: "reinvestire" }
+    ];
+    let ipmSelected = null, ipmMoves = 0, ipmMatched = new Set();
+    function initIrregularMatch() {
+      ipmSelected = null; ipmMoves = 0; ipmMatched = new Set();
+      document.getElementById('ipm-moves').textContent = 'Moves: 0';
+      document.getElementById('ipm-status').textContent = '';
+      const cards = [];
+      IPM_PAIRS.forEach((p, idx) => {
+        cards.push({ id: idx, type: 'base', label: p.base });
+        cards.push({ id: idx, type: 'pp', label: p.pp });
+      });
+      const shuffled = sbShuffle(cards);
+      document.getElementById('ipm-grid').innerHTML = shuffled.map((card, cIdx) => `
+        <button id="ipm-card-${cIdx}" onclick="pickIpm(${cIdx}, ${card.id}, '${card.type}', '${card.label.replace(/'/g, "\'")}')"
+          class="p-3 rounded-xl border text-xs sm:text-sm font-semibold transition text-center ${card.type === 'base' ? 'bg-sage-50 border-sage-200 text-sage-900' : 'bg-autumn-50 border-autumn-200 text-autumn-900'} hover:shadow-sm">
+          ${card.label}
+        </button>
+      `).join('');
+    }
+    function pickIpm(cIdx, pairId, type, label) {
+      if (ipmMatched.has(pairId)) return;
+      const btn = document.getElementById(`ipm-card-${cIdx}`);
+      if (!ipmSelected) {
+        ipmSelected = { cIdx, pairId, type, btn };
+        btn.classList.add('ring-2', 'ring-sage-700');
+        return;
+      }
+      if (ipmSelected.cIdx === cIdx) return;
+      ipmMoves++;
+      document.getElementById('ipm-moves').textContent = `Moves: ${ipmMoves}`;
+      if (ipmSelected.pairId === pairId && ipmSelected.type !== type) {
+        ipmMatched.add(pairId);
+        ipmSelected.btn.className = 'p-3 rounded-xl border text-xs sm:text-sm font-semibold text-center bg-sage-700 text-white border-sage-700 opacity-80 cursor-default';
+        btn.className = 'p-3 rounded-xl border text-xs sm:text-sm font-semibold text-center bg-sage-700 text-white border-sage-700 opacity-80 cursor-default';
+        if (type === 'base') speakText(label);
+        ipmSelected = null;
+        refreshPreplyPreview();
+        if (ipmMatched.size === IPM_PAIRS.length) {
+          document.getElementById('ipm-status').textContent = `🎉 All ${IPM_PAIRS.length} pairs matched in ${ipmMoves} moves!`;
+          if (typeof confetti === 'function') confetti({ particleCount: 60, spread: 65, origin: { y: 0.7 } });
+        }
+      } else {
+        const prevBtn = ipmSelected.btn;
+        prevBtn.classList.remove('ring-2', 'ring-sage-700');
+        ipmSelected = null;
+      }
+    }
+
+    const BOSS_ITEMS = [
+      { q: "1. _____ the sensor detects excessive acceleration, the emergency brakes stop the train.", opts: ["If", "Unless", "In case"], ans: 0, exp: "Trap! 'Unless' = 'if NOT'. Brakes stop the train ONLY IF the sensor detects a problem!" },
+      { q: "2. _____ the client approves the budget this week, we won't start building the ride.", opts: ["Unless", "If", "When"], ans: 0, exp: "'Unless' = 'If the client DOESN'T approve...', we won't start!" },
+      { q: "3. Last week in Paris we worked 8 a.m. to 5 p.m. If we _____ more free time, we would have visited the Eiffel Tower.", opts: ["had had", "had", "have had"], ans: 0, exp: "Double 'had' in Type 3! Helper 'had' + V3 of 'have' ('had') = 'If we had had more free time'!" },
+      { q: "4. Bring a waterproof jacket to London _____ it rains!", opts: ["in case", "if", "unless"], ans: 0, exp: "'In case' = pack it BEFORE you leave as a precaution ('per sicurezza')." },
+      { q: "5. I don't know the exact pressure value right now. If I _____ it, I would tell you immediately.", opts: ["knew", "know", "had known"], ans: 0, exp: "Reality right now = 'I don't know' → imaginary present (Type 2) = Past Simple 'knew'." },
+      { q: "6. [Lesson 01 + 02 Check] I _____ in this industry since 2024, and this month I _____ a ride for Universal UK.", opts: ["have worked / am designing", "am working / design", "worked / have designed"], ans: 0, exp: "'Since 2024' = Present Perfect ('have worked'); 'this month' = temporary project in Present Continuous ('am designing')!" },
+      { q: "7. [Lesson 01 + 03 Check] We _____ the stress calculations yet — if we don't finish by Friday, we _____ the deadline!", opts: ["haven't finished / will miss", "didn't finish / would miss", "don't finish / missed"], ans: 0, exp: "'Yet' = Present Perfect ('haven't finished'); real Friday deadline = Type 1 ('will miss')." },
+      { q: "8. What _____ last Tuesday in Paris if the pneumatic cylinder test _____?", opts: ["would have happened / had failed", "would happen / failed", "will happen / fails"], ans: 0, exp: "'Last Tuesday' = finished past (Type 3 reversed question): 'What would have happened if ... had failed?'" },
+      { q: "9. [Mixed Boss: Past → Now] If I _____ engineering at university, I wouldn't be a structural engineer today!", opts: ["hadn't studied", "didn't study", "haven't studied"], ans: 0, exp: "University was in the finished PAST ('If I hadn't studied' = Type 3), affecting your job TODAY ('wouldn't be' = Type 2)!" },
+      { q: "10. [Mixed Boss: Now → Past] I don't speak French. If I _____ French, I wouldn't have eaten only at Italian restaurants in Paris last week!", opts: ["spoke", "had spoken", "speak"], ans: 0, exp: "Not speaking French is STILL true today ('If I spoke French' = Type 2), affecting Paris LAST WEEK ('wouldn't have eaten' = Type 3)!" }
+    ];
+    let bossSolved = new Set();
+    function renderBoss() {
+      const c = document.getElementById('boss-container');
+      c.innerHTML = BOSS_ITEMS.map((item, i) => `
+        <div class="sanctuary-subcard rounded-2xl p-4 space-y-2">
+          <p class="text-xs sm:text-sm font-semibold text-slatewarm-900">${item.q}</p>
+          <div class="flex flex-wrap gap-1.5">
+            ${item.opts.map((o, oi) => `<button onclick="checkBoss(${i}, ${oi}, this)" class="boss-opt-${i} px-3 py-1 rounded-lg bg-parchment-100 hover:bg-autumn-100 border border-[#dfd0b5] text-xs font-semibold text-stone-800 transition">${o}</button>`).join('')}
+          </div>
+          <p id="boss-exp-${i}" class="hidden text-xs pt-1"></p>
+        </div>
+      `).join('');
+    }
+    function checkBoss(qi, oi, btn) {
+      const item = BOSS_ITEMS[qi];
+      const exp = document.getElementById(`boss-exp-${qi}`);
+      exp.classList.remove('hidden');
+      if (oi === item.ans) {
+        btn.className = `boss-opt-${qi} px-3 py-1 rounded-lg bg-sage-700 text-white text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-sage-800 font-medium';
+        exp.textContent = `✅ ${item.exp}`;
+        if (!bossSolved.has(qi)) {
+          bossSolved.add(qi);
+          document.getElementById('boss-score').textContent = `${bossSolved.size} / ${BOSS_ITEMS.length}`;
+          refreshPreplyPreview();
+          if (bossSolved.size === BOSS_ITEMS.length && typeof confetti === 'function') confetti({ particleCount: 80, spread: 70, origin: { y: 0.7 } });
+        }
+      } else {
+        btn.className = `boss-opt-${qi} px-3 py-1 rounded-lg bg-autumn-100 text-autumn-900 border border-autumn-300 text-xs font-semibold`;
+        exp.className = 'text-xs pt-1 text-autumn-800';
+        exp.textContent = `💡 Read the time clue carefully and try again!`;
+      }
+    }
+
+    function buildPreplyReport() {
+      const now = new Date().toLocaleString();
+      const note = (document.getElementById('preply-student-note')?.value || '').trim();
+      const lines = [
+        '🍂 MATTIA M. — LESSON 03 IF CLAUSES & BOSS CHALLENGE REPORT',
+        '============================================================',
+        `👤 Student: ${LESSON_CONFIG.studentName}`,
+        `📅 Completed: ${now}`,
+        `📘 Lesson: ${LESSON_CONFIG.lessonNumber} (${LESSON_CONFIG.lessonDate})`,
+        '',
+        '📊 Activity Scores:',
+        `• Activity 1 (If-Clause Sentence Builder): ${sbSolved.size} / ${SB_ITEMS.length}`,
+        `• Activity 2 (Type 0, 1, 2, 3 Precision): ${ppdSolved.size} / ${PPD_ITEMS.length}`,
+        `• Activity 3 (Fix Today's Class Mistakes): ${trapSolved.size} / ${TRAP_ITEMS.length}`,
+        `• Activity 4 (Engineering EN-IT Match): ${ipmMatched.size} / ${IPM_PAIRS.length} (Moves: ${ipmMoves})`,
+        `• Activity 5 (🔥 Boss & Cumulative Challenge): ${bossSolved.size} / ${BOSS_ITEMS.length}`,
+        `• Tab 5 (Lesson 03 Quiz): ${quizAnswered.size} / ${QUIZ_QUESTIONS.length}`
+      ];
+      if (note) {
+        lines.push('', `💬 My 4 Conditional Homework Sentences:`, note);
+      }
+      return lines.join('\n');
+    }
+
+    function refreshPreplyPreview() {
+      const ta = document.getElementById('preply-report-preview');
+      if (ta) ta.value = buildPreplyReport();
+    }
+
+    async function copyAndOpenPreply() {
+      refreshPreplyPreview();
+      const text = buildPreplyReport();
+      const toast = document.getElementById('preply-toast');
+      try {
+        await navigator.clipboard.writeText(text);
+        if (toast) toast.textContent = '✅ Copied! Paste in Preply chat (Ctrl+V).';
+      } catch (e) {
+        const ta = document.getElementById('preply-report-preview');
+        if (ta) { ta.select(); document.execCommand('copy'); }
+        if (toast) toast.textContent = '✅ Report selected & copied! Paste in Preply.';
+      }
+      window.open('https://preply.com/en/messages', '_blank', 'noopener');
+    }
+
+    function downloadPreplyReport() {
+      refreshPreplyPreview();
+      const text = buildPreplyReport();
+      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Mattia_Lesson03_If_Clauses_Report.txt';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initHeaderAndHero();
+      renderTranscript();
+      renderVocabGrid();
+      renderFixesAndPlaces();
+      renderFlashcard();
+      renderQuiz();
+      sbLoad();
+      renderPpd();
+      renderTraps();
+      initIrregularMatch();
+      renderBoss();
+      refreshPreplyPreview();
+      if (LESSON_CONFIG.defaultSpotlightKey) inspectVocab(LESSON_CONFIG.defaultSpotlightKey);
+      rebuildLeaves();
+      animateLeaves();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
