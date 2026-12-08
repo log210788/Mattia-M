@@ -2,9 +2,171 @@
   "use strict";
 
   const VALUES = [100, 200, 300, 400, 500];
-  const STORAGE_KEY = "preply_mattia_jeopardy_state_v3";
+  const STORAGE_KEY = "preply_mattia_jeopardy_state_v4";
 
   const PRESET_DECKS = {
+    mattia_lesson05: {
+      name: "Lesson 05 Today: Master Recap & Dec 6 Upgrades",
+      categories: [
+        {
+          title: "Dec 6 Retest (Fix It!)",
+          clues: [
+            {
+              clue: "Fix the purpose verb:\n\"Tomorrow I'll go to the market FOR BUY a present!\"",
+              answer: "\"Tomorrow I'll go to the market TO BUY a present!\"\n(Purpose = TO + base verb, never 'for + verb'!)",
+              italian: "Per esprimere lo scopo ('per fare qualcosa'), usa sempre TO + verbo base ('to buy')."
+            },
+            {
+              clue: "Fix the Italian food rule:\n\"Never BROKE the spaghetti when you put it in the water FOR COOK!\"",
+              answer: "\"Never BREAK (or Don't BREAK) the spaghetti when you put it in the water TO COOK!\"",
+              italian: "Dopo don't / never usa V1 ('break'), più 'to cook' per lo scopo."
+            },
+            {
+              clue: "Fix the preposition Trap:\n\"If I changed my job, I would try TO ENTRY IN automotive.\"",
+              answer: "\"If I changed my job, I would probably ENTER the automotive industry.\"\n(No 'in' or 'to' after 'enter'!)",
+              italian: "Il verbo 'enter' non vuole MAI 'in' o 'to': 'enter the automotive industry'."
+            },
+            {
+              clue: "Fix both Italian false friends:\n\"FOR THIS MOTIVATION, we visited the PRINCIPAL cities in Greece.\"",
+              answer: "\"FOR THIS REASON, we visited the MAIN cities (or POPULAR TOURIST SPOTS) in Greece.\"",
+              italian: "'Per questa motivazione' = for this reason • 'principali' = main / popular tourist spots."
+            },
+            {
+              clue: "Fix both past verbs:\n\"In 2024 Inter WIN the Cup, though Mercedes WON'T CAME to Oxford in 2020.\"",
+              answer: "\"In 2024 Inter WON the Cup, though Mercedes DIDN'T COME to Oxford in 2020.\"",
+              italian: "Passato affermativo = V2 ('won'); passato negativo = 'didn't + V1' ('didn't come')."
+            }
+          ]
+        },
+        {
+          title: "Past vs. Pres. Perfect",
+          clues: [
+            {
+              clue: "Complete the Christmas check:\n\"Christmas is in two weeks, and I _____ (not / buy) any presents yet!\"",
+              answer: "\"...and I HAVEN'T BOUGHT any presents YET!\"\n(Open time window up to now + 'yet' = Present Perfect.)",
+              italian: "Finestra temporale ancora aperta + 'yet' → 'haven't bought'."
+            },
+            {
+              clue: "Choose the right form:\n\"I (am living / have lived) in Verona since I was born.\"",
+              answer: "\"I HAVE LIVED in Verona since I was born.\"",
+              italian: "Con 'since' e 'for' (dal passato fino ad oggi) usa il Present Perfect."
+            },
+            {
+              clue: "Fix the extra word:\n\"I have visited London FOR once.\"",
+              answer: "\"I have visited London ONCE.\" (Never put 'for' before once / twice!)",
+              italian: "Mai usare 'for' davanti a once, twice, three times."
+            },
+            {
+              clue: "Complete the drawer question:\n\"I bought two new T-shirts this year, though I _____ (not / wear) them yet.\"",
+              answer: "\"...though I HAVEN'T WORN them yet!\" (wear – wore – worn)",
+              italian: "Participio passato di wear: wear – wore – worn → 'haven't worn'."
+            },
+            {
+              clue: "Explain the difference:\n1) \"I didn't visit Big Ben inside.\"\n2) \"I haven't visited Tokyo yet.\"",
+              answer: "1 = About your finished school trip to London (Past Simple)\n2 = In your life up to today — still open for the future! (Present Perfect)",
+              italian: "1 = Viaggio passato concluso; 2 = Esperienza nella vita fino ad oggi (ancora aperta!)."
+            }
+          ]
+        },
+        {
+          title: "The 4 Future Tools",
+          clues: [
+            {
+              clue: "Official train timetable:\n\"Our train from Verona to Milan _____ (leave) at 09:20 tomorrow.\"",
+              answer: "\"Our train LEAVES at 09:20 tomorrow.\" (Present Simple for timetables!)",
+              italian: "Per orari ufficiali di treni, voli e partite usa il Present Simple ('leaves')."
+            },
+            {
+              clue: "Make it negative:\n\"Tomorrow is Wednesday, so I _____ (not / going to) sleep in!\"",
+              answer: "\"...so I'M NOT GOING TO sleep in!\" (Just add 'not' after am/is/are — no 'don't'!)",
+              italian: "Negativa di be going to: am not / isn't / aren't going to."
+            },
+            {
+              clue: "Visible sensor evidence right now:\n\"Look at the acceleration graph! The safety alarm _____ (go off)!\"",
+              answer: "\"The safety alarm IS GOING TO GO OFF!\" (Evidence right in front of your eyes!)",
+              italian: "Previsione basata su dati o prove visibili ora → 'is going to'."
+            },
+            {
+              clue: "Future Time Clause (Magnet Rule!):\n\"As soon as we _____ (finish) the yard test, we _____ (ship) the ride to England.\"",
+              answer: "\"As soon as we FINISH the yard test, we WILL SHIP the ride to England.\"",
+              italian: "Mai mettere 'will' dopo when / as soon as / until → Present Simple ('finish')!"
+            },
+            {
+              clue: "Compare these 2 plans:\n1) \"Tonight at 8, I'm having dinner with Luca.\"\n2) \"This week, I'm going to buy my parents' gift.\"",
+              answer: "1 = Fixed calendar arrangement (time & friend set)\n2 = Personal intention decided in your head",
+              italian: "1 = Appuntamento già fissato in agenda; 2 = Intenzione personale già decisa."
+            }
+          ]
+        },
+        {
+          title: "Continuous & If Clauses",
+          clues: [
+            {
+              clue: "Stative vs. Action check:\n\"Right now we (are restyling / restyle) Mario Kart — (do you understand / are you understanding)?\"",
+              answer: "\"Right now we ARE RESTYLING Mario Kart — DO YOU UNDERSTAND?\"",
+              italian: "'Restyle' = azione in corso (-ing); 'understand' = verbo stativo (Present Simple)."
+            },
+            {
+              clue: "First Conditional negative:\n\"If the attraction _____ (not / pass) inspection, it won't open in April.\"",
+              answer: "\"If the attraction DOESN'T PASS inspection, it won't open in April.\"",
+              italian: "Terza persona singolare ('the attraction' = it) → 'doesn't pass'."
+            },
+            {
+              clue: "Rewrite with UNLESS:\n\"If we don't lower the pressure, the G-force will be too high.\"",
+              answer: "\"UNLESS we lower the pressure, the G-force will be too high.\" (No 'don't' after unless!)",
+              italian: "'Unless' significa già 'se non' → verbo positivo subito dopo!"
+            },
+            {
+              clue: "Second Conditional Offer:\n\"If Universal Studios _____ (ask) you to live in Oxford for 6 months, what would you say?\"",
+              answer: "\"If Universal Studios ASKED me to live in Oxford, I would...\"",
+              italian: "Tipo 2 (ipotesi immaginaria): If + Past Simple ('asked'), would + V1."
+            },
+            {
+              clue: "Third Conditional (University History):\n\"If I _____ (not / study) engineering, I _____ (choose) another career.\"",
+              answer: "\"If I HADN'T STUDIED engineering, I WOULD HAVE CHOSEN another career.\"",
+              italian: "Tipo 3 (passato alternativo): If + had + V3, would have + V3 ('chosen')."
+            }
+          ]
+        },
+        {
+          title: "Christmas, F1 & UK Vocab",
+          clues: [
+            {
+              clue: "What do British people call 'vin brûlé' at a Christmas market?",
+              answer: "MULLED WINE (or the German word, Glühwein)!",
+              italian: "Vin brûlé = mulled wine!"
+            },
+            {
+              clue: "When Inter won Serie A in Milan, you watched two big celebrations:\n1) la premiazione = ?\n2) la sfilata vittoria = ?",
+              answer: "1) The AWARD CEREMONY (lifting the trophy/cup)\n2) The VICTORY PARADE!",
+              italian: "Premiazione = award ceremony • Sfilata della vittoria = victory parade."
+            },
+            {
+              clue: "Use ELABORATE ON correctly in an English sentence!",
+              answer: "e.g., \"Can you ELABORATE ON what happened at the factory?\"\n(= explain a story or idea in fuller detail!)",
+              italian: "'Elaborate on' = spiegare più nel dettaglio (NON elaborare i dati!)."
+            },
+            {
+              clue: "What does 'sleep in' mean — and what does 'stay in a drawer' mean?",
+              answer: "'Sleep in' = sleep late on a holiday morning!\n'Stay in a drawer' = something you bought and never use!",
+              italian: "'Sleep in' = dormire fino a tardi • 'Stay in a drawer' = restare chiuso in un cassetto."
+            },
+            {
+              clue: "What is the British idiom with 'pigs' for something 100% impossible?",
+              answer: "\"When pigs fly!\" (or \"Pigs might fly!\")",
+              italian: "'Quando gli asini voleranno!' = qualcosa di impossibile."
+            }
+          ]
+        }
+      ],
+      final: {
+        category: "5-PILLAR ROADMAP CHAMPION",
+        clue: "Speak for 60 seconds combining ALL 5 PILLARS:\n1) Something you DID during your 4-day holiday (Past Simple)\n2) Something you HAVEN'T DONE YET before Christmas (Present Perfect)\n3) A ride you ARE WORKING ON right now (Present Continuous)\n4) What you ARE GOING TO DO tomorrow at work (Future)\n5) What you WOULD DO if Ferrari F1 called you tomorrow! (Type 2)",
+        answer: "100% of Mattia's Day-1 Grammar Roadmap conquered!",
+        italian: "Tutti e 5 i pilastri della tua roadmap usati insieme in conversazione reale!"
+      }
+    },
+
     mattia_lesson04: {
       name: "Lesson 04: If Clauses & The Future",
       categories: [
@@ -494,8 +656,8 @@
 
   // State
   let state = {
-    deckKey: "mattia_lesson04",
-    deck: structuredClone(PRESET_DECKS.mattia_lesson04),
+    deckKey: "mattia_lesson05",
+    deck: structuredClone(PRESET_DECKS.mattia_lesson05),
     usedTiles: {},
     dailyDoubleKey: "3-2",
     players: [

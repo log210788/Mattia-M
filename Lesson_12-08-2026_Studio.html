@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mattia M. • Lesson 05 Live Studio — Future Lock-In, Dec 6 Retest &amp; Full Roadmap Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f5ee;
+      --card: #fffdf9;
+      --sub: #f3ede2;
+      --border: #dfd4bf;
+      --text: #202724;
+      --muted: #56615b;
+      --sage: #386352;
+      --sage-light: #e5f0eb;
+      --amber: #b86026;
+      --amber-light: #fbeee3;
+      --navy: #1f364f;
+      --navy-light: #e6eef7;
+      --red: #b93838;
+      --red-light: #fdeaea;
+      --gold: #d99b26;
+      --scale: 1;
+    }
+
+    body.zoom-lg { font-size: 112%; }
+    body.zoom-xl { font-size: 125%; }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #eee4d1 0%, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 253, 249, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-pill {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--sage), #244236);
+      color: #fff;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(56, 99, 82, 0.25);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 9px 14px;
+      border-radius: 11px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--sage);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(56, 99, 82, 0.22);
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-pill {
+      border: 1px solid var(--border);
+      background: var(--sub);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.16s ease;
+    }
+
+    .ctrl-pill:hover {
+      border-color: var(--amber);
+      background: var(--amber-light);
+    }
+
+    .score-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--amber-light);
+      color: var(--amber);
+      border: 1px solid #eccbb2;
+    }
+
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 22px 20px 68px;
+    }
+
+    .panel { display: none; }
+    .panel.active { display: block; animation: fadeIn 0.22s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-banner {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 6px 20px rgba(36, 43, 40, 0.04);
+    }
+
+    .hero-banner h2 {
+      margin: 0 0 6px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.85rem;
+    }
+
+    .hero-banner p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+      max-width: 790px;
+    }
+
+    .roadmap-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .step-chip {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--sub);
+      color: var(--muted);
+    }
+
+    .step-chip.done {
+      background: var(--sage-light);
+      border-color: #b7d4c6;
+      color: var(--sage);
+    }
+
+    .step-chip.now {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #fff;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 15px;
+      border-radius: 11px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .btn:hover { border-color: var(--sage); }
+    .btn-primary { background: var(--sage); border-color: var(--sage); color: #fff; }
+    .btn-amber { background: var(--amber); border-color: var(--amber); color: #fff; }
+
+    /* TAB 1: RETEST BLITZ CARDS */
+    .retest-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 860px) { .retest-grid { grid-template-columns: 1fr; } }
+
+    .retest-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+    }
+
+    .retest-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--amber);
+    }
+
+    .slip-box {
+      background: var(--red-light);
+      border-left: 4px solid var(--red);
+      padding: 12px 14px;
+      border-radius: 11px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: #7c1f1f;
+    }
+
+    .upgrade-reveal {
+      display: none;
+      background: var(--sage-light);
+      border-left: 4px solid var(--sage);
+      padding: 13px 15px;
+      border-radius: 11px;
+      font-size: 1rem;
+      color: #1c3d30;
+    }
+
+    .upgrade-reveal.open { display: block; animation: fadeIn 0.2s ease; }
+
+    .it-note {
+      margin-top: 6px;
+      font-size: 0.85rem;
+      color: #4b5751;
+      font-style: italic;
+    }
+
+    body.hide-it .it-note { display: none !important; }
+
+    /* TAB 2: MATRIX & 5-PILLAR MAP */
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 860px) { .matrix-grid { grid-template-columns: 1fr; } }
+
+    .matrix-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .matrix-card h3 {
+      margin: 6px 0 8px;
+      font-size: 1.22rem;
+      color: var(--navy);
+    }
+
+    .formula-pill {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      background: var(--navy-light);
+      color: var(--navy);
+      padding: 5px 11px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .example-line {
+      background: var(--sub);
+      padding: 10px 13px;
+      border-radius: 10px;
+      font-size: 0.96rem;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    .equal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 860px) { .equal-grid { grid-template-columns: 1fr; } }
+
+    .equal-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      cursor: pointer;
+      transition: border-color 0.16s ease;
+    }
+    .equal-card:hover { border-color: var(--amber); }
+
+    .equal-q {
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .equal-a {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    .equal-card.open .equal-a { display: block; }
+
+    .pillar-table-wrap {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      overflow-x: auto;
+    }
+
+    table.pillar-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    table.pillar-table th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      padding: 13px 15px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    table.pillar-table td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    table.pillar-table tr:nth-child(even) td { background: #faf7f0; }
+
+    /* TAB 3: QUIZ */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+    @media (max-width: 880px) { .quiz-grid { grid-template-columns: 1fr; } }
+
+    .quiz-item {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .quiz-context {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--amber);
+      margin-bottom: 5px;
+    }
+
+    .quiz-prompt {
+      font-size: 1.04rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .opt-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .opt-btn {
+      border: 1.5px solid var(--border);
+      background: var(--sub);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .opt-btn:hover { border-color: var(--navy); }
+    .opt-btn.correct { background: var(--sage); border-color: var(--sage); color: #fff; }
+    .opt-btn.wrong { background: var(--red-light); border-color: var(--red); color: var(--red); text-decoration: line-through; }
+
+    .quiz-explain {
+      display: none;
+      margin-top: 11px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--sage-light);
+      color: #1e4234;
+      font-size: 0.88rem;
+    }
+    .quiz-explain.show { display: block; }
+
+    /* TAB 4: JEOPARDY */
+    .jeopardy-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 11px;
+    }
+    @media (max-width: 900px) { .jeopardy-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .j-cat {
+      background: var(--navy);
+      color: #fff;
+      padding: 13px 10px;
+      border-radius: 13px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 0.84rem;
+      min-height: 60px;
+      display: grid;
+      place-items: center;
+    }
+
+    .j-tile {
+      background: linear-gradient(145deg, #2b4868, #1c3148);
+      color: #ffd670;
+      border: 2px solid #3c5f85;
+      border-radius: 13px;
+      padding: 20px 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.55rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .j-tile:hover:not(.used) {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(28, 49, 72, 0.28);
+      border-color: #ffd670;
+    }
+    .j-tile.used {
+      background: #e9e3d7;
+      border-color: #d6cdbc;
+      color: #9e9689;
+      text-decoration: line-through;
+      cursor: default;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 30, 28, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      place-items: center;
+      z-index: 60;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: grid; }
+
+    .modal-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      max-width: 720px;
+      width: 100%;
+      padding: 26px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .clue-box {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.45;
+      padding: 18px;
+      background: var(--sub);
+      border-radius: 14px;
+      margin: 14px 0;
+      white-space: pre-line;
+    }
+
+    .ans-box {
+      display: none;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--sage-light);
+      border-left: 4px solid var(--sage);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #1a3c2f;
+      margin-bottom: 16px;
+      white-space: pre-line;
+    }
+    .ans-box.visible { display: block; }
+
+    /* TAB 5: SPEAKING ARENA & VOCAB */
+    .arena-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 860px) { .arena-grid { grid-template-columns: 1fr; } }
+
+    .prompt-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .prompt-card h3 {
+      margin: 0;
+      font-size: 1.18rem;
+      color: var(--navy);
+    }
+
+    .target-checks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 4px;
+    }
+
+    .check-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--sub);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+    .check-chip input { accent-color: var(--sage); }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 760px) { .vocab-grid { grid-template-columns: 1fr; } }
+
+    .vocab-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .vocab-en { font-weight: 800; font-size: 1.05rem; color: var(--navy); }
+    .vocab-it { font-weight: 700; font-size: 0.9rem; color: var(--sage); }
+  </style>
+</head>
+<body class="zoom-lg">
+
+  <header>
+    <div class="brand">
+      <div class="logo-pill">M</div>
+      <div>
+        <h1>Mattia M. • Lesson 05 Live Studio</h1>
+        <p>Tue, Dec 8, 2026 (Festa dell'Immacolata) • Future Forms Lock-In + Full Roadmap Master Recap</p>
+      </div>
+    </div>
+
+    <nav class="nav-tabs">
+      <button class="tab-btn active" onclick="switchPanel('retest', this)">1. Dec 6 Retest</button>
+      <button class="tab-btn" onclick="switchPanel('matrix', this)">2. Future &amp; 5-Pillar Map</button>
+      <button class="tab-btn" onclick="switchPanel('switchboard', this)">3. Tense Switchboard (12)</button>
+      <button class="tab-btn" onclick="switchPanel('jeopardy', this)">4. Master Jeopardy</button>
+      <button class="tab-btn" onclick="switchPanel('arena', this)">5. Conversation &amp; Vocab</button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="ctrl-pill" onclick="cycleZoom()" id="zoomBtn" title="Make text larger for screen sharing">🔍 Text: Large (A+)</button>
+      <button class="ctrl-pill" onclick="toggleItalian()" id="itBtn">🇮🇹 IT Hints: On</button>
+      <a class="ctrl-pill" href="./jeopardy.html" target="_blank">🎮 Full Jeopardy ↗</a>
+      <a class="ctrl-pill" href="./index.html" target="_blank">🏛️ Sanctuary ↗</a>
+      <div class="score-pill">⭐ <span id="scoreDisplay">0</span> pts</div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= TAB 1: DEC 6 RETEST BLITZ ================= -->
+    <section class="panel active" id="panel-retest">
+      <div class="hero-banner">
+        <div>
+          <h2>🔁 Warm-Up Blitz: Always Retesting Sunday's 8 Live Upgrades!</h2>
+          <p>Last Sunday you went <strong>12/12 on Millionaire</strong>! Before we complete your 5-pillar roadmap, fix each spoken sentence from Sunday's conversation and explain the rule.</p>
+          <div class="roadmap-bar">
+            <span class="step-chip done">L01 Present Perfect ✅</span>
+            <span class="step-chip done">L02 Present Continuous ✅</span>
+            <span class="step-chip done">L03 If Clauses (0–3) ✅</span>
+            <span class="step-chip done">L04 €56M &amp; False Friends ✅</span>
+            <span class="step-chip now">L05 Today: Future Matrix + Full Master Recap 🎯</span>
+          </div>
+        </div>
+        <button class="btn btn-primary" onclick="revealAllRetests()">👀 Reveal All Answers</button>
+      </div>
+
+      <div class="retest-grid" id="retestContainer"></div>
+    </section>
+
+    <!-- ================= TAB 2: 4 FUTURE FORMS & 5-PILLAR MASTER MAP ================= -->
+    <section class="panel" id="panel-matrix">
+      <div class="hero-banner">
+        <div>
+          <h2>🚀 Part A: The 4 Future Forms — "When Did You Decide &amp; How Fixed Is It?"</h2>
+          <p>In Italian, <em>futuro semplice</em> or <em>presente</em> covers everything. In English, you pick one of <strong>4 precision tools</strong> based on when you decided and what evidence you have.</p>
+        </div>
+      </div>
+
+      <div class="matrix-grid">
+        <div class="matrix-card">
+          <span class="retest-tag">1️⃣ Decided 0 Seconds Ago • Promise • Opinion</span>
+          <h3>WILL / WON'T + Base Verb (V1)</h3>
+          <div class="formula-pill">(+) will probably + V1 &nbsp;|&nbsp; (-) probably won't + V1</div>
+          <div>Use for <strong>spontaneous decisions right now</strong>, offers/promises, or predictions with <em>I think / probably</em>.</div>
+          <div class="example-line">💬 "You can't open the PDF? Wait — I<strong>'ll send</strong> it again right now."</div>
+          <div class="example-line">💬 "I <strong>will surprise</strong> my parents." • "I <strong>probably won't</strong> go abroad."</div>
+          <div class="it-note">🇮🇹 Decisione presa sul momento, promessa o opinione (con think / probably).</div>
+        </div>
+
+        <div class="matrix-card">
+          <span class="retest-tag">2️⃣ Personal Intention • Visible Sensor Evidence</span>
+          <h3>AM / IS / ARE + GOING TO + V1</h3>
+          <div class="formula-pill">Negative: I'm NOT / isn't / aren't going to + V1 (NO don't!)</div>
+          <div>Use when you <strong>already decided in your head</strong> before now, OR when you <strong>see physical evidence right now</strong>!</div>
+          <div class="example-line">💬 Intention: "Tomorrow, I<strong>'m going to look</strong> for my parents' gift."</div>
+          <div class="example-line">💬 Evidence: "Look at the clouds / sensor curve — it<strong>'s going to</strong> peak!"</div>
+          <div class="it-note">🇮🇹 Intenzione già decisa ("ho intenzione di...") oppure prova visibile davanti ai tuoi occhi!</div>
+        </div>
+
+        <div class="matrix-card">
+          <span class="retest-tag">3️⃣ 100% Fixed Calendar Arrangement</span>
+          <h3>PRESENT CONTINUOUS (am / is / are + -ing)</h3>
+          <div class="formula-pill">Time, Place, Tickets, or People Already Agreed</div>
+          <div>Use when a personal plan is <strong>locked onto your calendar</strong> (and as the natural shortcut instead of <em>"going to go"</em>!).</div>
+          <div class="example-line">💬 "On Saturday at 8:00, I<strong>'m having</strong> dinner with my friends in Verona."</div>
+          <div class="example-line">💬 "Next month, I<strong>'m going</strong> to Milan for the Inter match."</div>
+          <div class="it-note">🇮🇹 Programma già fissato in agenda con orario, biglietti o altre persone.</div>
+        </div>
+
+        <div class="matrix-card">
+          <span class="retest-tag">4️⃣ Official Timetables &amp; Future Time Clauses</span>
+          <h3>PRESENT SIMPLE (verb / verb-s)</h3>
+          <div class="formula-pill">NO "WILL" after: when • as soon as • after • before • until</div>
+          <div>Use for <strong>public schedules</strong> (trains, flights, park openings) AND inside <strong>future time clauses</strong> (same Magnet Rule as <em>If</em>!).</div>
+          <div class="example-line">💬 Timetable: "My train to Milan <strong>leaves</strong> at 09:20." • "The ride <strong>opens</strong> in April."</div>
+          <div class="example-line">💬 Time Clause: "<strong>As soon as</strong> we <strong>finish</strong> the test, we <strong>will ship</strong> the ride."</div>
+          <div class="it-note">🇮🇹 Orari ufficiali + dopo when / as soon as / until (mai usare "will" subito dopo queste parole!).</div>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin:16px 0 10px;">⚖️ Mattia's "Are They Equal?" Boundary Checks (Click Any Card!)</h3>
+      <div class="equal-grid">
+        <div class="equal-card" onclick="this.classList.toggle('open')">
+          <div class="equal-q"><span>1. "I'm meeting Luca" vs. "I'm going to meet Luca" — equal?</span><span>▼</span></div>
+          <div class="equal-a">
+            <strong>80% close, 1 clear boundary:</strong><br>
+            • <strong>Present Continuous</strong> (<em>I'm meeting Luca at 8 p.m.</em>) = Luca already knows; time/place set!<br>
+            • <strong>be going to</strong> (<em>I'm going to call Luca this week</em>) = Intention in your head; you haven't texted him a time yet.
+          </div>
+        </div>
+
+        <div class="equal-card" onclick="this.classList.toggle('open')">
+          <div class="equal-q"><span>2. "FOR + Noun" vs. "TO + Verb" (Purpose Rule!)</span><span>▼</span></div>
+          <div class="equal-a">
+            <strong>Look at the very next word:</strong><br>
+            • Next word is a <strong>THING / NOUN</strong> → use <strong>FOR</strong>: <em>"go out <strong>for dinner</strong> / <strong>for a drink</strong>"</em><br>
+            • Next word is an <strong>ACTION VERB</strong> → use <strong>TO + V1</strong>: <em>"go to the market <strong>to buy</strong> a gift"</em> • <em>"boiling water <strong>to cook</strong> pasta"</em> (NEVER <s>for buy / for cook / for drinking</s>!)
+          </div>
+        </div>
+
+        <div class="equal-card" onclick="this.classList.toggle('open')">
+          <div class="equal-q"><span>3. "I didn't buy gifts" vs. "I haven't bought gifts yet" — equal?</span><span>▼</span></div>
+          <div class="equal-a">
+            • <strong>Present Perfect (<em>I haven't bought gifts yet</em>)</strong> = Christmas is still coming! The time window is <strong>still open right now</strong>.<br>
+            • <strong>Past Simple (<em>I didn't buy gifts last year</em>)</strong> = Finished, closed time window in the past.
+          </div>
+        </div>
+
+        <div class="equal-card" onclick="this.classList.toggle('open')">
+          <div class="equal-q"><span>4. "I'd like to visit London" vs. "I'm going to visit London"</span><span>▼</span></div>
+          <div class="equal-a">
+            • <strong>I would like to + V1</strong> = Polite wish / dream (<em>Vorrei visitare Londra un giorno</em>).<br>
+            • <strong>I'm going to + V1</strong> = Concrete decision made (<em>Ho deciso: visiterò Londra quest'estate</em>).
+          </div>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin:18px 0 10px;">🗺️ Part B: Your Complete 5-Pillar Grammar Schematic (Lessons 01–05)</h3>
+      <div class="pillar-table-wrap">
+        <table class="pillar-table">
+          <thead>
+            <tr>
+              <th>Pillar</th>
+              <th>When to Choose It</th>
+              <th>Structure &amp; Negative Shield</th>
+              <th>Mattia's Signature Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Past Simple</strong></td>
+              <td>Finished past time (<em>yesterday, last summer, in 2018, when Inter won</em>)</td>
+              <td><code>V2</code> (+) • <code>didn't + V1</code> (-) • <code>Did ... + V1?</code></td>
+              <td>"Last summer I <strong>visited</strong> Rhodes. I <strong>didn't go</strong> inside Big Ben."</td>
+            </tr>
+            <tr>
+              <td><strong>2. Present Perfect</strong></td>
+              <td>Past-to-now bridge (<em>for, since</em>), life experience (<em>ever/never, once</em>), open window (<em>yet, already, so far</em>)</td>
+              <td><code>have / has + V3</code> • <code>haven't / hasn't + V3</code></td>
+              <td>"I <strong>have lived</strong> in Verona <strong>since</strong> I was born. I <strong>haven't bought</strong> gifts <strong>yet</strong>."</td>
+            </tr>
+            <tr>
+              <td><strong>3. Present Continuous</strong></td>
+              <td>1) Action in progress right now<br>2) Fixed arrangement on calendar<br><em>(Stative verbs = Present Simple!)</em></td>
+              <td><code>am / is / are + -ing</code><br><em>(Stative: Do you understand?)</em></td>
+              <td>"Right now we <strong>are restyling</strong> a Mario Kart attraction for Tokyo."</td>
+            </tr>
+            <tr>
+              <td><strong>4. If Clauses (0–3)</strong></td>
+              <td><strong>0:</strong> 100% Physics • <strong>1:</strong> Real Future (50%+)<br><strong>2:</strong> Imaginary Now • <strong>3:</strong> Imaginary Past</td>
+              <td><strong>0:</strong> Pres / Pres • <strong>1:</strong> Pres / <code>will + V1</code><br><strong>2:</strong> Past (<code>were</code>) / <code>would + V1</code><br><strong>3:</strong> <code>had + V3</code> / <code>would have + V3</code></td>
+              <td>"If I <strong>changed</strong> my job, I <strong>would probably enter</strong> the automotive industry."</td>
+            </tr>
+            <tr>
+              <td><strong>5. The 4 Future Tools</strong></td>
+              <td><code>will</code> (now/opinion) • <code>going to</code> (intention/evidence) • <code>Pres Cont</code> (booked) • <code>Pres Simple</code> (timetable &amp; after <em>when/as soon as</em>)</td>
+              <td>No <code>will</code> after <em>if, when, as soon as, until, before, after</em>!</td>
+              <td>"<strong>As soon as</strong> I <strong>finish</strong> the report, I<strong>'ll send</strong> it."</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================= TAB 3: 12-ITEM MASTER TENSE SWITCHBOARD ================= -->
+    <section class="panel" id="panel-switchboard">
+      <div class="hero-banner">
+        <div>
+          <h2>⚡ 12-Item Master Tense Switchboard (All 5 Lessons Mixed!)</h2>
+          <p>No single-topic hints — every sentence mixes Past Simple, Present Perfect, Present Continuous, Conditionals 0–3, Future Forms, and Purpose <code>to + V1</code>. Pick the best answer and explain <strong>why</strong>!</p>
+        </div>
+        <div class="score-pill">Solved: <span id="quizSolved">0</span> / 12</div>
+      </div>
+
+      <div class="quiz-grid" id="quizContainer"></div>
+    </section>
+
+    <!-- ================= TAB 4: MASTER RECAP JEOPARDY ================= -->
+    <section class="panel" id="panel-jeopardy">
+      <div class="hero-banner">
+        <div>
+          <h2>🏆 Lesson 05 Master Recap Jeopardy (5 Pillars × 3 Levels)</h2>
+          <p>Pick any category and point value — or click <strong>Full Jeopardy ↗</strong> in the top bar for sound effects, thinking music, Category Blitz, and Structure Sprint!</p>
+        </div>
+        <button class="btn" onclick="renderJeopardy()">↺ Reset Board</button>
+      </div>
+
+      <div class="jeopardy-grid" id="jeopardyGrid"></div>
+    </section>
+
+    <!-- ================= TAB 5: CONVERSATION ARENA & VOCABULARY ================= -->
+    <section class="panel" id="panel-arena">
+      <div class="hero-banner">
+        <div>
+          <h2>🎙️ Guided Conversation Arena — Putting All 5 Structures Into Real Speech</h2>
+          <p>Tick off each target grammar structure as Mattia uses it naturally in conversation!</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span class="score-pill" id="speakTimer">02:00</span>
+          <button class="btn btn-primary" onclick="startSpeakTimer(120)">▶ 2:00</button>
+          <button class="btn btn-amber" onclick="startSpeakTimer(180)">▶ 3:00</button>
+          <button class="btn" onclick="stopSpeakTimer()">⏹ Stop</button>
+        </div>
+      </div>
+
+      <div class="arena-grid">
+        <div class="prompt-card">
+          <span class="retest-tag">Prompt 1 • Holiday &amp; Christmas Shopping</span>
+          <h3>🎄 Your 4-Day Festa dell'Immacolata Report</h3>
+          <div>Walk me through what you <strong>did</strong> on Sunday night and Monday, one thing you <strong>haven't done yet</strong> this week, and where you are going <strong>to buy</strong> surprise presents for your parents!</div>
+          <div class="target-checks">
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> Past Simple (V2 / didn't + V1)</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> haven't ... yet</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> Purpose: to + V1</label>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <span class="retest-tag">Prompt 2 • Engineering &amp; Time Clauses</span>
+          <h3>🎢 Back to the Factory Tomorrow (Mario Kart &amp; UK)</h3>
+          <div>Tomorrow morning you return to work! What attraction <strong>are you working on</strong> right now, what <strong>are you going to check</strong> first tomorrow, and what <strong>will happen as soon as</strong> the calculations are ready?</div>
+          <div class="target-checks">
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> Present Continuous (now)</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> be going to + V1</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> as soon as / when + Pres Simple</label>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <span class="retest-tag">Prompt 3 • Conditionals 1, 2 &amp; 3</span>
+          <h3>🇬🇧 The 6-Month Oxford Offer &amp; Career "What Ifs"</h3>
+          <div>1) <strong>Type 2:</strong> If Universal Studios UK asked you to move to Oxford for 6 months to supervise the new ride on-site, would you accept?<br>2) <strong>Type 3:</strong> If you hadn't studied engineering at university, what career would you have chosen?</div>
+          <div class="target-checks">
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> Type 2 (If + Past, would + V1)</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> Type 3 (If + had V3, would have V3)</label>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <span class="retest-tag">Prompt 4 • 2027 Crystal Ball</span>
+          <h3>🏎️ 2027 Predictions: Inter, F1 &amp; Travel</h3>
+          <div>Make 2 predictions for 2027 (Inter Milan, Kimi Antonelli at Mercedes F1, or theme parks) using <strong>will probably</strong> and <strong>probably won't</strong> — plus compare 1 trip you <strong>are going to</strong> take vs. 1 dream trip you <strong>would like to</strong> take!</div>
+          <div class="target-checks">
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> will probably / probably won't</label>
+            <label class="check-chip"><input type="checkbox" onchange="addScore(25)"> going to vs. would like to</label>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin:10px 0 12px;">🇮🇹 Today's High-Utility Vocabulary (Click 🔊 for UK Pronunciation)</h3>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- JEOPARDY CLUE MODAL -->
+  <div class="modal-backdrop" id="jModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span class="formula-pill" id="mCat" style="margin:0;">Category</span>
+        <span class="score-pill" id="mPts">100 pts</span>
+      </div>
+      <div class="clue-box" id="mClue"></div>
+      <div class="ans-box" id="mAns"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end;">
+        <button class="btn" onclick=" revealJAnswer()">👀 Show Answer</button>
+        <button class="btn btn-primary" onclick="awardJPoints()">✅ Nailed It (+Pts)</button>
+        <button class="btn" onclick="closeJModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let score = 0;
+    let zoomState = 1; // 0 = Normal, 1 = Large (default!), 2 = XL
+
+    function addScore(pts) {
+      score += pts;
+      document.getElementById('scoreDisplay').textContent = score;
+    }
+
+    function switchPanel(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('panel-' + id).classList.add('active');
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function cycleZoom() {
+      zoomState = (zoomState + 1) % 3;
+      document.body.classList.remove('zoom-lg', 'zoom-xl');
+      const btn = document.getElementById('zoomBtn');
+      if (zoomState === 0) {
+        btn.textContent = '🔍 Text: Normal (A)';
+      } else if (zoomState === 1) {
+        document.body.classList.add('zoom-lg');
+        btn.textContent = '🔍 Text: Large (A+)';
+      } else {
+        document.body.classList.add('zoom-xl');
+        btn.textContent = '🔍 Text: Extra-Large (A++)';
+      }
+    }
+
+    function toggleItalian() {
+      document.body.classList.toggle('hide-it');
+      const hidden = document.body.classList.contains('hide-it');
+      document.getElementById('itBtn').textContent = hidden ? '🇮🇹 IT Hints: Off' : '🇮🇹 IT Hints: On';
+    }
+
+    const RETEST_ITEMS = [
+      {
+        tag: "1. Purpose Infinitive (per + verbo)",
+        slip: "❌ \"Tomorrow I'll go to the market FOR BUY a present — and after dinner we'll go to a bar FOR DRINKING.\"",
+        fix: "✅ \"Tomorrow I'll go to the market TO BUY a present — and after dinner we'll go to a bar TO HAVE a drink (or FOR a drink)!\"",
+        rule: "Rule: FOR + Noun ('for dinner / for a drink') vs. TO + Base Verb V1 ('to buy / to visit').",
+        it: "🇮🇹 Per esprimere lo scopo ('per fare qualcosa'), usa sempre TO + verbo base, mai 'for + verbo'!"
+      },
+      {
+        tag: "2. Italian Food Rule (Negative Imperative + Purpose)",
+        slip: "❌ \"Never BROKE the spaghetti when you put it in the boiling water FOR COOK!\"",
+        fix: "✅ \"Never BREAK (or Don't BREAK) the spaghetti when you put it in the boiling water TO COOK!\"",
+        rule: "Rule: After don't / never (imperative), keep V1 ('break'), and use 'to cook' for purpose.",
+        it: "🇮🇹 Dopo don't / didn't / won't il verbo resta sempre alla forma base V1 ('break') + 'to cook'."
+      },
+      {
+        tag: "3. Open Time Window ('Up to Now' + Yet)",
+        slip: "❌ \"At now, I DON'T BUY any Christmas presents — and I have some new jeans that I DON'T USE yet.\"",
+        fix: "✅ \"So far, I HAVEN'T BOUGHT any Christmas presents YET — and I have some new jeans that I HAVEN'T WORN YET.\"",
+        rule: "Rule: Past-up-to-now + 'yet' = Present Perfect Negative ('haven't / hasn't + V3').",
+        it: "🇮🇹 Con 'finora' (so far) e 'ancora' (yet), usa sempre il Present Perfect ('haven't bought / haven't worn')."
+      },
+      {
+        tag: "4. Past Simple Positive vs. Negative Helper Shield",
+        slip: "❌ \"This year Mercedes WIN the Constructors' Cup, though they WON'T CAME to your bar in 2020.\"",
+        fix: "✅ \"This year Mercedes WON the Constructors' Cup, though they DIDN'T COME to your bar in 2020.\"",
+        rule: "Rule: Past positive = V2 ('won', 'came', 'saw'); Past negative = 'didn't + V1' ('didn't come').",
+        it: "🇮🇹 Passato affermativo = V2 ('won'); passato negativo = 'didn't + verbo base V1' ('didn't come')."
+      },
+      {
+        tag: "5. Career Swap: Verb 'Enter' (Zero Preposition!)",
+        slip: "❌ \"If I changed my job, I would try TO ENTRY IN the automotive sector.\"",
+        fix: "✅ \"If I changed my job, I would probably ENTER the automotive industry (like Ferrari or Lamborghini).\"",
+        rule: "Rule: 'enter' is a verb that goes straight to the noun — NO 'in' or 'to' ('enter a room / enter an industry').",
+        it: "🇮🇹 Il verbo 'enter' non vuole MAI 'in' o 'to' ('enter the automotive industry')."
+      },
+      {
+        tag: "6. Two Classic Italian False Friends",
+        slip: "❌ \"FOR THIS MOTIVATION, he joined our factory — and in Greece we visited the PRINCIPAL city.\"",
+        fix: "✅ \"FOR THIS REASON, he joined our company — and in Greece we visited the MAIN CITIES and POPULAR TOURIST SPOTS.\"",
+        rule: "Rule: 'per questa motivazione' = for this reason • 'principale' = main / capital / popular tourist spots.",
+        it: "🇮🇹 'Motivation' = entusiasmo interiore (usa 'for this reason'); 'principal' = capitale di un prestito/preside (usa 'main' o 'tourist spots')."
+      },
+      {
+        tag: "7. Word Order of PROBABLY (+ vs. -)",
+        slip: "❌ \"Tonight probably I will go out, and for Christmas I WON'T PROBABLY go abroad.\"",
+        fix: "✅ \"Tonight I WILL PROBABLY go out (+), and for Christmas I PROBABLY WON'T go abroad (-).\"",
+        rule: "Rule: Subject + WILL PROBABLY + V1 (+)  |  Subject + PROBABLY WON'T + V1 (-).",
+        it: "🇮🇹 'Probably' va DOPO 'will', ma PRIMA di 'won't'!"
+      },
+      {
+        tag: "8. Engineering False Friend: Elaborate vs. Analyze",
+        slip: "❌ \"In Paris, I ELABORATED the acceleration data on my laptop.\"",
+        fix: "✅ \"In Paris, I ANALYZED / PROCESSED the acceleration data.\" (Use 'elaborate on' = explain a story in detail!)",
+        rule: "Rule: 'analyze / process data' vs. 'Can you elaborate on what happened at the meeting?'",
+        it: "🇮🇹 'Elaborare i dati' = analyze/process data; 'elaborate (on)' = approfondire / spiegare più in dettaglio."
+      }
+    ];
+
+    function renderRetests() {
+      const wrap = document.getElementById('retestContainer');
+      wrap.innerHTML = '';
+      RETEST_ITEMS.forEach((item, idx) => {
+        const card = document.createElement('div');
+        card.className = 'retest-card';
+        card.innerHTML = `
+          <div class="retest-tag">
+            <span>${item.tag}</span>
+            <button class="btn" style="padding:5px 11px; font-size:0.78rem;" onclick="toggleRetest(${idx}, this)">Reveal Fix (+25)</button>
+          </div>
+          <div class="slip-box">${item.slip}</div>
+          <div class="upgrade-reveal" id="retest-ans-${idx}">
+            <div style="font-weight:800; margin-bottom:4px;">${item.fix}</div>
+            <div style="font-size:0.88rem;">${item.rule}</div>
+            <div class="it-note">${item.it}</div>
+          </div>
+        `;
+        wrap.appendChild(card);
+      });
+    }
+
+    const revealedRetests = new Set();
+    function toggleRetest(idx, btn) {
+      const el = document.getElementById(`retest-ans-${idx}`);
+      el.classList.toggle('open');
+      if (el.classList.contains('open') && !revealedRetests.has(idx)) {
+        revealedRetests.add(idx);
+        addScore(25);
+        btn.textContent = '✅ Fixed!';
+      }
+    }
+
+    function revealAllRetests() {
+      RETEST_ITEMS.forEach((_, idx) => {
+        const el = document.getElementById(`retest-ans-${idx}`);
+        el.classList.add('open');
+      });
+    }
+
+    const QUIZ_ITEMS = [
+      {
+        ctx: "1. Pillar 1 vs. Pillar 2 (Since + Past-to-Now)",
+        q: "\"I _____ in Verona since I was born.\"",
+        opts: ["am living", "have lived", "lived"],
+        ans: 1,
+        exp: "With 'since' / 'for' connecting past up to right now → Present Perfect ('have lived')."
+      },
+      {
+        ctx: "2. Finished Past Time + Purpose Infinitive",
+        q: "\"Last summer I _____ to London _____ the main monuments.\"",
+        opts: ["went ... to see", "have gone ... for see", "went ... for seeing"],
+        ans: 0,
+        exp: "'Last summer' is finished → Past Simple ('went'), plus 'to + V1' ('to see') for purpose!"
+      },
+      {
+        ctx: "3. Open Christmas Window + Yet",
+        q: "\"Christmas is in two weeks, and I _____ any presents for my parents yet.\"",
+        opts: ["don't buy", "didn't bought", "haven't bought"],
+        ans: 2,
+        exp: "Open time window up to now + 'yet' → Present Perfect Negative ('haven't bought')."
+      },
+      {
+        ctx: "4. Action in Progress Around Now vs. Stative Verb",
+        q: "\"Right now our team _____ a Mario Kart ride — _____ what I mean?\"",
+        opts: ["is restyling ... do you understand", "restyles ... are you understanding", "is restyling ... have you understand"],
+        ans: 0,
+        exp: "'is restyling' = current active project; 'understand' is a stative brain verb → 'do you understand?'."
+      },
+      {
+        ctx: "5. Future Prediction with Visible Sensor Data",
+        q: "\"Look at the acceleration graph on your laptop! The alarm _____!\"",
+        opts: ["goes off", "is going to go off", "will going off"],
+        ans: 1,
+        exp: "Physical/sensor evidence visible right in front of you → 'is going to go off'!"
+      },
+      {
+        ctx: "6. Future Time Clause (The Magnet Rule!)",
+        q: "\"As soon as we _____ the yard test in Verona, we _____ the ride to England.\"",
+        opts: ["will finish ... will ship", "finish ... will ship", "finished ... ship"],
+        ans: 1,
+        exp: "Never put 'will' after 'as soon as / when / until'! Present Simple ('finish') + 'will ship'."
+      },
+      {
+        ctx: "7. Official Public Timetable",
+        q: "\"Don't be late — our high-speed train to Milan _____ at 08:45 tomorrow.\"",
+        opts: ["leaves", "will leaving", "is going leave"],
+        ans: 0,
+        exp: "Official train/flight/kick-off timetable → Present Simple ('leaves')."
+      },
+      {
+        ctx: "8. Spontaneous Decision Right Now",
+        q: "\"Oh, you didn't receive my inspection report? Wait a second — I _____ it again right now.\"",
+        opts: ["send", "am sending", "will send"],
+        ans: 2,
+        exp: "Decided 0 seconds ago in the conversation → 'I will send' ('I'll send')."
+      },
+      {
+        ctx: "9. First Conditional + 3rd Person Negative",
+        q: "\"If the attraction _____ all safety checks, the park won't open it in April.\"",
+        opts: ["don't pass", "won't pass", "doesn't pass"],
+        ans: 2,
+        exp: "Type 1 'if'-clause = Present Simple + 3rd-person singular ('the attraction' = it → 'doesn't pass')."
+      },
+      {
+        ctx: "10. Second Conditional + 'Enter' (No Preposition!)",
+        q: "\"If I _____ my job today, I _____ the automotive industry.\"",
+        opts: ["changed ... would probably enter", "change ... would entry in", "changed ... will enter in"],
+        ans: 0,
+        exp: "Imaginary career swap = Type 2 ('changed ... would probably enter') + NO preposition after 'enter'!"
+      },
+      {
+        ctx: "11. Third Conditional (Changing Past History)",
+        q: "\"If I _____ the cylinder pressure in Paris, the ride _____ inspection.\"",
+        opts: ["didn't lower ... wouldn't pass", "hadn't lowered ... wouldn't have passed", "wouldn't lower ... hadn't passed"],
+        ans: 1,
+        exp: "Imaginary past (Paris trip is finished!) = Type 3: 'If + had + V3, would have + V3'."
+      },
+      {
+        ctx: "12. Negative of 'Be Going To'",
+        q: "\"Tomorrow is Wednesday, so I _____ sleep in — I'm going back to the factory!\"",
+        opts: ["don't going to", "am not going to", "won't to"],
+        ans: 1,
+        exp: "Because 'am/is/are' is already inside 'be going to', just add 'not': 'I'm not going to sleep in'."
+      }
+    ];
+
+    const solvedQuiz = new Set();
+    function renderQuiz() {
+      const wrap = document.getElementById('quizContainer');
+      wrap.innerHTML = '';
+      QUIZ_ITEMS.forEach((item, idx) => {
+        const card = document.createElement('div');
+        card.className = 'quiz-item';
+        card.innerHTML = `
+          <div class="quiz-context">${item.ctx}</div>
+          <div class="quiz-prompt">${item.q}</div>
+          <div class="opt-row" id="opts-${idx}"></div>
+          <div class="quiz-explain" id="exp-${idx}"><strong>Why:</strong> ${item.exp}</div>
+        `;
+        wrap.appendChild(card);
+        const optRow = card.querySelector(`#opts-${idx}`);
+        item.opts.forEach((optText, oIdx) => {
+          const b = document.createElement('button');
+          b.className = 'opt-btn';
+          b.textContent = optText;
+          b.onclick = () => {
+            if (oIdx === item.ans) {
+              b.classList.add('correct');
+              document.getElementById(`exp-${idx}`).classList.add('show');
+              if (!solvedQuiz.has(idx)) {
+                solvedQuiz.add(idx);
+                document.getElementById('quizSolved').textContent = solvedQuiz.size;
+                addScore(40);
+              }
+            } else {
+              b.classList.add('wrong');
+            }
+          };
+          optRow.appendChild(b);
+        });
+      });
+    }
+
+    const JEOPARDY_DATA = [
+      {
+        cat: "Past vs. Present Perfect",
+        items: [
+          {
+            pts: 100,
+            clue: "Fix Sunday's sentence:\n\"I went to Milan when Inter WIN the Serie A Cup, and I SEE the victory parade!\"",
+            ans: "✅ \"I went to Milan when Inter WON the Serie A Cup, and I SAW the victory parade!\"\n(Finished past story = V2 Past Simple!)"
+          },
+          {
+            pts: 300,
+            clue: "Explain why Sentence A uses Present Perfect and Sentence B uses Past Simple:\nA) \"I haven't bought Christmas gifts yet.\"\nB) \"I bought a new mouse three months ago.\"",
+            ans: "✅ A = Christmas shopping window is STILL OPEN right now ('yet').\n✅ B = 'Three months ago' is a FINISHED past timestamp!"
+          },
+          {
+            pts: 500,
+            clue: "Translate cleanly into English:\n\"Ho comprato due paia di jeans quest'anno, ma finora non li ho ancora indossati!\"",
+            ans: "✅ \"I bought two pairs of jeans this year, though so far I HAVEN'T WORN them YET!\" (wear – wore – worn)"
+          }
+        ]
+      },
+      {
+        cat: "4 Future Tools",
+        items: [
+          {
+            pts: 100,
+            clue: "Make both sentences negative:\n1) \"I will go abroad.\" (+ probably)\n2) \"We are going to change the design.\"",
+            ans: "✅ 1) \"I PROBABLY WON'T go abroad.\"\n✅ 2) \"We AREN'T going to change the design.\" (Never use 'don't'!)"
+          },
+          {
+            pts: 300,
+            clue: "Complete both clauses:\n\"The park in Paris won't open the attraction UNTIL it _____ (pass) every safety check.\"",
+            ans: "✅ \"...UNTIL it PASSES every safety check.\"\n(No 'will' after 'until', and add '-es' for 'it'!)"
+          },
+          {
+            pts: 500,
+            clue: "Build 3 real sentences about your life this week using:\n1) Present Continuous (fixed plan)\n2) be going to (personal intention)\n3) will (spontaneous / opinion)",
+            ans: "✅ Full 3-way Future contrast mastered in live speech!"
+          }
+        ]
+      },
+      {
+        cat: "If Clauses (0–3)",
+        items: [
+          {
+            pts: 100,
+            clue: "What is the difference between:\n1) \"IF the test finishes at 5, we'll celebrate.\"\n2) \"WHEN the test finishes at 5, we'll celebrate.\"",
+            ans: "✅ IF = 50/50 uncertain • WHEN = 100% certain it will finish at 5!"
+          },
+          {
+            pts: 300,
+            clue: "Rewrite using UNLESS (remember: no 'don't' after unless!):\n\"If we don't finish the calculations, we won't ship the ride.\"",
+            ans: "✅ \"UNLESS we finish the calculations, we won't ship the ride.\""
+          },
+          {
+            pts: 500,
+            clue: "Turn this Type 2 dream into a Type 3 past sentence (about 2018!):\nType 2: \"If Mercedes invited me, I would drink a cocktail with them.\"",
+            ans: "✅ Type 3: \"If Mercedes HAD INVITED me in 2018, I WOULD HAVE DRUNK (or HAD) a cocktail with them!\""
+          }
+        ]
+      },
+      {
+        cat: "Polish Sunday's Slip",
+        items: [
+          {
+            pts: 100,
+            clue: "Choose FOR or TO in all 3 blanks:\n1) go out _____ dinner\n2) go to the market _____ buy a gift\n3) boiling water _____ cook spaghetti",
+            ans: "✅ 1) FOR dinner (noun) • 2) TO buy (verb) • 3) TO cook (verb)!"
+          },
+          {
+            pts: 300,
+            clue: "Use ELABORATE correctly in a real sentence (since it does NOT mean 'elaborare i dati'!).",
+            ans: "✅ e.g., \"Can you ELABORATE ON what happened during the test?\" (= explain in fuller detail!)"
+          },
+          {
+            pts: 500,
+            clue: "Fix ALL 3 errors in one breath:\n\"For this motivation, I didn't try to entry in the principal company.\"",
+            ans: "✅ \"FOR THIS REASON, I didn't try to ENTER the MAIN company!\""
+          }
+        ]
+      },
+      {
+        cat: "Coasters, F1 & Holiday",
+        items: [
+          {
+            pts: 100,
+            clue: "What do British people call 'vin brûlé' at a Christmas market — and what green side dish goes with fish & chips?",
+            ans: "✅ MULLED WINE (or Glühwein) — and MUSHY PEAS!"
+          },
+          {
+            pts: 300,
+            clue: "What are the two English phrases for 'la premiazione' and 'la sfilata della vittoria' when Inter won Serie A?",
+            ans: "✅ The AWARD CEREMONY (where they LIFTED THE TROPHY / CUP) and the VICTORY PARADE!"
+          },
+          {
+            pts: 500,
+            clue: "What does the British idiom 'When pigs fly!' mean — and what does 'pitch-black' mean?",
+            ans: "✅ 'When pigs fly!' = Something 100% impossible ('quando gli asini voleranno')!\n✅ 'Pitch-black' = Completely dark ('buio pesto')!"
+          }
+        ]
+      }
+    ];
+
+    let activeTile = null;
+    function renderJeopardy() {
+      const grid = document.getElementById('jeopardyGrid');
+      grid.innerHTML = '';
+      JEOPARDY_DATA.forEach(col => {
+        const catEl = document.createElement('div');
+        catEl.className = 'j-cat';
+        catEl.textContent = col.cat;
+        grid.appendChild(catEl);
+      });
+      for (let row = 0; row < 3; row++) {
+        JEOPARDY_DATA.forEach(col => {
+          const item = col.items[row];
+          const btn = document.createElement('button');
+          btn.className = 'j-tile';
+          btn.textContent = item.pts;
+          btn.onclick = () => openJModal(col.cat, item, btn);
+          grid.appendChild(btn);
+        });
+      }
+    }
+
+    function openJModal(cat, item, btn) {
+      if (btn.classList.contains('used')) return;
+      activeTile = { item, btn };
+      document.getElementById('mCat').textContent = cat;
+      document.getElementById('mPts').textContent = item.pts + ' pts';
+      document.getElementById('mClue').textContent = item.clue;
+      const ansEl = document.getElementById('mAns');
+      ansEl.textContent = item.ans;
+      ansEl.classList.remove('visible');
+      document.getElementById('jModal').classList.add('open');
+    }
+
+    function revealJAnswer() {
+      document.getElementById('mAns').classList.add('visible');
+    }
+
+    function awardJPoints() {
+      if (activeTile && !activeTile.btn.classList.contains('used')) {
+        activeTile.btn.classList.add('used');
+        addScore(activeTile.item.pts);
+      }
+      closeJModal();
+    }
+
+    function closeJModal() {
+      if (activeTile && document.getElementById('mAns').classList.contains('visible')) {
+        activeTile.btn.classList.add('used');
+      }
+      document.getElementById('jModal').classList.remove('open');
+    }
+
+    const VOCAB_ITEMS = [
+      { en: "a four-day long weekend", it: "ponte festivo di quattro giorni", ex: "Because Tuesday is a national holiday, we got a four-day long weekend." },
+      { en: "sleep in / catch up on sleep", it: "dormire fino a tardi / recuperare il sonno", ex: "During the holiday, I slept in and caught up on sleep!" },
+      { en: "so far / up to now", it: "finora", ex: "So far, I haven't bought any Christmas presents yet." },
+      { en: "wrap up (a report / project)", it: "concludere / chiudere un lavoro", ex: "We want to wrap up the Tokyo calculations before Christmas." },
+      { en: "supervise on-site", it: "supervisionare in cantiere / sul posto", ex: "If I went to England to supervise on-site, I'd stay near Oxford." },
+      { en: "restyle / upgrade an attraction", it: "fare il restyling / aggiornare un'attrazione", ex: "Right now we are restyling a Mario Kart attraction for Tokyo." },
+      { en: "for this reason (NOT motivation)", it: "per questo motivo / per questa ragione", ex: "He was an external consultant; for this reason, he joined our company." },
+      { en: "look forward to (+ verb-ing / noun)", it: "non vedere l'ora di...", ex: "I'm really looking forward to our two-week Christmas break!" }
+    ];
+
+    function renderVocab() {
+      const grid = document.getElementById('vocabGrid');
+      grid.innerHTML = '';
+      VOCAB_ITEMS.forEach(v => {
+        const cleanSpeech = v.en.replace(/\s*\(.*?\)/g, '').replace(/'/g, '');
+        const card = document.createElement('div');
+        card.className = 'vocab-card';
+        card.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="vocab-en">${v.en}</span>
+            <button class="btn" style="padding:4px 10px; font-size:0.8rem;" onclick="speakText('${cleanSpeech}')">🔊 UK</button>
+          </div>
+          <div class="vocab-it it-note">🇮🇹 ${v.it}</div>
+          <div style="font-size:0.88rem; color:var(--muted);">${v.ex}</div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-GB';
+      u.rate = 0.94;
+      window.speechSynthesis.speak(u);
+    }
+
+    let timerInt = null;
+    function startSpeakTimer(sec) {
+      stopSpeakTimer();
+      let rem = sec;
+      updateTimerText(rem);
+      timerInt = setInterval(() => {
+        rem--;
+        updateTimerText(rem);
+        if (rem <= 0) stopSpeakTimer();
+      }, 1000);
+    }
+
+    function stopSpeakTimer() {
+      if (timerInt) clearInterval(timerInt);
+      timerInt = null;
+    }
+
+    function updateTimerText(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      document.getElementById('speakTimer').textContent = `${m}:${s}`;
+    }
+
+    renderRetests();
+    renderQuiz();
+    renderJeopardy();
+    renderVocab();
+  </script>
+</body>
+</html>

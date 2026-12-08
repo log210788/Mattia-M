@@ -1,4 +1,5 @@
-# Exclude large raw audio zip archives & teacher-only lesson plans
+# Exclude large raw audio zip archives, teacher-only lesson plans, and raw unedited ASR dumps
 transcripts/*.zip
 transcripts/*.webm
 Lesson_*_Plan*.md
+transcripts/12-06-2026.txt
